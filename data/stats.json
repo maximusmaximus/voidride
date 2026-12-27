@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0.0",
-  "recorded_at": "2026-12-27T05:19:09Z",
+  "recorded_at": "2026-12-27T11:19:11Z",
   "snapshot_date": "2026-12-27",
   "totals": {
-    "plays": 30634,
-    "likes": 405,
+    "plays": 30747,
+    "likes": 411,
     "reposts": 14,
     "comments": 16,
     "downloads": 13,
@@ -15,7 +15,7 @@
   "platform_coverage": {
     "soundcloud": 203,
     "apple_music": 38,
-    "deezer": 35,
+    "deezer": 47,
     "r2_mp3": 62,
     "r2_flac": 161,
     "playable_full": 161,
@@ -27,8 +27,8 @@
       "title": "DATA DARK",
       "album_title": "FIBER VOID",
       "album_slug": "fiber-void",
-      "plays": 620,
-      "likes": 7,
+      "plays": 623,
+      "likes": 8,
       "reposts": 2,
       "comments": 0,
       "bpm": 70,
@@ -102,7 +102,7 @@
       "title": "STATIC BOND",
       "album_title": "GRAPHITE SPINE",
       "album_slug": "graphite-spine",
-      "plays": 254,
+      "plays": 255,
       "likes": 3,
       "reposts": 0,
       "comments": 0,
@@ -486,8 +486,8 @@
     {
       "slug": "fiber-void",
       "title": "FIBER VOID",
-      "plays": 1239,
-      "likes": 12,
+      "plays": 1243,
+      "likes": 13,
       "track_count": 5,
       "cover_url": "https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/fiber-void/artwork/album_cover.jpg",
       "soundcloud_playlist_url": "https://soundcloud.com/ridethevoid/sets/fiber-void"
@@ -549,7 +549,7 @@
     {
       "slug": "graphite-spine",
       "title": "GRAPHITE SPINE",
-      "plays": 885,
+      "plays": 887,
       "likes": 8,
       "track_count": 5,
       "cover_url": "https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/graphite-spine/artwork/album_cover.jpg",
@@ -574,6 +574,15 @@
       "soundcloud_playlist_url": "https://soundcloud.com/ridethevoid/sets/voidlines"
     },
     {
+      "slug": "acid-reflex",
+      "title": "ACID REFLEX",
+      "plays": 846,
+      "likes": 1,
+      "track_count": 5,
+      "cover_url": "https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/acid-reflex/artwork/album_cover.jpg",
+      "soundcloud_playlist_url": "https://soundcloud.com/ridethevoid/sets/acid-reflex"
+    },
+    {
       "slug": "pacific-cyclone-drift",
       "title": "PACIFIC CYCLONE DRIFT",
       "plays": 846,
@@ -581,15 +590,6 @@
       "track_count": 5,
       "cover_url": "https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/pacific-cyclone-drift/artwork/album_cover.png",
       "soundcloud_playlist_url": "https://soundcloud.com/ridethevoid/sets/pacific-cyclone-drift"
-    },
-    {
-      "slug": "acid-reflex",
-      "title": "ACID REFLEX",
-      "plays": 845,
-      "likes": 1,
-      "track_count": 5,
-      "cover_url": "https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/acid-reflex/artwork/album_cover.jpg",
-      "soundcloud_playlist_url": "https://soundcloud.com/ridethevoid/sets/acid-reflex"
     },
     {
       "slug": "refinery-moon",
@@ -646,13 +646,13 @@
       "soundcloud_playlist_url": "https://soundcloud.com/ridethevoid/sets/voltage-arc"
     },
     {
-      "slug": "neon-quarry",
-      "title": "NEON QUARRY",
-      "plays": 776,
+      "slug": "neon-voltage",
+      "title": "NEON VOLTAGE",
+      "plays": 777,
       "likes": 8,
       "track_count": 5,
-      "cover_url": "https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/neon-quarry/artwork/album_cover.jpg",
-      "soundcloud_playlist_url": "https://soundcloud.com/ridethevoid/sets/neon-quarry"
+      "cover_url": "https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/neon-voltage/artwork/album_cover.jpg",
+      "soundcloud_playlist_url": "https://soundcloud.com/ridethevoid/sets/neon-voltage"
     }
   ]
 }
