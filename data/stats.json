@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0.0",
-  "recorded_at": "2026-12-27T04:27:04Z",
+  "recorded_at": "2026-12-27T05:18:23Z",
   "snapshot_date": "2026-12-27",
   "totals": {
-    "plays": 30603,
+    "plays": 30634,
     "likes": 405,
     "reposts": 14,
     "comments": 16,
@@ -16,10 +16,10 @@
     "soundcloud": 203,
     "apple_music": 38,
     "deezer": 35,
-    "r2_mp3": 71,
-    "r2_flac": 170,
-    "playable_full": 171,
-    "playable_any": 182
+    "r2_mp3": 62,
+    "r2_flac": 161,
+    "playable_full": 161,
+    "playable_any": 172
   },
   "top_tracks": [
     {
@@ -102,7 +102,7 @@
       "title": "STATIC BOND",
       "album_title": "GRAPHITE SPINE",
       "album_slug": "graphite-spine",
-      "plays": 251,
+      "plays": 254,
       "likes": 3,
       "reposts": 0,
       "comments": 0,
@@ -439,7 +439,7 @@
       "bpm": 128,
       "key_signature": "F:min",
       "artwork_url": "https://i1.sndcdn.com/artworks-DZi8bmyfanTiopct-JAoKAw-t500x500.jpg",
-      "stream_url": "https://cdnt-preview.dzcdn.net/api/1/1/6/4/d/0/64dcde5c5b1c199df204d6e43256a50d.mp3?hdnea=exp=1798346524~acl=/api/1/1/6/4/d/0/64dcde5c5b1c199df204d6e43256a50d.mp3*~data=user_id=0,application_id=42~hmac=bc0704805ff38e9eab36d6b807cb06df882974bd3c97fe74f027c18d19602f00",
+      "stream_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ed/16/b9/ed16b9a0-03e5-33f6-d9ff-2947334decc6/mzaf_510807406376205252.plus.aac.p.m4a",
       "soundcloud_url": "https://soundcloud.com/ridethevoid/v-idride-ghost-frequency"
     },
     {
@@ -549,7 +549,7 @@
     {
       "slug": "graphite-spine",
       "title": "GRAPHITE SPINE",
-      "plays": 882,
+      "plays": 885,
       "likes": 8,
       "track_count": 5,
       "cover_url": "https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/graphite-spine/artwork/album_cover.jpg",
