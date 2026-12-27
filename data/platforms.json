@@ -1,0 +1,86 @@
+{
+  "artist": "VØIDRIDE",
+  "slug": "voidride",
+  "label": "XEROGRAPHERMEDIA",
+  "tagline": "Dark Witch-House Bass / Heavy West Coast 808 / Nocturnal Nightride Trap",
+  "customDomain": null,
+  "platforms": [
+    {
+      "id": "soundcloud",
+      "name": "SoundCloud",
+      "url": "https://soundcloud.com/ridethevoid",
+      "handle": "@ridethevoid",
+      "status": "verified",
+      "statsCapable": true,
+      "color": "#ff5500",
+      "note": "Primary catalog, full playlists, lossless uploads, live play/like/repost stats."
+    },
+    {
+      "id": "apple_music",
+      "name": "Apple Music",
+      "url": "https://music.apple.com/us/artist/voidride/6804787579",
+      "artistId": "6804787579",
+      "status": "verified",
+      "statsCapable": false,
+      "color": "#fa243c",
+      "note": "Official artist catalog indexed via iTunes Lookup API with 30s previews."
+    },
+    {
+      "id": "deezer",
+      "name": "Deezer",
+      "url": "https://www.deezer.com/artist/340490111",
+      "artistId": "340490111",
+      "status": "verified",
+      "statsCapable": false,
+      "color": "#a238ff",
+      "note": "Matched to canonical VØIDRIDE releases (post-2026-08-01) with ISRC codes and 30s previews."
+    },
+    {
+      "id": "youtube_music",
+      "name": "YouTube Music",
+      "url": "https://music.youtube.com/channel/UCjaN7on-RO-AwzxnFB-UFbQ",
+      "channelId": "UCjaN7on-RO-AwzxnFB-UFbQ",
+      "status": "verified",
+      "statsCapable": false,
+      "color": "#ff0033",
+      "note": "Official VOIDRIDE - Topic channel."
+    },
+    {
+      "id": "anghami",
+      "name": "Anghami",
+      "url": "https://play.anghami.com/album/1099454576",
+      "status": "verified",
+      "statsCapable": false,
+      "color": "#6f3aff",
+      "note": "Verified streaming distribution."
+    },
+    {
+      "id": "joox",
+      "name": "JOOX",
+      "url": "https://www.joox.com/th/artist/ug7QSRSlMQyRHH7Z_oX6Hw==/songs",
+      "status": "verified",
+      "statsCapable": false,
+      "color": "#00d48a",
+      "note": "Verified streaming distribution."
+    },
+    {
+      "id": "r2_archive",
+      "name": "Lossless R2 Archive",
+      "url": "https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev",
+      "status": "verified",
+      "statsCapable": false,
+      "color": "#00ffe1",
+      "note": "Direct Cloudflare R2 CDN hosting 24-bit FLAC masters, MP3 streams, and 3000x3000 covers."
+    },
+    {
+      "id": "spotify",
+      "name": "Spotify",
+      "url": null,
+      "artistId": null,
+      "status": "unlinked",
+      "statsCapable": false,
+      "color": "#1db954",
+      "note": "Add your Spotify artist URL here in data/platforms.json to light up Spotify links across the portal."
+    }
+  ]
+}

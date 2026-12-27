@@ -1,0 +1,16 @@
+# GRAPHITE SPINE
+
+- **Status**: `published`
+- **Genre**: hyperspatial nightride bass / witch house
+- **Released**: 2026-12-06
+- **Plays**: **882** · **Likes**: **8**
+- **SoundCloud Playlist**: https://soundcloud.com/ridethevoid/sets/graphite-spine
+- **Sponsorship**: Open ($65 USDC via x402 v2 — credited as `made with partial support from: <Brand>`)
+
+| # | Track | Plays | Likes | BPM | Key | Links |
+| ---: | --- | ---: | ---: | ---: | --- | --- |
+| 01 | **CARBON LATTICE** | 170 | 1 | 73 | G:min | [SC](https://soundcloud.com/ridethevoid/carbon-lattice) · [FLAC](https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/graphite-spine/audio/01_CARBON_LATTICE_MASTER.flac) |
+| 02 | **MOLECULAR CHAIN** | 151 | 1 | 76 | F:min | [SC](https://soundcloud.com/ridethevoid/molecular-chain) · [FLAC](https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/graphite-spine/audio/02_MOLECULAR_CHAIN_MASTER.flac) |
+| 03 | **STATIC BOND** | 251 | 3 | 74 | Bb:min | [SC](https://soundcloud.com/ridethevoid/static-bond) · [FLAC](https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/graphite-spine/audio/03_STATIC_BOND_MASTER.flac) |
+| 04 | **ALLOY CORE** | 161 | 0 | 75 | C:min | [SC](https://soundcloud.com/ridethevoid/alloy-core) · [FLAC](https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/graphite-spine/audio/04_ALLOY_CORE_MASTER.flac) |
+| 05 | **CRYSTAL FRACTURE** | 149 | 3 | 73 | Bb:min | [SC](https://soundcloud.com/ridethevoid/crystal-fracture) · [FLAC](https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/graphite-spine/audio/05_CRYSTAL_FRACTURE_MASTER.flac) |

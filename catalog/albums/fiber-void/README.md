@@ -1,0 +1,16 @@
+# FIBER VOID
+
+- **Status**: `published`
+- **Genre**: hyperspatial nightride bass / witch house
+- **Released**: 2026-12-04
+- **Plays**: **1,239** · **Likes**: **12**
+- **SoundCloud Playlist**: https://soundcloud.com/ridethevoid/sets/fiber-void
+- **Sponsorship**: Open ($65 USDC via x402 v2 — credited as `made with partial support from: <Brand>`)
+
+| # | Track | Plays | Likes | BPM | Key | Links |
+| ---: | --- | ---: | ---: | ---: | --- | --- |
+| 01 | **COLD AISLE** | 151 | 0 | 144 | F:min | [SC](https://soundcloud.com/ridethevoid/cold-aisle) · [FLAC](https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/fiber-void/audio/01_COLD_AISLE_MASTER.flac) |
+| 02 | **RED LED** | 143 | 0 | 74 | F:min | [SC](https://soundcloud.com/ridethevoid/red-led) · [FLAC](https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/fiber-void/audio/02_RED_LED_MASTER.flac) |
+| 03 | **SERVER HUM** | 148 | 1 | 73 | F:min | [SC](https://soundcloud.com/ridethevoid/server-hum) · [FLAC](https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/fiber-void/audio/03_SERVER_HUM_MASTER.flac) |
+| 04 | **DATA DARK** | 620 | 7 | 70 | C:min | [SC](https://soundcloud.com/ridethevoid/data-dark) · [FLAC](https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/fiber-void/audio/04_DATA_DARK_MASTER.flac) |
+| 05 | **LEAK STATIC** | 177 | 4 | 73 | F:min | [SC](https://soundcloud.com/ridethevoid/leak-static) · [FLAC](https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/fiber-void/audio/05_LEAK_STATIC_MASTER.flac) |

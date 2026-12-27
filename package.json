@@ -1,0 +1,33 @@
+{
+  "name": "voidride",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "VØIDRIDE public catalog, listen-stats tracker, continuous crossfading Radio player, agentic pairing chat, Remote MCP server, and x402 v2 album sponsorship portal.",
+  "scripts": {
+    "dev": "vite",
+    "dev:worker": "npx wrangler dev",
+    "build": "node scripts/prepare-public-data.mjs && vite build",
+    "build:pages": "node scripts/prepare-public-data.mjs && VITE_PAGES_MODE=1 vite build --base=./",
+    "types": "npx wrangler types",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test tests/unit/*.test.mjs",
+    "test:e2e": "playwright test",
+    "check:hygiene": "node scripts/check-hygiene.mjs",
+    "check:budget": "node scripts/check-bundle-budget.mjs",
+    "check": "npm run check:hygiene && npm run typecheck && npm test && npm run build && npm run check:budget",
+    "catalog:build": "python scripts/build_catalog.py",
+    "db:migrate:local": "npx wrangler d1 execute voidride-db --local --file=schema.sql",
+    "db:migrate:remote": "npx wrangler d1 execute voidride-db --remote --file=schema.sql",
+    "deploy": "npm run build && npx wrangler deploy",
+    "deploy:staging": "npm run build && npx wrangler deploy --env staging"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^22.16.5",
+    "typescript": "^5.7.0",
+    "vite": "^6.0.0",
+    "wrangler": "^4.177.0"
+  }
+}

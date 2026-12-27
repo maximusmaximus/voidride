@@ -1,0 +1,76 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "voidride",
+  "main": "src/worker/index.ts",
+  "compatibility_date": "2026-12-26",
+  "compatibility_flags": ["nodejs_compat"],
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "not_found_handling": "single-page-application",
+    "run_worker_first": [
+      "/healthz",
+      "/api/*",
+      "/mcp",
+      "/.well-known/*",
+      "/llms.txt",
+      "/openapi.json",
+      "/og/*",
+      "/s/*",
+      "/ws/*",
+      "/privacy",
+      "/terms"
+    ]
+  },
+  "observability": {
+    "enabled": true,
+    "logs": {
+      "enabled": true,
+      "head_sampling_rate": 1
+    },
+    "traces": {
+      "enabled": true,
+      "head_sampling_rate": 0.1
+    }
+  },
+  "triggers": {
+    "crons": ["0 */6 * * *"]
+  },
+  "vars": {
+    "APP_NAME": "voidride",
+    "APP_TITLE": "VØIDRIDE",
+    "GITHUB_REPO": "maximusmaximus/voidride",
+    "PAGES_URL": "https://maximusmaximus.github.io/voidride/",
+    "R2_PUBLIC_BASE_URL": "https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev",
+    "SOUNDCLOUD_URL": "https://soundcloud.com/ridethevoid",
+    "APPLE_MUSIC_ARTIST_ID": "6804787579",
+    "DEEZER_ARTIST_ID": "340490111",
+    "X402_NETWORK": "eip155:8453",
+    "X402_FACILITATOR_URL": "https://x402.org/facilitator",
+    "SPONSOR_PRICE_UPCOMING_USD": "185",
+    "SPONSOR_PRICE_PREVIOUS_USD": "65",
+    "CREDIT_PREFIX": "made with partial support from:",
+    "PAIRING_TTL_HOURS": "24"
+  },
+  "durable_objects": {
+    "bindings": [
+      {
+        "name": "CHAT_ROOM",
+        "class_name": "ChatRoom"
+      }
+    ]
+  },
+  "migrations": [
+    {
+      "tag": "v1",
+      "new_sqlite_classes": ["ChatRoom"]
+    }
+  ],
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "voidride-db",
+      "database_id": "cd9907cd-e6fa-4723-907f-ee7ac26e1e8f"
+    }
+  ]
+}

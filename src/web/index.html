@@ -1,0 +1,447 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#070709" />
+    <title>VØIDRIDE — Radio, Catalog, Stats &amp; x402 Sponsorship</title>
+    <meta
+      name="description"
+      content="Complete VØIDRIDE catalog, live listen stats, continuous crossfading VØIDRIDE RADIO, x402 v2 album sponsorship ($185 upcoming / $65 previous), and Google + pairing-code agentic chat."
+    />
+    <meta property="og:title" content="VØIDRIDE — Radio, Catalog &amp; Sponsorship" />
+    <meta property="og:description" content="200+ dark witch-house &amp; nightride tracks, live stats, mixed radio, x402 v2 sponsorships, and agentic chat." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="./og/radio.png" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="topbar" role="banner">
+      <div class="topbar-inner">
+        <a href="#radio" class="brand" data-nav="radio" aria-label="VØIDRIDE Home">
+          <span class="brand-glyph" aria-hidden="true">Ø</span>
+          <span class="brand-word">VØIDRIDE</span>
+        </a>
+
+        <nav class="nav" id="primary-nav" aria-label="Primary navigation">
+          <button type="button" class="nav-btn is-active" data-nav="radio">Radio</button>
+          <button type="button" class="nav-btn" data-nav="catalog">Catalog</button>
+          <button type="button" class="nav-btn" data-nav="stats">Stats</button>
+          <button type="button" class="nav-btn" data-nav="sponsor">Sponsor</button>
+          <button type="button" class="nav-btn" data-nav="chat">Chat</button>
+          <button type="button" class="nav-btn" data-nav="agents">Agents</button>
+        </nav>
+
+        <div class="topbar-meta">
+          <span class="live-pill" id="header-plays-pill" title="Total SoundCloud Plays">— PLAYS</span>
+          <button type="button" class="auth-chip" id="header-auth-btn" data-nav="chat">Sign in</button>
+          <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle menu" aria-expanded="false" aria-controls="primary-nav">☰</button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main-content" class="main" tabindex="-1">
+      <section id="view-radio" class="view is-active" aria-labelledby="radio-heading">
+        <div class="hero-stage">
+          <div class="hero-art-wrap">
+            <img id="hero-cover" class="hero-cover" alt="Current track artwork" />
+            <div class="hero-overlay-gradient" aria-hidden="true"></div>
+            <div class="hero-stack-title" id="hero-stacked-title" aria-live="polite">
+              <span>VØIDRIDE</span>
+              <span>RADIO</span>
+            </div>
+          </div>
+
+          <div class="hero-console">
+            <div class="eyebrow">CONTINUOUS DUAL-DECK AUTO-MIX</div>
+            <h1 id="radio-heading" class="console-title">VØIDRIDE RADIO</h1>
+            <p class="console-sub" id="radio-now-meta">
+              Loading full catalog &amp; live SoundCloud telemetry…
+            </p>
+            <div class="mix-telemetry" id="mix-telemetry">
+              <span class="badge badge-cyan" id="radio-deck-status">DECK A READY</span>
+              <span class="badge" id="radio-source-badge">IDLE</span>
+              <span class="badge" id="radio-bpm-badge">— BPM</span>
+              <span class="badge" id="radio-key-badge">— KEY</span>
+            </div>
+
+            <canvas id="radio-visualizer" class="visualizer" width="760" height="110" aria-label="Audio frequency visualizer"></canvas>
+
+            <div class="hero-actions">
+              <button type="button" class="btn btn-primary" id="hero-play-btn">▶ Play Continuous Radio</button>
+              <button type="button" class="btn" id="hero-next-btn">⏭ Mix Next</button>
+              <button type="button" class="btn" id="hero-shuffle-btn">⇄ Shuffle: ON</button>
+              <button type="button" class="btn" id="hero-share-btn">↗ Share Mix</button>
+            </div>
+
+            <div class="crossfade-row">
+              <label for="crossfade-select" class="mono-label">CROSSFADE MIX</label>
+              <select id="crossfade-select" class="select-ctrl">
+                <option value="4">4s Tight Cut</option>
+                <option value="8">8s Smooth Blend</option>
+                <option value="10" selected>10s Equal-Power (Default)</option>
+                <option value="12">12s Nocturnal Drift</option>
+                <option value="16">16s Deep Transition</option>
+              </select>
+              <span class="mono-hint" id="radio-queue-summary">0 playable tracks</span>
+            </div>
+
+            <div class="platform-strip" id="platform-strip" aria-label="Verified streaming platforms"></div>
+          </div>
+        </div>
+
+        <div class="section-grid">
+          <div class="panel">
+            <div class="panel-head">
+              <h2>Up Next on Deck</h2>
+              <div class="panel-tools">
+                <button type="button" class="btn btn-sm" id="queue-mode-all">All Playable</button>
+                <button type="button" class="btn btn-sm" id="queue-mode-full">Full Streams Only</button>
+                <button type="button" class="btn btn-sm" id="queue-mode-top">Top Played</button>
+              </div>
+            </div>
+            <div id="radio-queue-list" class="track-list" role="list"></div>
+          </div>
+
+          <aside class="panel">
+            <div class="panel-head">
+              <h2>Live Signal</h2>
+            </div>
+            <div class="kpi-mini-grid" id="radio-kpis"></div>
+            <div class="sponsor-cta-box">
+              <div class="eyebrow">SUPPORT THE SIGNAL · x402 v2</div>
+              <p class="small-copy">
+                Put your brand onto an <strong>upcoming album ($185 USDC)</strong> or stack credit onto any <strong>released album ($65 USDC)</strong>.
+              </p>
+              <p class="credit-preview-line">made with partial support from: <span>YOUR BRAND</span></p>
+              <button type="button" class="btn btn-crimson" data-nav="sponsor">Sponsor via x402 →</button>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section id="view-catalog" class="view" aria-labelledby="catalog-heading">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">COMPLETE DISCOGRAPHY &amp; STREAMING LINKS</div>
+            <h1 id="catalog-heading">Catalog</h1>
+          </div>
+          <div class="filter-bar">
+            <input type="search" id="catalog-search" class="input-ctrl" placeholder="Search albums, tracks, keys…" aria-label="Search catalog" />
+            <select id="catalog-status-filter" class="select-ctrl" aria-label="Filter by status">
+              <option value="all">All Status</option>
+              <option value="published">Published</option>
+              <option value="release-ready">Release-Ready / Vault</option>
+              <option value="sponsored">Sponsored</option>
+            </select>
+            <select id="catalog-sort" class="select-ctrl" aria-label="Sort albums">
+              <option value="newest">Newest First</option>
+              <option value="plays">Most Plays</option>
+              <option value="likes">Most Likes</option>
+              <option value="title">A–Z</option>
+            </select>
+          </div>
+        </div>
+        <div id="catalog-grid" class="album-grid"></div>
+      </section>
+
+      <section id="view-stats" class="view" aria-labelledby="stats-heading">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">SOUNDCLOUD LIVE TELEMETRY &amp; D1 HISTORY</div>
+            <h1 id="stats-heading">Listen Stats</h1>
+          </div>
+          <span class="mono-hint" id="stats-updated-at">Updated —</span>
+        </div>
+
+        <div id="stats-kpis" class="kpi-grid"></div>
+
+        <div class="section-grid stats-split">
+          <div class="panel">
+            <div class="panel-head">
+              <h2>Play Count History</h2>
+              <span class="mono-hint">Daily snapshots (D1)</span>
+            </div>
+            <div id="stats-chart-wrap" class="chart-wrap"></div>
+          </div>
+          <div class="panel">
+            <div class="panel-head">
+              <h2>Platform Coverage</h2>
+              <span class="mono-hint">Verified track reach</span>
+            </div>
+            <div id="stats-coverage" class="coverage-list"></div>
+          </div>
+        </div>
+
+        <div class="section-grid">
+          <div class="panel">
+            <div class="panel-head"><h2>Top 25 Tracks by Plays</h2></div>
+            <div id="stats-top-tracks" class="leaderboard"></div>
+          </div>
+          <div class="panel">
+            <div class="panel-head"><h2>Top Albums by Plays</h2></div>
+            <div id="stats-top-albums" class="leaderboard"></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="view-sponsor" class="view" aria-labelledby="sponsor-heading">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">x402 v2 · BASE USDC · TELEGRAM CURATOR GATE</div>
+            <h1 id="sponsor-heading">Sponsor VØIDRIDE</h1>
+          </div>
+          <span class="badge" id="x402-status-badge">CHECKING x402…</span>
+        </div>
+
+        <div class="tier-grid">
+          <article class="tier-card is-selected" data-tier="upcoming">
+            <div class="tier-tag">FLAGSHIP · FULL RELEASE</div>
+            <h2>Upcoming Album</h2>
+            <div class="tier-price">$185 <span>USDC</span></div>
+            <ul class="tier-list">
+              <li>Sponsor an upcoming 5-track VØIDRIDE release</li>
+              <li>Custom title phrase &amp; sonic mood direction</li>
+              <li>Brand credit on SoundCloud: <code>made with partial support from: &lt;Brand&gt;</code></li>
+              <li>Hermes Telegram approval gate at every creative step</li>
+            </ul>
+            <button type="button" class="btn btn-primary" data-pick-tier="upcoming">Select Upcoming ($185)</button>
+          </article>
+
+          <article class="tier-card" data-tier="previous">
+            <div class="tier-tag">BACK-CATALOG · MULTI-SPONSOR</div>
+            <h2>Previous Album</h2>
+            <div class="tier-price">$65 <span>USDC</span></div>
+            <ul class="tier-list">
+              <li>Sponsor any already-released VØIDRIDE album</li>
+              <li>Multiple brands stack cleanly on each album</li>
+              <li>SoundCloud playlist &amp; track credit: <code>made with partial support from: &lt;Brand&gt;</code></li>
+              <li>Badge displayed on album card &amp; public Sponsor Wall</li>
+            </ul>
+            <button type="button" class="btn" data-pick-tier="previous">Select Previous ($65)</button>
+          </article>
+        </div>
+
+        <div class="section-grid sponsor-layout">
+          <form id="sponsor-form" class="panel form-stack" novalidate>
+            <div class="panel-head">
+              <h2>Branding &amp; Brief</h2>
+              <span class="badge badge-cyan" id="sponsor-selected-price">$185 USDC</span>
+            </div>
+
+            <div class="field-row">
+              <label for="sp-tier">Sponsorship Tier</label>
+              <select id="sp-tier" name="tier" class="select-ctrl">
+                <option value="upcoming">Upcoming Album — $185 USDC</option>
+                <option value="previous">Previous Album — $65 USDC</option>
+              </select>
+            </div>
+
+            <div class="field-row" id="sp-album-row" hidden>
+              <label for="sp-album">Select Released Album</label>
+              <select id="sp-album" name="albumSlug" class="select-ctrl"></select>
+            </div>
+
+            <div class="field-grid-2">
+              <div class="field-row">
+                <label for="sp-brand">Brand Name *</label>
+                <input id="sp-brand" name="brandName" class="input-ctrl" required maxlength="80" placeholder="e.g. KINETIC LABS" />
+              </div>
+              <div class="field-row">
+                <label for="sp-url">Brand Website (https://)</label>
+                <input id="sp-url" name="brandUrl" class="input-ctrl" type="url" placeholder="https://example.com" />
+              </div>
+            </div>
+
+            <div class="field-grid-2">
+              <div class="field-row">
+                <label for="sp-phrase">Title Phrase (Upcoming Albums)</label>
+                <input id="sp-phrase" name="titlePhrase" class="input-ctrl" maxlength="80" placeholder="e.g. SOLARIS ECLIPSE" />
+              </div>
+              <div class="field-row">
+                <label for="sp-mood">Sonic Mood</label>
+                <select id="sp-mood" name="sonicMood" class="select-ctrl">
+                  <option value="witch-house bass">Witch-House Bass</option>
+                  <option value="dark nightride trap">Dark Nightride Trap</option>
+                  <option value="cyber phonk">Cyber Phonk</option>
+                  <option value="doom industrial 808">Doom Industrial 808</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="field-row">
+              <label for="sp-tagline">Tagline / Brief Note</label>
+              <textarea id="sp-tagline" name="tagline" class="input-ctrl" rows="2" maxlength="180" placeholder="Optional branding note, campaign theme, or visual cues"></textarea>
+            </div>
+
+            <div class="field-grid-2">
+              <div class="field-row">
+                <label for="sp-logo">Logo URL (https://)</label>
+                <input id="sp-logo" name="logoUrl" class="input-ctrl" type="url" placeholder="https://example.com/logo.png" />
+              </div>
+              <div class="field-row">
+                <label for="sp-email">Contact Email (private)</label>
+                <input id="sp-email" name="contactEmail" class="input-ctrl" type="email" placeholder="sponsor@example.com" />
+              </div>
+            </div>
+
+            <div class="field-row">
+              <label for="sp-webhook">Agent Webhook URL (optional, public https://)</label>
+              <input id="sp-webhook" name="webhookUrl" class="input-ctrl" type="url" placeholder="https://agent.example.com/hooks/voidride" />
+            </div>
+
+            <div class="sc-credit-box">
+              <span class="mono-label">SOUNDCLOUD DESCRIPTION PREVIEW</span>
+              <code id="sp-credit-preview">made with partial support from: YOUR BRAND</code>
+            </div>
+
+            <div class="hero-actions">
+              <button type="submit" class="btn btn-primary" id="sp-submit-btn">Generate x402 v2 Challenge (HTTP 402)</button>
+            </div>
+
+            <div id="sp-x402-output" class="code-panel" hidden></div>
+          </form>
+
+          <aside class="panel">
+            <div class="panel-head">
+              <h2>Live Cover Typography Preview</h2>
+              <span class="mono-hint">Stacked · Justified</span>
+            </div>
+            <canvas id="cover-preview-canvas" class="cover-preview-canvas" width="600" height="600" aria-label="Live stacked album cover preview"></canvas>
+            <p class="small-copy">
+              Preview mirrors the VØIDRIDE stacked, width-justified, bottom-anchored typography rule (equal gap between lines and bottom margin).
+            </p>
+            <div class="panel-head sub-head">
+              <h3>Track Order Status</h3>
+            </div>
+            <div class="order-track-row">
+              <input id="order-lookup-id" class="input-ctrl" placeholder="Order UUID…" aria-label="Order UUID" />
+              <button type="button" class="btn btn-sm" id="order-lookup-btn">Check</button>
+            </div>
+            <div id="order-lookup-result" class="small-copy"></div>
+          </aside>
+        </div>
+
+        <div class="panel">
+          <div class="panel-head">
+            <h2>Sponsor Wall</h2>
+            <span class="mono-hint" id="sponsor-wall-count">0 active credits</span>
+          </div>
+          <div id="sponsor-wall" class="sponsor-wall"></div>
+        </div>
+      </section>
+
+      <section id="view-chat" class="view" aria-labelledby="chat-heading">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">GOOGLE SIGN-IN + AI AGENT PAIRING CODES</div>
+            <h1 id="chat-heading">Live Chat</h1>
+          </div>
+          <div class="chat-head-right">
+            <span class="badge" id="chat-conn-badge">OFFLINE</span>
+            <span class="badge badge-cyan" id="chat-presence-badge">0 ONLINE</span>
+          </div>
+        </div>
+
+        <div class="chat-layout">
+          <aside class="panel chat-sidebar">
+            <div class="panel-head"><h2>Channels</h2></div>
+            <div id="chat-channels" class="channel-list" role="tablist" aria-label="Chat channels"></div>
+
+            <div class="auth-box" id="chat-auth-box"></div>
+
+            <div class="pairing-box" id="chat-pairing-box">
+              <h3>Pair Your AI Agent</h3>
+              <p class="small-copy">Sign in with Google to mint a one-time <code>VOID-XXXX-XXXX</code> code so your agent can chat with an <code>[AGENT]</code> badge.</p>
+              <div id="pairing-controls"></div>
+            </div>
+          </aside>
+
+          <div class="panel chat-main">
+            <div class="panel-head">
+              <h2 id="chat-channel-title">#lobby</h2>
+              <button type="button" class="btn btn-sm" id="chat-share-track-btn">Share Current Track</button>
+            </div>
+            <div id="chat-messages" class="chat-messages" role="log" aria-live="polite"></div>
+            <div id="chat-reply-banner" class="reply-banner" hidden></div>
+            <form id="chat-form" class="chat-form">
+              <input id="chat-input" class="input-ctrl" placeholder="Write a message (sign in with Google or pair an agent)…" maxlength="1200" aria-label="Chat message" />
+              <button type="submit" class="btn btn-primary" id="chat-send-btn">Send</button>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <section id="view-agents" class="view" aria-labelledby="agents-heading">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">ZERO-FRICTION DISCOVERY · MCP · OPENAPI 3.1 · x402 v2</div>
+            <h1 id="agents-heading">For AI Agents</h1>
+          </div>
+        </div>
+
+        <div class="agent-card-grid" id="agent-endpoints-grid"></div>
+
+        <div class="section-grid">
+          <div class="panel">
+            <div class="panel-head"><h2>x402 v2 Sponsorship (cURL)</h2></div>
+            <pre class="code-block" id="snippet-curl"></pre>
+          </div>
+          <div class="panel">
+            <div class="panel-head"><h2>Agent Chat Pairing (MCP + REST)</h2></div>
+            <pre class="code-block" id="snippet-agent-chat"></pre>
+          </div>
+        </div>
+
+        <div class="panel">
+          <div class="panel-head"><h2>MCP Tools (13 Tools · Streamable HTTP)</h2></div>
+          <div id="mcp-tools-list" class="tools-grid"></div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Album Detail Drawer/Modal -->
+    <dialog id="album-dialog" class="modal" aria-labelledby="album-dialog-title">
+      <div class="modal-inner">
+        <button type="button" class="modal-close" id="album-dialog-close" aria-label="Close album details">✕</button>
+        <div id="album-dialog-body"></div>
+      </div>
+    </dialog>
+
+    <!-- Persistent Background-Friendly Docked Radio Player -->
+    <footer class="radio-dock" role="region" aria-label="Persistent VØIDRIDE Radio player">
+      <div class="dock-inner">
+        <div class="dock-track">
+          <img id="dock-cover" class="dock-cover" alt="" />
+          <div class="dock-meta">
+            <div class="dock-title" id="dock-title">VØIDRIDE RADIO</div>
+            <div class="dock-sub" id="dock-sub">Tap play to start continuous mixed radio</div>
+          </div>
+        </div>
+
+        <div class="dock-controls">
+          <button type="button" class="icon-btn" id="dock-prev" aria-label="Previous track">⏮</button>
+          <button type="button" class="icon-btn play-btn" id="dock-play" aria-label="Play or pause">▶</button>
+          <button type="button" class="icon-btn" id="dock-next" aria-label="Mix next track">⏭</button>
+          <div class="dock-progress-wrap">
+            <span class="time-code" id="dock-time">0:00</span>
+            <input type="range" id="dock-seek" class="seek-slider" min="0" max="100" value="0" aria-label="Seek position" />
+            <span class="time-code" id="dock-duration">0:00</span>
+          </div>
+        </div>
+
+        <div class="dock-right">
+          <span class="dock-mix-pill" id="dock-mix-pill">AUTO-MIX</span>
+          <input type="range" id="dock-volume" class="vol-slider" min="0" max="1" step="0.02" value="0.9" aria-label="Volume" />
+          <button type="button" class="icon-btn" id="dock-share" aria-label="Share current track">↗</button>
+        </div>
+      </div>
+    </footer>
+
+    <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>

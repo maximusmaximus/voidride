@@ -1,0 +1,11 @@
+{
+  "updated_at": null,
+  "credit_prefix": "made with partial support from:",
+  "pricing": {
+    "upcoming_usd": 185,
+    "previous_usd": 65,
+    "currency": "USDC",
+    "network": "eip155:8453"
+  },
+  "sponsorships": []
+}
