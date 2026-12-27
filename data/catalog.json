@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-27T17:19:10Z",
+  "generated_at": "2026-12-27T23:19:13Z",
   "artist": {
     "name": "VØIDRIDE",
     "slug": "voidride",
@@ -24,7 +24,7 @@
     "soundcloud_tracks": 203,
     "soundcloud_playlists": 39,
     "singles": 0,
-    "apple_music_singles": 38,
+    "apple_music_singles": 53,
     "deezer_matched": 49
   },
   "platforms": [
@@ -121,7 +121,7 @@
       "track_count": 5,
       "duration_ms": 1114203,
       "stats": {
-        "plays": 152,
+        "plays": 232,
         "likes": 3,
         "reposts": 0,
         "comments": 0,
@@ -154,7 +154,7 @@
           "stream_source": null,
           "stream_is_full": false,
           "stats": {
-            "plays": 13,
+            "plays": 17,
             "likes": 0,
             "reposts": 0,
             "comments": 0,
@@ -190,7 +190,7 @@
           "stream_source": null,
           "stream_is_full": false,
           "stats": {
-            "plays": 30,
+            "plays": 52,
             "likes": 0,
             "reposts": 0,
             "comments": 0,
@@ -226,7 +226,7 @@
           "stream_source": null,
           "stream_is_full": false,
           "stats": {
-            "plays": 18,
+            "plays": 33,
             "likes": 0,
             "reposts": 0,
             "comments": 0,
@@ -262,7 +262,7 @@
           "stream_source": null,
           "stream_is_full": false,
           "stats": {
-            "plays": 13,
+            "plays": 29,
             "likes": 0,
             "reposts": 0,
             "comments": 0,
@@ -298,7 +298,7 @@
           "stream_source": null,
           "stream_is_full": false,
           "stats": {
-            "plays": 78,
+            "plays": 101,
             "likes": 3,
             "reposts": 0,
             "comments": 0,
@@ -330,7 +330,7 @@
       "track_count": 5,
       "duration_ms": 1114126,
       "stats": {
-        "plays": 545,
+        "plays": 607,
         "likes": 12,
         "reposts": 0,
         "comments": 0,
@@ -363,7 +363,7 @@
           "stream_source": null,
           "stream_is_full": false,
           "stats": {
-            "plays": 128,
+            "plays": 129,
             "likes": 2,
             "reposts": 0,
             "comments": 0,
@@ -399,7 +399,7 @@
           "stream_source": null,
           "stream_is_full": false,
           "stats": {
-            "plays": 109,
+            "plays": 119,
             "likes": 2,
             "reposts": 0,
             "comments": 0,
@@ -435,7 +435,7 @@
           "stream_source": null,
           "stream_is_full": false,
           "stats": {
-            "plays": 99,
+            "plays": 110,
             "likes": 4,
             "reposts": 0,
             "comments": 0,
@@ -471,7 +471,7 @@
           "stream_source": null,
           "stream_is_full": false,
           "stats": {
-            "plays": 108,
+            "plays": 125,
             "likes": 2,
             "reposts": 0,
             "comments": 0,
@@ -507,7 +507,7 @@
           "stream_source": null,
           "stream_is_full": false,
           "stats": {
-            "plays": 101,
+            "plays": 124,
             "likes": 2,
             "reposts": 0,
             "comments": 0,
@@ -539,7 +539,7 @@
       "track_count": 5,
       "duration_ms": 1088238,
       "stats": {
-        "plays": 778,
+        "plays": 780,
         "likes": 8,
         "reposts": 0,
         "comments": 0,
@@ -680,7 +680,7 @@
           "stream_source": "r2_flac",
           "stream_is_full": true,
           "stats": {
-            "plays": 144,
+            "plays": 146,
             "likes": 2,
             "reposts": 0,
             "comments": 0,
@@ -724,7 +724,7 @@
           },
           "links": {
             "soundcloud": "https://soundcloud.com/ridethevoid/short-circuit",
-            "apple_music": null,
+            "apple_music": "https://music.apple.com/us/album/short-circuit/6852668749?i=6852668750",
             "deezer": "https://www.deezer.com/album/1178650491",
             "youtube_music": "https://music.youtube.com/channel/UCjaN7on-RO-AwzxnFB-UFbQ",
             "r2_mp3": null,
@@ -957,7 +957,7 @@
       "track_count": 5,
       "duration_ms": 1090040,
       "stats": {
-        "plays": 889,
+        "plays": 890,
         "likes": 8,
         "reposts": 0,
         "comments": 0,
@@ -998,7 +998,7 @@
           },
           "links": {
             "soundcloud": "https://soundcloud.com/ridethevoid/carbon-lattice",
-            "apple_music": null,
+            "apple_music": "https://music.apple.com/us/album/carbon-lattice/6852669013?i=6852669014",
             "deezer": "https://www.deezer.com/album/1178650101",
             "youtube_music": "https://music.youtube.com/channel/UCjaN7on-RO-AwzxnFB-UFbQ",
             "r2_mp3": null,
@@ -1034,7 +1034,7 @@
           },
           "links": {
             "soundcloud": "https://soundcloud.com/ridethevoid/molecular-chain",
-            "apple_music": null,
+            "apple_music": "https://music.apple.com/us/album/molecular-chain/6852668930?i=6852668931",
             "deezer": "https://www.deezer.com/album/1178649831",
             "youtube_music": "https://music.youtube.com/channel/UCjaN7on-RO-AwzxnFB-UFbQ",
             "r2_mp3": null,
@@ -1062,7 +1062,7 @@
           "stream_source": "r2_flac",
           "stream_is_full": true,
           "stats": {
-            "plays": 257,
+            "plays": 258,
             "likes": 3,
             "reposts": 0,
             "comments": 0,
@@ -1070,7 +1070,7 @@
           },
           "links": {
             "soundcloud": "https://soundcloud.com/ridethevoid/static-bond",
-            "apple_music": null,
+            "apple_music": "https://music.apple.com/us/album/static-bond/6852734490?i=6852734491",
             "deezer": "https://www.deezer.com/album/1178781111",
             "youtube_music": "https://music.youtube.com/channel/UCjaN7on-RO-AwzxnFB-UFbQ",
             "r2_mp3": null,
@@ -1106,9 +1106,9 @@
           },
           "links": {
             "soundcloud": "https://soundcloud.com/ridethevoid/alloy-core",
-            "apple_music": null,
+            "apple_music": "https://music.apple.com/us/album/alloy-core/6852734710?i=6852734711",
             "deezer": null,
-            "youtube_music": null,
+            "youtube_music": "https://music.youtube.com/channel/UCjaN7on-RO-AwzxnFB-UFbQ",
             "r2_mp3": null,
             "r2_flac": "https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/graphite-spine/audio/04_ALLOY_CORE_MASTER.flac",
             "spotify": null
@@ -1142,7 +1142,7 @@
           },
           "links": {
             "soundcloud": "https://soundcloud.com/ridethevoid/crystal-fracture",
-            "apple_music": null,
+            "apple_music": "https://music.apple.com/us/album/crystal-fracture/6852734665?i=6852734666",
             "deezer": "https://www.deezer.com/album/1178780791",
             "youtube_music": "https://music.youtube.com/channel/UCjaN7on-RO-AwzxnFB-UFbQ",
             "r2_mp3": null,
@@ -1207,7 +1207,7 @@
           },
           "links": {
             "soundcloud": "https://soundcloud.com/ridethevoid/cold-aisle",
-            "apple_music": null,
+            "apple_music": "https://music.apple.com/us/album/cold-aisle/6852668479?i=6852668480",
             "deezer": "https://www.deezer.com/album/1178649631",
             "youtube_music": "https://music.youtube.com/channel/UCjaN7on-RO-AwzxnFB-UFbQ",
             "r2_mp3": null,
@@ -1243,7 +1243,7 @@
           },
           "links": {
             "soundcloud": "https://soundcloud.com/ridethevoid/red-led",
-            "apple_music": null,
+            "apple_music": "https://music.apple.com/us/album/red-led/6852668601?i=6852668602",
             "deezer": "https://www.deezer.com/album/1178649781",
             "youtube_music": "https://music.youtube.com/channel/UCjaN7on-RO-AwzxnFB-UFbQ",
             "r2_mp3": null,
@@ -1279,7 +1279,7 @@
           },
           "links": {
             "soundcloud": "https://soundcloud.com/ridethevoid/server-hum",
-            "apple_music": null,
+            "apple_music": "https://music.apple.com/us/album/server-hum/6852668613?i=6852668614",
             "deezer": "https://www.deezer.com/album/1178649821",
             "youtube_music": "https://music.youtube.com/channel/UCjaN7on-RO-AwzxnFB-UFbQ",
             "r2_mp3": null,
@@ -1315,7 +1315,7 @@
           },
           "links": {
             "soundcloud": "https://soundcloud.com/ridethevoid/data-dark",
-            "apple_music": null,
+            "apple_music": "https://music.apple.com/us/album/data-dark/6852668486?i=6852668487",
             "deezer": "https://www.deezer.com/album/1178650331",
             "youtube_music": "https://music.youtube.com/channel/UCjaN7on-RO-AwzxnFB-UFbQ",
             "r2_mp3": null,
@@ -1351,7 +1351,7 @@
           },
           "links": {
             "soundcloud": "https://soundcloud.com/ridethevoid/leak-static",
-            "apple_music": null,
+            "apple_music": "https://music.apple.com/us/album/leak-static/6852667804?i=6852667805",
             "deezer": "https://www.deezer.com/album/1178650511",
             "youtube_music": "https://music.youtube.com/channel/UCjaN7on-RO-AwzxnFB-UFbQ",
             "r2_mp3": null,
@@ -1416,7 +1416,7 @@
           },
           "links": {
             "soundcloud": "https://soundcloud.com/ridethevoid/short-circuit",
-            "apple_music": null,
+            "apple_music": "https://music.apple.com/us/album/short-circuit/6852668749?i=6852668750",
             "deezer": "https://www.deezer.com/album/1178650491",
             "youtube_music": "https://music.youtube.com/channel/UCjaN7on-RO-AwzxnFB-UFbQ",
             "r2_mp3": null,
@@ -1452,7 +1452,7 @@
           },
           "links": {
             "soundcloud": "https://soundcloud.com/ridethevoid/blue-plasma",
-            "apple_music": null,
+            "apple_music": "https://music.apple.com/us/album/blue-plasma/6852668668?i=6852668669",
             "deezer": "https://www.deezer.com/album/1178649571",
             "youtube_music": "https://music.youtube.com/channel/UCjaN7on-RO-AwzxnFB-UFbQ",
             "r2_mp3": null,
@@ -1488,7 +1488,7 @@
           },
           "links": {
             "soundcloud": "https://soundcloud.com/ridethevoid/insulator-break",
-            "apple_music": null,
+            "apple_music": "https://music.apple.com/us/album/insulator-break/6852668522?i=6852668523",
             "deezer": "https://www.deezer.com/album/1178650011",
             "youtube_music": "https://music.youtube.com/channel/UCjaN7on-RO-AwzxnFB-UFbQ",
             "r2_mp3": null,
@@ -1524,7 +1524,7 @@
           },
           "links": {
             "soundcloud": "https://soundcloud.com/ridethevoid/grid-surge",
-            "apple_music": null,
+            "apple_music": "https://music.apple.com/us/album/grid-surge/6852668783?i=6852668784",
             "deezer": "https://www.deezer.com/album/1178649941",
             "youtube_music": "https://music.youtube.com/channel/UCjaN7on-RO-AwzxnFB-UFbQ",
             "r2_mp3": null,
@@ -1560,7 +1560,7 @@
           },
           "links": {
             "soundcloud": "https://soundcloud.com/ridethevoid/lightning-rod",
-            "apple_music": null,
+            "apple_music": "https://music.apple.com/us/album/lightning-rod/6852667488?i=6852667489",
             "deezer": "https://www.deezer.com/album/1178650351",
             "youtube_music": "https://music.youtube.com/channel/UCjaN7on-RO-AwzxnFB-UFbQ",
             "r2_mp3": null,
@@ -2211,7 +2211,7 @@
       "track_count": 5,
       "duration_ms": 1084163,
       "stats": {
-        "plays": 699,
+        "plays": 700,
         "likes": 10,
         "reposts": 0,
         "comments": 2,
@@ -2244,7 +2244,7 @@
           "stream_source": "r2_flac",
           "stream_is_full": true,
           "stats": {
-            "plays": 138,
+            "plays": 139,
             "likes": 3,
             "reposts": 0,
             "comments": 1,

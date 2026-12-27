@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0.0",
-  "recorded_at": "2026-12-27T17:19:10Z",
+  "recorded_at": "2026-12-27T23:19:13Z",
   "snapshot_date": "2026-12-27",
   "totals": {
-    "plays": 30874,
+    "plays": 31020,
     "likes": 413,
     "reposts": 14,
     "comments": 16,
@@ -14,7 +14,7 @@
   },
   "platform_coverage": {
     "soundcloud": 203,
-    "apple_music": 38,
+    "apple_music": 53,
     "deezer": 49,
     "r2_mp3": 62,
     "r2_flac": 161,
@@ -87,7 +87,7 @@
       "title": "STATIC BOND",
       "album_title": "GRAPHITE SPINE",
       "album_slug": "graphite-spine",
-      "plays": 257,
+      "plays": 258,
       "likes": 3,
       "reposts": 0,
       "comments": 0,
@@ -549,7 +549,7 @@
     {
       "slug": "graphite-spine",
       "title": "GRAPHITE SPINE",
-      "plays": 889,
+      "plays": 890,
       "likes": 8,
       "track_count": 5,
       "cover_url": "https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/graphite-spine/artwork/album_cover.jpg",
@@ -648,7 +648,7 @@
     {
       "slug": "neon-voltage",
       "title": "NEON VOLTAGE",
-      "plays": 778,
+      "plays": 780,
       "likes": 8,
       "track_count": 5,
       "cover_url": "https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/neon-voltage/artwork/album_cover.jpg",
