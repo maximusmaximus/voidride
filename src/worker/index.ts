@@ -427,14 +427,33 @@ async function handleRequest(request: Request, env: Env, ctx: ExecutionContext):
   const shareMatch = /^\/s\/(track|album)\/([a-z0-9-]+)$/.exec(path);
   if (shareMatch) {
     const [, kind, slug] = shareMatch;
+    const label = slug.replaceAll("-", " ").toUpperCase();
     const ogImg = kind === "album" ? `${baseUrl}/og/album/${slug}.png` : `${baseUrl}/og/radio.png`;
+    const canonical = `${baseUrl}/s/${kind}/${slug}`;
     const target = kind === "album" ? `${baseUrl}/?view=catalog&album=${encodeURIComponent(slug)}` : `${baseUrl}/?view=radio&track=${encodeURIComponent(slug)}`;
+    const desc =
+      kind === "album"
+        ? `Stream ${label} by VØIDRIDE, inspect listen stats, or sponsor this album for $65 USDC via x402 v2.`
+        : `Listen to ${label} on VØIDRIDE RADIO — mixed continuously across the entire catalog.`;
+    const ogType = kind === "album" ? "music.album" : "music.song";
     const html = `<!doctype html><html lang="en"><head><meta charset="utf-8" />
-<meta property="og:title" content="VØIDRIDE — ${escHtml(slug.replaceAll("-", " ").toUpperCase())}" />
-<meta property="og:description" content="Listen on VØIDRIDE RADIO — mixed continuously across the entire catalog." />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<meta property="og:site_name" content="VØIDRIDE" />
+<meta property="og:type" content="${ogType}" />
+<meta property="og:url" content="${escHtml(canonical)}" />
+<meta property="og:title" content="VØIDRIDE — ${escHtml(label)}" />
+<meta property="og:description" content="${escHtml(desc)}" />
 <meta property="og:image" content="${escHtml(ogImg)}" />
+<meta property="og:image:type" content="image/png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="VØIDRIDE — ${escHtml(label)}" />
+<meta name="twitter:description" content="${escHtml(desc)}" />
+<meta name="twitter:image" content="${escHtml(ogImg)}" />
+<meta name="theme-color" content="#00ffe1" />
 <meta http-equiv="refresh" content="0;url=${escHtml(target)}" />
-<title>VØIDRIDE</title></head><body><a href="${escHtml(target)}">Opening VØIDRIDE...</a></body></html>`;
+<title>VØIDRIDE — ${escHtml(label)}</title></head><body><a href="${escHtml(target)}">Opening VØIDRIDE…</a></body></html>`;
     return new Response(html, { headers: { "Content-Type": "text/html; charset=utf-8", ...securityHeaders() } });
   }
 

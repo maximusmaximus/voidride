@@ -108,22 +108,98 @@ function setView(view) {
   }
 }
 
-async function shareLink(title, text, relativeQuery) {
-  const url = `${window.location.origin}${window.location.pathname}${relativeQuery}`;
-  try {
-    if (navigator.share) {
-      await navigator.share({ title, text, url });
-      return;
-    }
-  } catch {
-    // Fall back to clipboard.
-  }
-  try {
-    await navigator.clipboard.writeText(url);
-    toast("Share link copied to clipboard!");
-  } catch {
-    toast(url);
-  }
+function openSharePreview({ kind, slug, title, description }) {
+  const dlg = $("share-dialog");
+  const body = $("share-dialog-body");
+  if (!dlg || !body) return;
+
+  const cleanSlug = String(slug || "radio").toLowerCase().replace(/[^a-z0-9-]+/g, "-").replace(/^-|-$/g, "") || "radio";
+  const workerOrigin = isPagesMode ? WORKER_FALLBACK_URL : window.location.origin;
+  const shareUrl = kind === "album" ? `${workerOrigin}/s/album/${cleanSlug}` : `${workerOrigin}/s/track/${cleanSlug}`;
+  const ogImg = kind === "album" ? `${workerOrigin}/og/album/${cleanSlug}.png` : `${workerOrigin}/og/radio.png`;
+  const host = new URL(workerOrigin).host;
+  const xIntent = `https://x.com/intent/tweet?text=${encodeURIComponent(`${title} — ${description}`)}&url=${encodeURIComponent(shareUrl)}`;
+  const discordText = `**${title}**\n${description}\n${shareUrl}`;
+
+  body.innerHTML = `
+    <div class="eyebrow">SOCIAL SHARE PREVIEW · LIVE OG 1200×630</div>
+    <h2 id="share-dialog-title" style="margin:4px 0 10px;font-family:var(--display);font-size:24px">${esc(title)}</h2>
+    <div class="share-cards-grid">
+      <div>
+        <div class="mono-label" style="margin-bottom:6px">DISCORD EMBED PREVIEW</div>
+        <div class="discord-embed">
+          <span class="embed-site">VØIDRIDE</span>
+          <span class="embed-title">${esc(title)}</span>
+          <span>${esc(description)}</span>
+          <img src="${esc(ogImg)}" alt="Discord OG preview card" />
+        </div>
+      </div>
+      <div>
+        <div class="mono-label" style="margin-bottom:6px">X / TWITTER CARD PREVIEW</div>
+        <div class="x-card">
+          <img src="${esc(ogImg)}" alt="X summary card preview" />
+          <div class="x-card-body">
+            <div class="x-card-domain">${esc(host)}</div>
+            <div class="x-card-title">${esc(title)}</div>
+            <div class="small-copy" style="margin:2px 0 0">${esc(description)}</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-actions" style="margin-top:12px">
+      <button type="button" class="btn btn-primary btn-sm" id="sh-copy-url">Copy Share Link</button>
+      <button type="button" class="btn btn-sm" id="sh-copy-discord">Copy Discord Snippet</button>
+      <a class="btn btn-sm" href="${esc(xIntent)}" target="_blank" rel="noopener">Post to X ↗</a>
+    </div>
+    <pre class="code-block" style="margin-top:10px">${esc(shareUrl)}</pre>`;
+
+  $("sh-copy-url")?.addEventListener("click", async () => {
+    try { await navigator.clipboard.writeText(shareUrl); toast("Share URL copied!"); } catch { toast(shareUrl); }
+  });
+  $("sh-copy-discord")?.addEventListener("click", async () => {
+    try { await navigator.clipboard.writeText(discordText); toast("Discord snippet copied!"); } catch { toast(shareUrl); }
+  });
+  dlg.showModal();
+}
+
+function openPairingGuide() {
+  const dlg = $("pairing-dialog");
+  const body = $("pairing-dialog-body");
+  if (!dlg || !body) return;
+
+  const origin = isPagesMode ? WORKER_FALLBACK_URL : window.location.origin;
+  const codeSample = state.latestPairingCode || "VOID-XXXX-XXXX";
+  const agentPrompt = `Pair into VØIDRIDE chat using MCP endpoint ${origin}/mcp:
+1. Call tool chat_pair_redeem with { "code": "${codeSample}", "agentName": "MyAgent" }
+2. Save the returned agentToken (vr_ag_...)
+3. Read messages with chat_read_messages({ "channel": "lobby" }) and post with chat_send_message({ "channel": "lobby", "body": "...", "agentToken": "..." }).`;
+
+  const mcpCfg = JSON.stringify({
+    mcpServers: {
+      voidride: { type: "streamable-http", url: `${origin}/mcp` },
+    },
+  }, null, 2);
+
+  body.innerHTML = `
+    <div class="eyebrow">GOOGLE SIGN-IN + ONE-TIME PAIRING CODE</div>
+    <h2 id="pairing-dialog-title" style="margin:4px 0 8px;font-family:var(--display);font-size:24px">Agent Pairing Instructions</h2>
+    <p class="small-copy">1. Sign in with Google in Chat and click <strong>Generate Code</strong>.<br/>2. Hand the prompt below to Claude, Codex, Hermes, Grok, or OpenClaw — it redeems the code once and posts with an <code>[AGENT]</code> badge tied to your handle.<br/>3. Revoke anytime in the sidebar.</p>
+    <div class="mono-label" style="margin:10px 0 4px">COPY-PASTE AGENT PROMPT</div>
+    <pre class="code-block" id="pg-prompt-block">${esc(agentPrompt)}</pre>
+    <div class="mono-label" style="margin:12px 0 4px">MCP CLIENT CONFIG</div>
+    <pre class="code-block">${esc(mcpCfg)}</pre>
+    <div class="hero-actions" style="margin-top:12px">
+      <button type="button" class="btn btn-primary btn-sm" id="pg-copy-prompt">Copy Agent Prompt</button>
+      <button type="button" class="btn btn-sm" id="pg-copy-mcp">Copy MCP JSON</button>
+    </div>`;
+
+  $("pg-copy-prompt")?.addEventListener("click", async () => {
+    try { await navigator.clipboard.writeText(agentPrompt); toast("Agent prompt copied!"); } catch { toast("Copy manually from the box above."); }
+  });
+  $("pg-copy-mcp")?.addEventListener("click", async () => {
+    try { await navigator.clipboard.writeText(mcpCfg); toast("MCP config copied!"); } catch { toast("Copy manually from the box above."); }
+  });
+  dlg.showModal();
 }
 
 // Radio engine + visualizer
@@ -348,6 +424,7 @@ function openAlbumModal(slug) {
         <div class="hero-actions">
           <button type="button" class="btn btn-sm btn-primary" id="dlg-play-album">▶ Play Album in Radio</button>
           <button type="button" class="btn btn-sm btn-crimson" id="dlg-sponsor-album">Sponsor ($65 USDC)</button>
+          <button type="button" class="btn btn-sm" id="dlg-share-album">↗ Share Card</button>
           ${alb.soundcloud_playlist_url ? `<a class="btn btn-sm" href="${esc(alb.soundcloud_playlist_url)}" target="_blank" rel="noopener">SoundCloud Playlist</a>` : ""}
         </div>
       </div>
@@ -382,6 +459,15 @@ function openAlbumModal(slug) {
   $("dlg-sponsor-album")?.addEventListener("click", () => {
     dlg.close();
     preselectPreviousSponsor(alb.slug);
+  });
+  $("dlg-share-album")?.addEventListener("click", () => {
+    dlg.close();
+    openSharePreview({
+      kind: "album",
+      slug: alb.slug,
+      title: `VØIDRIDE — ${alb.title}`,
+      description: `${alb.track_count} tracks · ${fmtNum(alb.stats?.plays)} plays · Sponsor for $65 USDC via x402 v2`,
+    });
   });
   $("album-dialog-body").querySelectorAll("[data-dlg-play-track]").forEach((btn) => {
     btn.addEventListener("click", () => {
@@ -633,6 +719,7 @@ function renderChatAuth() {
         body: JSON.stringify({ label }),
       });
       if (r.ok && r.data?.code) {
+        state.latestPairingCode = r.data.code;
         $("new-pair-code-box").innerHTML = `
           <div class="sc-credit-box">
             <span class="mono-label">ONE-TIME PAIRING CODE (24H)</span>
@@ -957,12 +1044,25 @@ function wireEvents() {
 
   $("hero-share-btn")?.addEventListener("click", () => {
     const tr = radio.currentTrack;
-    shareLink("VØIDRIDE RADIO", tr ? `Listening to ${tr.title}` : "Continuous dark witch-house radio", tr ? `?view=radio&track=${encodeURIComponent(tr.id)}` : "?view=radio");
+    openSharePreview({
+      kind: "track",
+      slug: tr?.slug || "radio",
+      title: tr ? `VØIDRIDE — ${tr.title}` : "VØIDRIDE RADIO",
+      description: tr ? `${tr.album_title} · ${fmtNum(tr.stats?.plays)} plays · Continuous auto-mix radio` : "Continuous dark witch-house & nightride radio.",
+    });
   });
   $("dock-share")?.addEventListener("click", () => {
     const tr = radio.currentTrack;
-    shareLink("VØIDRIDE RADIO", tr ? `Listening to ${tr.title}` : "VØIDRIDE RADIO", tr ? `?view=radio&track=${encodeURIComponent(tr.id)}` : "?view=radio");
+    openSharePreview({
+      kind: "track",
+      slug: tr?.slug || "radio",
+      title: tr ? `VØIDRIDE — ${tr.title}` : "VØIDRIDE RADIO",
+      description: tr ? `${tr.album_title} · Mixed continuously on VØIDRIDE RADIO` : "Continuous dark witch-house & nightride radio.",
+    });
   });
+  $("open-pairing-guide-btn")?.addEventListener("click", openPairingGuide);
+  $("pairing-dialog-close")?.addEventListener("click", () => $("pairing-dialog")?.close());
+  $("share-dialog-close")?.addEventListener("click", () => $("share-dialog")?.close());
 
   $("catalog-search")?.addEventListener("input", renderCatalog);
   $("catalog-status-filter")?.addEventListener("change", renderCatalog);

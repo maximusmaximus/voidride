@@ -42,7 +42,16 @@ test("portal loads all views cleanly with zero overflow and interactive cover pr
 
   await goToNav(page, "Chat");
   await expect(page.locator("#chat-channel-title")).toHaveText("#lobby");
+  await page.locator("#open-pairing-guide-btn").click();
+  await expect(page.locator("#pairing-dialog")).toBeVisible();
+  await page.locator("#pairing-dialog-close").click();
   await checkNoOverflow("chat");
+
+  await goToNav(page, "Radio");
+  await page.locator("#hero-share-btn").click();
+  await expect(page.locator("#share-dialog .discord-embed")).toBeVisible();
+  await expect(page.locator("#share-dialog .x-card")).toBeVisible();
+  await page.locator("#share-dialog-close").click();
 
   await goToNav(page, "Agents");
   await expect(page.locator("#mcp-tools-list .tool-item")).toHaveCount(13);

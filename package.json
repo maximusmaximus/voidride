@@ -8,7 +8,7 @@
     "dev": "vite",
     "dev:worker": "npx wrangler dev",
     "build": "node scripts/prepare-public-data.mjs && vite build",
-    "build:pages": "node scripts/prepare-public-data.mjs && VITE_PAGES_MODE=1 vite build --base=./",
+    "build:pages": "node scripts/build-pages.mjs",
     "types": "npx wrangler types",
     "typecheck": "tsc --noEmit",
     "test": "node --test tests/unit/*.test.mjs",

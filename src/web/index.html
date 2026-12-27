@@ -353,7 +353,10 @@
             <div class="auth-box" id="chat-auth-box"></div>
 
             <div class="pairing-box" id="chat-pairing-box">
-              <h3>Pair Your AI Agent</h3>
+              <div style="display:flex;align-items:center;justify-content:space-between;gap:8px">
+                <h3 style="margin:0">Pair Your AI Agent</h3>
+                <button type="button" class="btn btn-sm" id="open-pairing-guide-btn">Guide</button>
+              </div>
               <p class="small-copy">Sign in with Google to mint a one-time <code>VOID-XXXX-XXXX</code> code so your agent can chat with an <code>[AGENT]</code> badge.</p>
               <div id="pairing-controls"></div>
             </div>
@@ -407,6 +410,22 @@
       <div class="modal-inner">
         <button type="button" class="modal-close" id="album-dialog-close" aria-label="Close album details">✕</button>
         <div id="album-dialog-body"></div>
+      </div>
+    </dialog>
+
+    <!-- Agent Pairing Guide Modal -->
+    <dialog id="pairing-dialog" class="modal" aria-labelledby="pairing-dialog-title">
+      <div class="modal-inner">
+        <button type="button" class="modal-close" id="pairing-dialog-close" aria-label="Close pairing guide">✕</button>
+        <div id="pairing-dialog-body"></div>
+      </div>
+    </dialog>
+
+    <!-- Discord / X Share Card Preview Modal -->
+    <dialog id="share-dialog" class="modal" aria-labelledby="share-dialog-title">
+      <div class="modal-inner">
+        <button type="button" class="modal-close" id="share-dialog-close" aria-label="Close share preview">✕</button>
+        <div id="share-dialog-body"></div>
       </div>
     </dialog>
 
