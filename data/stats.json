@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0.0",
-  "recorded_at": "2026-12-27T11:19:11Z",
+  "recorded_at": "2026-12-27T17:19:10Z",
   "snapshot_date": "2026-12-27",
   "totals": {
-    "plays": 30747,
-    "likes": 411,
+    "plays": 30874,
+    "likes": 413,
     "reposts": 14,
     "comments": 16,
     "downloads": 13,
@@ -15,7 +15,7 @@
   "platform_coverage": {
     "soundcloud": 203,
     "apple_music": 38,
-    "deezer": 47,
+    "deezer": 49,
     "r2_mp3": 62,
     "r2_flac": 161,
     "playable_full": 161,
@@ -57,7 +57,7 @@
       "title": "FIBER OPTIC",
       "album_title": "SERVER FARM RAIN",
       "album_slug": "server-farm-rain",
-      "plays": 281,
+      "plays": 282,
       "likes": 2,
       "reposts": 0,
       "comments": 0,
@@ -83,6 +83,21 @@
       "soundcloud_url": "https://soundcloud.com/ridethevoid/v-idride-nx-n-u-th"
     },
     {
+      "id": "sc-2451251373",
+      "title": "STATIC BOND",
+      "album_title": "GRAPHITE SPINE",
+      "album_slug": "graphite-spine",
+      "plays": 257,
+      "likes": 3,
+      "reposts": 0,
+      "comments": 0,
+      "bpm": 74,
+      "key_signature": "Bb:min",
+      "artwork_url": "https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/graphite-spine/artwork/03_STATIC_BOND.jpg",
+      "stream_url": "https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/graphite-spine/audio/03_STATIC_BOND_MASTER.flac",
+      "soundcloud_url": "https://soundcloud.com/ridethevoid/static-bond"
+    },
+    {
       "id": "sc-2364900473",
       "title": "NEON CEMETERY",
       "album_title": "ORIGINS",
@@ -96,21 +111,6 @@
       "artwork_url": "https://i1.sndcdn.com/artworks-LXSGYOgY5FvCdYYG-Rb2Jfw-t500x500.jpg",
       "stream_url": null,
       "soundcloud_url": "https://soundcloud.com/ridethevoid/v-idride-neon-cemetery-3"
-    },
-    {
-      "id": "sc-2451251373",
-      "title": "STATIC BOND",
-      "album_title": "GRAPHITE SPINE",
-      "album_slug": "graphite-spine",
-      "plays": 255,
-      "likes": 3,
-      "reposts": 0,
-      "comments": 0,
-      "bpm": 74,
-      "key_signature": "Bb:min",
-      "artwork_url": "https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/graphite-spine/artwork/03_STATIC_BOND.jpg",
-      "stream_url": "https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/graphite-spine/audio/03_STATIC_BOND_MASTER.flac",
-      "soundcloud_url": "https://soundcloud.com/ridethevoid/static-bond"
     },
     {
       "id": "sc-2386286106",
@@ -237,7 +237,7 @@
       "title": "SHORT CIRCUIT",
       "album_title": "NEON VOLTAGE",
       "album_slug": "neon-voltage",
-      "plays": 221,
+      "plays": 222,
       "likes": 1,
       "reposts": 0,
       "comments": 0,
@@ -428,6 +428,21 @@
       "soundcloud_url": "https://soundcloud.com/ridethevoid/v-idride-up-dr-p"
     },
     {
+      "id": "sc-2449750965",
+      "title": "BLUE PLASMA",
+      "album_title": "VOLTAGE ARC",
+      "album_slug": "voltage-arc",
+      "plays": 187,
+      "likes": 2,
+      "reposts": 0,
+      "comments": 0,
+      "bpm": 150,
+      "key_signature": "D:maj",
+      "artwork_url": "https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/voltage-arc/artwork/02_BLUE_PLASMA.jpg",
+      "stream_url": "https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/voltage-arc/audio/02_BLUE_PLASMA_MASTER.flac",
+      "soundcloud_url": "https://soundcloud.com/ridethevoid/blue-plasma"
+    },
+    {
       "id": "sc-2364898376",
       "title": "GHOST FREQUENCY",
       "album_title": "ORIGINS",
@@ -456,21 +471,6 @@
       "artwork_url": "https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/cherenkov-horizon/artwork/02_GRAPHITE_CORE.jpg",
       "stream_url": "https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/cherenkov-horizon/audio/02_GRAPHITE_CORE_MASTER.flac",
       "soundcloud_url": "https://soundcloud.com/ridethevoid/graphite-core"
-    },
-    {
-      "id": "sc-2449750965",
-      "title": "BLUE PLASMA",
-      "album_title": "VOLTAGE ARC",
-      "album_slug": "voltage-arc",
-      "plays": 185,
-      "likes": 2,
-      "reposts": 0,
-      "comments": 0,
-      "bpm": 150,
-      "key_signature": "D:maj",
-      "artwork_url": "https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/voltage-arc/artwork/02_BLUE_PLASMA.jpg",
-      "stream_url": "https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/voltage-arc/audio/02_BLUE_PLASMA_MASTER.flac",
-      "soundcloud_url": "https://soundcloud.com/ridethevoid/blue-plasma"
     }
   ],
   "top_albums": [
@@ -549,7 +549,7 @@
     {
       "slug": "graphite-spine",
       "title": "GRAPHITE SPINE",
-      "plays": 887,
+      "plays": 889,
       "likes": 8,
       "track_count": 5,
       "cover_url": "https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/graphite-spine/artwork/album_cover.jpg",
@@ -558,7 +558,7 @@
     {
       "slug": "server-farm-rain",
       "title": "SERVER FARM RAIN",
-      "plays": 866,
+      "plays": 867,
       "likes": 8,
       "track_count": 5,
       "cover_url": "https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/server-farm-rain/artwork/album_cover.jpg",
@@ -639,7 +639,7 @@
     {
       "slug": "voltage-arc",
       "title": "VOLTAGE ARC",
-      "plays": 803,
+      "plays": 806,
       "likes": 8,
       "track_count": 5,
       "cover_url": "https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/voltage-arc/artwork/album_cover.jpg",
@@ -648,7 +648,7 @@
     {
       "slug": "neon-voltage",
       "title": "NEON VOLTAGE",
-      "plays": 777,
+      "plays": 778,
       "likes": 8,
       "track_count": 5,
       "cover_url": "https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/neon-voltage/artwork/album_cover.jpg",
