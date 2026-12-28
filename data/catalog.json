@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-28T11:19:15Z",
+  "generated_at": "2026-12-28T17:19:13Z",
   "artist": {
     "name": "VØIDRIDE",
     "slug": "voidride",
@@ -121,7 +121,7 @@
       "track_count": 5,
       "duration_ms": 1114203,
       "stats": {
-        "plays": 389,
+        "plays": 445,
         "likes": 3,
         "reposts": 0,
         "comments": 0,
@@ -154,7 +154,7 @@
           "stream_source": null,
           "stream_is_full": false,
           "stats": {
-            "plays": 23,
+            "plays": 26,
             "likes": 0,
             "reposts": 0,
             "comments": 0,
@@ -190,7 +190,7 @@
           "stream_source": null,
           "stream_is_full": false,
           "stats": {
-            "plays": 87,
+            "plays": 110,
             "likes": 0,
             "reposts": 0,
             "comments": 0,
@@ -226,7 +226,7 @@
           "stream_source": null,
           "stream_is_full": false,
           "stats": {
-            "plays": 59,
+            "plays": 73,
             "likes": 0,
             "reposts": 0,
             "comments": 0,
@@ -262,7 +262,7 @@
           "stream_source": null,
           "stream_is_full": false,
           "stats": {
-            "plays": 73,
+            "plays": 87,
             "likes": 0,
             "reposts": 0,
             "comments": 0,
@@ -298,7 +298,7 @@
           "stream_source": null,
           "stream_is_full": false,
           "stats": {
-            "plays": 147,
+            "plays": 149,
             "likes": 3,
             "reposts": 0,
             "comments": 0,
@@ -330,7 +330,7 @@
       "track_count": 5,
       "duration_ms": 1114126,
       "stats": {
-        "plays": 633,
+        "plays": 634,
         "likes": 12,
         "reposts": 0,
         "comments": 0,
@@ -399,7 +399,7 @@
           "stream_source": null,
           "stream_is_full": false,
           "stats": {
-            "plays": 124,
+            "plays": 125,
             "likes": 2,
             "reposts": 0,
             "comments": 0,
@@ -1793,7 +1793,7 @@
       "track_count": 5,
       "duration_ms": 1113969,
       "stats": {
-        "plays": 846,
+        "plays": 848,
         "likes": 1,
         "reposts": 0,
         "comments": 0,
@@ -1826,7 +1826,7 @@
           "stream_source": "r2_flac",
           "stream_is_full": true,
           "stats": {
-            "plays": 179,
+            "plays": 181,
             "likes": 1,
             "reposts": 0,
             "comments": 0,
@@ -3256,7 +3256,7 @@
       "track_count": 5,
       "duration_ms": 1300038,
       "stats": {
-        "plays": 402,
+        "plays": 403,
         "likes": 7,
         "reposts": 0,
         "comments": 0,
@@ -3397,7 +3397,7 @@
           "stream_source": "r2_flac",
           "stream_is_full": true,
           "stats": {
-            "plays": 149,
+            "plays": 150,
             "likes": 5,
             "reposts": 0,
             "comments": 0,
