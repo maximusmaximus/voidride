@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0.0",
-  "recorded_at": "2026-12-28T17:19:13Z",
+  "recorded_at": "2026-12-28T23:19:12Z",
   "snapshot_date": "2026-12-28",
   "totals": {
-    "plays": 31274,
-    "likes": 413,
+    "plays": 31328,
+    "likes": 412,
     "reposts": 14,
     "comments": 16,
     "downloads": 13,
@@ -282,7 +282,7 @@
       "title": "GRAVITY LOCK",
       "album_title": "MARS DESCENT",
       "album_slug": "mars-descent",
-      "plays": 211,
+      "plays": 212,
       "likes": 3,
       "reposts": 0,
       "comments": 0,
@@ -308,6 +308,21 @@
       "soundcloud_url": "https://soundcloud.com/ridethevoid/v-idride-phantom-lane"
     },
     {
+      "id": "sc-2435876484",
+      "title": "VAULT BREACH",
+      "album_title": "CRYPTO VAULT",
+      "album_slug": "crypto-vault",
+      "plays": 197,
+      "likes": 3,
+      "reposts": 0,
+      "comments": 1,
+      "bpm": 126,
+      "key_signature": "D:min",
+      "artwork_url": "https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/crypto-vault/artwork/05_VAULT_BREACH.jpg",
+      "stream_url": "https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/crypto-vault/audio/05_VAULT_BREACH_MASTER.flac",
+      "soundcloud_url": "https://soundcloud.com/ridethevoid/vault-breach"
+    },
+    {
       "id": "sc-2389953561",
       "title": "PLASMA SHEAR",
       "album_title": "MARS DESCENT",
@@ -321,21 +336,6 @@
       "artwork_url": "https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/mars-descent/artwork/04_PLASMA_SHEAR.jpg",
       "stream_url": "https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/mars-descent/audio/04_PLASMA_SHEAR_MASTER.mp3",
       "soundcloud_url": "https://soundcloud.com/ridethevoid/plasma-shear"
-    },
-    {
-      "id": "sc-2435876484",
-      "title": "VAULT BREACH",
-      "album_title": "CRYPTO VAULT",
-      "album_slug": "crypto-vault",
-      "plays": 196,
-      "likes": 3,
-      "reposts": 0,
-      "comments": 1,
-      "bpm": 126,
-      "key_signature": "D:min",
-      "artwork_url": "https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/crypto-vault/artwork/05_VAULT_BREACH.jpg",
-      "stream_url": "https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/crypto-vault/audio/05_VAULT_BREACH_MASTER.flac",
-      "soundcloud_url": "https://soundcloud.com/ridethevoid/vault-breach"
     },
     {
       "id": "sc-2378244536",
@@ -531,7 +531,7 @@
     {
       "slug": "mars-descent",
       "title": "MARS DESCENT",
-      "plays": 1025,
+      "plays": 1026,
       "likes": 21,
       "track_count": 5,
       "cover_url": "https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/mars-descent/artwork/album_cover.jpg",
@@ -648,7 +648,7 @@
     {
       "slug": "neon-voltage",
       "title": "NEON VOLTAGE",
-      "plays": 785,
+      "plays": 786,
       "likes": 8,
       "track_count": 5,
       "cover_url": "https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/neon-voltage/artwork/album_cover.jpg",
