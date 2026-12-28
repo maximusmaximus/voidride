@@ -14,7 +14,8 @@
 | **Anghami** | `verified` | [Anghami](https://play.anghami.com/album/1099454576) |
 | **JOOX** | `verified` | [JOOX](https://www.joox.com/th/artist/ug7QSRSlMQyRHH7Z_oX6Hw==/songs) |
 | **Lossless R2 Archive** | `verified` | [Lossless R2 Archive](https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev) |
-| **Spotify** | `unlinked` | *(Pending link)* |
+| **Spotify** | `verified` | [Spotify](https://open.spotify.com/artist/5TbtdWFW8NTWVX7JEVmDH3) |
+| **Amazon Music** | `pending` | *(Pending claim)* |
 
 ## Sponsorships (x402 v2 · Base USDC)
 

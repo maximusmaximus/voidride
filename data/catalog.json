@@ -36,7 +36,8 @@
       "status": "verified",
       "statsCapable": true,
       "color": "#ff5500",
-      "note": "Primary catalog, full playlists, lossless uploads, live play/like/repost stats."
+      "note": "Primary catalog, full playlists, lossless uploads, live play/like/repost stats.",
+      "userId": "1729466396"
     },
     {
       "id": "apple_music",
@@ -46,7 +47,65 @@
       "status": "verified",
       "statsCapable": false,
       "color": "#fa243c",
-      "note": "Official artist catalog indexed via iTunes Lookup API with 30s previews."
+      "note": "Official artist catalog indexed via iTunes Lookup API with 30s previews.",
+      "splitProfiles": [
+        {
+          "artistId": "6804968309",
+          "url": "https://music.apple.com/us/artist/voidride/6804968309",
+          "status": "max_split_pending_merge",
+          "releases": [
+            "ENTRYWOUND"
+          ],
+          "upc": "885975984827",
+          "isrc": "QZMHK2632559",
+          "note": "Max-owned duplicate VOIDRIDE profile holding only ENTRYWOUND. Confirmed by Max on Dec 27, 2026. Remap to canonical 6804787579 requested via SoundCloud for Artists support; until merged, its releases are linked from this profile.",
+          "collectionIds": [
+            "6804968503"
+          ]
+        }
+      ],
+      "excludedProfiles": [
+        {
+          "artistId": "1896434577",
+          "name": "VOIDRIDE",
+          "reason": "Unrelated (Lunox Media). Never link or claim."
+        },
+        {
+          "artistId": "1836965267",
+          "name": "voidride",
+          "reason": "Unrelated lowercase ambient artist. Never link or claim."
+        },
+        {
+          "artistId": "1896540960",
+          "name": "Void Ride",
+          "reason": "Unrelated two-word artist. Never link or claim."
+        },
+        {
+          "artistId": "1834881107",
+          "name": "VØIDRIVE",
+          "reason": "Unrelated near-name artist (Rotting Coffin Records). Never link or claim."
+        },
+        {
+          "artistId": "1812897383",
+          "name": "VOIDRIDER",
+          "reason": "Unrelated near-name artist. Never link or claim."
+        },
+        {
+          "artistId": "1583740779",
+          "name": "Voidrider",
+          "reason": "Unrelated near-name artist. Never link or claim."
+        },
+        {
+          "artistId": "1850721165",
+          "name": "VOID$IDE",
+          "reason": "Unrelated near-name artist. Never link or claim."
+        },
+        {
+          "artistId": "1887570314",
+          "name": "VOID//DRIFTER",
+          "reason": "Unrelated near-name artist. Never link or claim."
+        }
+      ]
     },
     {
       "id": "deezer",
@@ -98,12 +157,30 @@
     {
       "id": "spotify",
       "name": "Spotify",
-      "url": null,
-      "artistId": null,
-      "status": "unlinked",
+      "url": "https://open.spotify.com/artist/5TbtdWFW8NTWVX7JEVmDH3",
+      "artistId": "5TbtdWFW8NTWVX7JEVmDH3",
+      "status": "verified",
       "statsCapable": false,
       "color": "#1db954",
-      "note": "Add your Spotify artist URL here in data/platforms.json to light up Spotify links across the portal."
+      "note": "Canonical VOIDRIDE Spotify artist profile; consolidated catalog verified on this profile via public Spotify embed pages (Dec 27, 2026). Excludes unrelated 0KUBEdvgNANvuKSLffE1oQ (Lunox Media).",
+      "uri": "spotify:artist:5TbtdWFW8NTWVX7JEVmDH3",
+      "excludedProfiles": [
+        {
+          "artistId": "0KUBEdvgNANvuKSLffE1oQ",
+          "url": "https://open.spotify.com/artist/0KUBEdvgNANvuKSLffE1oQ",
+          "reason": "Unrelated VOIDRIDE (Lunox Media). Never link or claim."
+        }
+      ]
+    },
+    {
+      "id": "amazon_music",
+      "name": "Amazon Music",
+      "url": null,
+      "artistId": null,
+      "status": "pending",
+      "statsCapable": false,
+      "color": "#25d1da",
+      "note": "Amazon Music for Artists profile not claimed yet. Add the canonical Amazon artist ID and URL here once claimed."
     }
   ],
   "albums": [
@@ -830,7 +907,7 @@
             "youtube_music": "https://music.youtube.com/channel/UCjaN7on-RO-AwzxnFB-UFbQ",
             "r2_mp3": null,
             "r2_flac": "https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/void-drifter/audio/02_ZERO_GRAVITY_MASTER.flac",
-            "spotify": null
+            "spotify": "https://open.spotify.com/track/05Yu1nYe7kvAo5jv0PmLTb"
           }
         },
         {
@@ -866,7 +943,7 @@
             "youtube_music": "https://music.youtube.com/channel/UCjaN7on-RO-AwzxnFB-UFbQ",
             "r2_mp3": null,
             "r2_flac": "https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/void-drifter/audio/03_ORBIT_DECAY_MASTER.flac",
-            "spotify": null
+            "spotify": "https://open.spotify.com/track/6ar5ULI2Y2XidfxFx8arhT"
           }
         },
         {
@@ -902,7 +979,7 @@
             "youtube_music": "https://music.youtube.com/channel/UCjaN7on-RO-AwzxnFB-UFbQ",
             "r2_mp3": null,
             "r2_flac": "https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/void-drifter/audio/04_STATIC_VOID_MASTER.flac",
-            "spotify": null
+            "spotify": "https://open.spotify.com/track/65aT0IdfUeBqeJHMkocnCJ"
           }
         },
         {
@@ -938,7 +1015,7 @@
             "youtube_music": "https://music.youtube.com/channel/UCjaN7on-RO-AwzxnFB-UFbQ",
             "r2_mp3": null,
             "r2_flac": "https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/void-drifter/audio/05_EVENT_HORIZON_MASTER.flac",
-            "spotify": null
+            "spotify": "https://open.spotify.com/track/5MlIJ61zuZ9qOaUJIG80jC"
           }
         }
       ]
@@ -1630,7 +1707,7 @@
             "youtube_music": "https://music.youtube.com/channel/UCjaN7on-RO-AwzxnFB-UFbQ",
             "r2_mp3": null,
             "r2_flac": "https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/neon-quarry/audio/01_PITCH_DARK_MASTER.flac",
-            "spotify": null
+            "spotify": "https://open.spotify.com/track/47SYrGr2TeWrvXvMYF3cfV"
           }
         },
         {
@@ -1666,7 +1743,7 @@
             "youtube_music": "https://music.youtube.com/channel/UCjaN7on-RO-AwzxnFB-UFbQ",
             "r2_mp3": null,
             "r2_flac": "https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/neon-quarry/audio/02_WATER_VEIN_MASTER.flac",
-            "spotify": null
+            "spotify": "https://open.spotify.com/track/3WtpLXK3pp0CbHNR47GLiD"
           }
         },
         {
@@ -1702,7 +1779,7 @@
             "youtube_music": "https://music.youtube.com/channel/UCjaN7on-RO-AwzxnFB-UFbQ",
             "r2_mp3": null,
             "r2_flac": "https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/neon-quarry/audio/03_STONE_ECHO_MASTER.flac",
-            "spotify": null
+            "spotify": "https://open.spotify.com/track/2Gc283LjCMUuMsbmjBkzIP"
           }
         },
         {
@@ -1738,7 +1815,7 @@
             "youtube_music": "https://music.youtube.com/channel/UCjaN7on-RO-AwzxnFB-UFbQ",
             "r2_mp3": null,
             "r2_flac": "https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/neon-quarry/audio/04_DEEP_CUT_MASTER.flac",
-            "spotify": null
+            "spotify": "https://open.spotify.com/track/1AjAMXMSrK8yvJ44z6zdE4"
           }
         },
         {
@@ -1774,7 +1851,7 @@
             "youtube_music": "https://music.youtube.com/channel/UCjaN7on-RO-AwzxnFB-UFbQ",
             "r2_mp3": null,
             "r2_flac": "https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/neon-quarry/audio/05_FLOOD_BASIN_MASTER.flac",
-            "spotify": null
+            "spotify": "https://open.spotify.com/track/75eP6zua8lJDebp7wdJxgQ"
           }
         }
       ]
@@ -2120,7 +2197,7 @@
             "youtube_music": "https://music.youtube.com/channel/UCjaN7on-RO-AwzxnFB-UFbQ",
             "r2_mp3": null,
             "r2_flac": "https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/server-farm-rain/audio/03_FIBER_OPTIC_MASTER.flac",
-            "spotify": null
+            "spotify": "https://open.spotify.com/track/2JIq8StGQrdgNLa8UqkwMR"
           }
         },
         {
@@ -2365,7 +2442,7 @@
             "youtube_music": "https://music.youtube.com/channel/UCjaN7on-RO-AwzxnFB-UFbQ",
             "r2_mp3": null,
             "r2_flac": "https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/crypto-vault/audio/04_GOLD_BARS_MASTER.flac",
-            "spotify": null
+            "spotify": "https://open.spotify.com/track/673xqjiagtgzsAicM1CN5B"
           }
         },
         {
@@ -2466,7 +2543,7 @@
             "youtube_music": "https://music.youtube.com/channel/UCjaN7on-RO-AwzxnFB-UFbQ",
             "r2_mp3": null,
             "r2_flac": "https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/refinery-moon/audio/01_FLARE_STACK_MASTER.flac",
-            "spotify": null
+            "spotify": "https://open.spotify.com/track/55kreRIEfIh2TmeJU6HdhR"
           }
         },
         {
@@ -2610,7 +2687,7 @@
             "youtube_music": "https://music.youtube.com/channel/UCjaN7on-RO-AwzxnFB-UFbQ",
             "r2_mp3": null,
             "r2_flac": "https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/refinery-moon/audio/05_COLD_CRACK_MASTER.flac",
-            "spotify": null
+            "spotify": "https://open.spotify.com/track/4FWEjNMwX8MrkXAKxctGFI"
           }
         }
       ]
@@ -2675,7 +2752,7 @@
             "youtube_music": "https://music.youtube.com/channel/UCjaN7on-RO-AwzxnFB-UFbQ",
             "r2_mp3": null,
             "r2_flac": "https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/hangar-seventeen/audio/01_COLD_FUSELAGE_MASTER.flac",
-            "spotify": null
+            "spotify": "https://open.spotify.com/track/2UZ3sSE6TbnTlPURe42edi"
           }
         },
         {
@@ -2884,7 +2961,7 @@
             "youtube_music": "https://music.youtube.com/channel/UCjaN7on-RO-AwzxnFB-UFbQ",
             "r2_mp3": null,
             "r2_flac": "https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/overpass-sodium/audio/03_GRID_BURN_MASTER.flac",
-            "spotify": null
+            "spotify": "https://open.spotify.com/track/4NamRC2zUxQ22JOlD79k6y"
           }
         },
         {
@@ -3201,7 +3278,7 @@
             "youtube_music": "https://music.youtube.com/channel/UCjaN7on-RO-AwzxnFB-UFbQ",
             "r2_mp3": null,
             "r2_flac": "https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/basement-bay/audio/04_FLATLINE_FREEWAY_MASTER.flac",
-            "spotify": null
+            "spotify": "https://open.spotify.com/track/0iN5CnvQzhM9jBIOTDoRL3"
           }
         },
         {
@@ -3374,7 +3451,7 @@
             "youtube_music": "https://music.youtube.com/channel/UCjaN7on-RO-AwzxnFB-UFbQ",
             "r2_mp3": null,
             "r2_flac": "https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/pawnshop-eclipse/audio/03_GOLD_TEETH_MASTER.flac",
-            "spotify": null
+            "spotify": "https://open.spotify.com/track/1CUUBrixS9nLj1LSsBejCx"
           }
         },
         {
@@ -3619,7 +3696,7 @@
             "youtube_music": "https://music.youtube.com/channel/UCjaN7on-RO-AwzxnFB-UFbQ",
             "r2_mp3": null,
             "r2_flac": "https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/chroma-morgue/audio/04_CRASH_CART_MASTER.flac",
-            "spotify": null
+            "spotify": "https://open.spotify.com/track/7DasvNMykqDTMQInMmiGaC"
           }
         },
         {
@@ -4001,7 +4078,7 @@
             "youtube_music": "https://music.youtube.com/channel/UCjaN7on-RO-AwzxnFB-UFbQ",
             "r2_mp3": "https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/abyss-throttle/audio/03_SONAR_MAW_MASTER.mp3",
             "r2_flac": "https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/abyss-throttle/audio/03_SONAR_MAW_MASTER.flac",
-            "spotify": null
+            "spotify": "https://open.spotify.com/track/0L9qBfwaHrudPN2sJNrFxO"
           }
         },
         {
@@ -4419,7 +4496,7 @@
             "youtube_music": "https://music.youtube.com/channel/UCjaN7on-RO-AwzxnFB-UFbQ",
             "r2_mp3": "https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/pacific-cyclone-drift/audio/03_GLASSWAKE_MASTER.mp3",
             "r2_flac": "https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/pacific-cyclone-drift/audio/03_GLASSWAKE_MASTER.flac",
-            "spotify": null
+            "spotify": "https://open.spotify.com/track/5vFn9bZqt87izImZ3Szzih"
           }
         },
         {
@@ -4664,7 +4741,7 @@
             "youtube_music": "https://music.youtube.com/channel/UCjaN7on-RO-AwzxnFB-UFbQ",
             "r2_mp3": null,
             "r2_flac": null,
-            "spotify": null
+            "spotify": "https://open.spotify.com/track/229SnkZjTeaDh5INeZ1L3a"
           }
         },
         {
@@ -4801,7 +4878,7 @@
             "youtube_music": "https://music.youtube.com/channel/UCjaN7on-RO-AwzxnFB-UFbQ",
             "r2_mp3": null,
             "r2_flac": null,
-            "spotify": null
+            "spotify": "https://open.spotify.com/track/6FAJI3Bi77lrpQuwgZmNoO"
           }
         },
         {
@@ -4837,7 +4914,7 @@
             "youtube_music": "https://music.youtube.com/channel/UCjaN7on-RO-AwzxnFB-UFbQ",
             "r2_mp3": null,
             "r2_flac": null,
-            "spotify": null
+            "spotify": "https://open.spotify.com/track/4GfziCUqTKjiTbtOee48IQ"
           }
         },
         {
@@ -5082,7 +5159,7 @@
             "youtube_music": "https://music.youtube.com/channel/UCjaN7on-RO-AwzxnFB-UFbQ",
             "r2_mp3": null,
             "r2_flac": "https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/cherenkov-horizon/audio/04_GAMMA_HAUNT_MASTER.flac",
-            "spotify": null
+            "spotify": "https://open.spotify.com/track/7v1WcUJFYzziwMuYW46pF3"
           }
         },
         {
@@ -5183,7 +5260,7 @@
             "youtube_music": "https://music.youtube.com/channel/UCjaN7on-RO-AwzxnFB-UFbQ",
             "r2_mp3": "https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/kinetic-overdrive/audio/01_SHINJUKU_BLACKOUT_MASTER.mp3",
             "r2_flac": "https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/kinetic-overdrive/audio/01_SHINJUKU_BLACKOUT_MASTER.flac",
-            "spotify": null
+            "spotify": "https://open.spotify.com/track/74ZUpJEyl3H9lQqOpc8iV7"
           }
         },
         {
@@ -5219,7 +5296,7 @@
             "youtube_music": "https://music.youtube.com/channel/UCjaN7on-RO-AwzxnFB-UFbQ",
             "r2_mp3": "https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/kinetic-overdrive/audio/02_NITRO_SURGE_MASTER.mp3",
             "r2_flac": "https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/kinetic-overdrive/audio/02_NITRO_SURGE_MASTER.flac",
-            "spotify": null
+            "spotify": "https://open.spotify.com/track/2EsrbaSMOKpF8dLlYSn2RF"
           }
         },
         {
@@ -5500,7 +5577,7 @@
             "youtube_music": "https://music.youtube.com/channel/UCjaN7on-RO-AwzxnFB-UFbQ",
             "r2_mp3": "https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/nocturne-overpass/audio/04_RAIN_SICKLE_MASTER.mp3",
             "r2_flac": "https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/nocturne-overpass/audio/04_RAIN_SICKLE_MASTER.flac",
-            "spotify": null
+            "spotify": "https://open.spotify.com/track/4sdkdErZQCc3TKLL9iEsze"
           }
         },
         {
@@ -5601,7 +5678,7 @@
             "youtube_music": "https://music.youtube.com/channel/UCjaN7on-RO-AwzxnFB-UFbQ",
             "r2_mp3": "https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/synapse-necropolis/audio/01_DATA_MAUSOLEUM_MASTER.mp3",
             "r2_flac": "https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/synapse-necropolis/audio/01_DATA_MAUSOLEUM_MASTER.flac",
-            "spotify": null
+            "spotify": "https://open.spotify.com/track/2ZARDWQ4Zgn8s9B2J9Nwb8"
           }
         },
         {
@@ -5918,7 +5995,7 @@
             "youtube_music": "https://music.youtube.com/channel/UCjaN7on-RO-AwzxnFB-UFbQ",
             "r2_mp3": "https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/sigil-engine/audio/04_HEX_CODE_MASTER.mp3",
             "r2_flac": "https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/sigil-engine/audio/04_HEX_CODE_MASTER.flac",
-            "spotify": null
+            "spotify": "https://open.spotify.com/track/2XxIPF82j1V4KNeCai63wm"
           }
         },
         {
@@ -6163,7 +6240,7 @@
             "youtube_music": "https://music.youtube.com/channel/UCjaN7on-RO-AwzxnFB-UFbQ",
             "r2_mp3": "https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/mars-descent/audio/05_RED_REQUIEM_MASTER.mp3",
             "r2_flac": "https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/mars-descent/audio/05_RED_REQUIEM_MASTER.flac",
-            "spotify": null
+            "spotify": "https://open.spotify.com/track/23q02h1gUsucnkFU8NPRzY"
           }
         }
       ]
@@ -6228,7 +6305,7 @@
             "youtube_music": "https://music.youtube.com/channel/UCjaN7on-RO-AwzxnFB-UFbQ",
             "r2_mp3": null,
             "r2_flac": null,
-            "spotify": null
+            "spotify": "https://open.spotify.com/track/7b6za2WauHh9SyNwp48ECu"
           }
         },
         {
@@ -6408,7 +6485,7 @@
             "youtube_music": "https://music.youtube.com/channel/UCjaN7on-RO-AwzxnFB-UFbQ",
             "r2_mp3": null,
             "r2_flac": null,
-            "spotify": null
+            "spotify": "https://open.spotify.com/track/2VZZzugep9L1R78S7F9jUe"
           }
         },
         {
@@ -6504,12 +6581,12 @@
           },
           "links": {
             "soundcloud": "https://soundcloud.com/ridethevoid/entrywound",
-            "apple_music": null,
+            "apple_music": "https://music.apple.com/us/album/entrywound/6804968503?i=6804968506",
             "deezer": "https://www.deezer.com/album/1062440452",
             "youtube_music": "https://music.youtube.com/channel/UCjaN7on-RO-AwzxnFB-UFbQ",
             "r2_mp3": null,
             "r2_flac": null,
-            "spotify": null
+            "spotify": "https://open.spotify.com/track/4kOEkNGx0iR04YFqGOsKFJ"
           }
         },
         {
@@ -6617,7 +6694,7 @@
             "youtube_music": "https://music.youtube.com/channel/UCjaN7on-RO-AwzxnFB-UFbQ",
             "r2_mp3": null,
             "r2_flac": null,
-            "spotify": null
+            "spotify": "https://open.spotify.com/track/7GPbjGEvYTZic0QbALsZed"
           }
         },
         {
@@ -6718,7 +6795,7 @@
             "youtube_music": "https://music.youtube.com/channel/UCjaN7on-RO-AwzxnFB-UFbQ",
             "r2_mp3": null,
             "r2_flac": null,
-            "spotify": null
+            "spotify": "https://open.spotify.com/track/5FBt1hPGIKqA0D9Crs0l56"
           }
         },
         {
@@ -7388,7 +7465,7 @@
             "youtube_music": "https://music.youtube.com/channel/UCjaN7on-RO-AwzxnFB-UFbQ",
             "r2_mp3": null,
             "r2_flac": null,
-            "spotify": null
+            "spotify": "https://open.spotify.com/track/6bYlbOOCi1ChV9lP8MJOeW"
           }
         },
         {
@@ -7460,7 +7537,7 @@
             "youtube_music": "https://music.youtube.com/channel/UCjaN7on-RO-AwzxnFB-UFbQ",
             "r2_mp3": null,
             "r2_flac": null,
-            "spotify": null
+            "spotify": "https://open.spotify.com/track/38pXWpEwEhqMyhmVuqfIoo"
           }
         },
         {
@@ -7633,7 +7710,7 @@
             "youtube_music": "https://music.youtube.com/channel/UCjaN7on-RO-AwzxnFB-UFbQ",
             "r2_mp3": null,
             "r2_flac": null,
-            "spotify": null
+            "spotify": "https://open.spotify.com/track/5SKSiUZVanJqgyXG2wr0vK"
           }
         },
         {
@@ -7878,7 +7955,7 @@
             "youtube_music": "https://music.youtube.com/channel/UCjaN7on-RO-AwzxnFB-UFbQ",
             "r2_mp3": null,
             "r2_flac": null,
-            "spotify": null
+            "spotify": "https://open.spotify.com/track/4oNdIzeYqwJ3zseh8OtWcG"
           }
         },
         {

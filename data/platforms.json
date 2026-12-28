@@ -13,7 +13,8 @@
       "status": "verified",
       "statsCapable": true,
       "color": "#ff5500",
-      "note": "Primary catalog, full playlists, lossless uploads, live play/like/repost stats."
+      "note": "Primary catalog, full playlists, lossless uploads, live play/like/repost stats.",
+      "userId": "1729466396"
     },
     {
       "id": "apple_music",
@@ -23,7 +24,65 @@
       "status": "verified",
       "statsCapable": false,
       "color": "#fa243c",
-      "note": "Official artist catalog indexed via iTunes Lookup API with 30s previews."
+      "note": "Official artist catalog indexed via iTunes Lookup API with 30s previews.",
+      "splitProfiles": [
+        {
+          "artistId": "6804968309",
+          "url": "https://music.apple.com/us/artist/voidride/6804968309",
+          "status": "max_split_pending_merge",
+          "releases": [
+            "ENTRYWOUND"
+          ],
+          "upc": "885975984827",
+          "isrc": "QZMHK2632559",
+          "note": "Max-owned duplicate VOIDRIDE profile holding only ENTRYWOUND. Confirmed by Max on Dec 27, 2026. Remap to canonical 6804787579 requested via SoundCloud for Artists support; until merged, its releases are linked from this profile.",
+          "collectionIds": [
+            "6804968503"
+          ]
+        }
+      ],
+      "excludedProfiles": [
+        {
+          "artistId": "1896434577",
+          "name": "VOIDRIDE",
+          "reason": "Unrelated (Lunox Media). Never link or claim."
+        },
+        {
+          "artistId": "1836965267",
+          "name": "voidride",
+          "reason": "Unrelated lowercase ambient artist. Never link or claim."
+        },
+        {
+          "artistId": "1896540960",
+          "name": "Void Ride",
+          "reason": "Unrelated two-word artist. Never link or claim."
+        },
+        {
+          "artistId": "1834881107",
+          "name": "VØIDRIVE",
+          "reason": "Unrelated near-name artist (Rotting Coffin Records). Never link or claim."
+        },
+        {
+          "artistId": "1812897383",
+          "name": "VOIDRIDER",
+          "reason": "Unrelated near-name artist. Never link or claim."
+        },
+        {
+          "artistId": "1583740779",
+          "name": "Voidrider",
+          "reason": "Unrelated near-name artist. Never link or claim."
+        },
+        {
+          "artistId": "1850721165",
+          "name": "VOID$IDE",
+          "reason": "Unrelated near-name artist. Never link or claim."
+        },
+        {
+          "artistId": "1887570314",
+          "name": "VOID//DRIFTER",
+          "reason": "Unrelated near-name artist. Never link or claim."
+        }
+      ]
     },
     {
       "id": "deezer",
@@ -75,12 +134,55 @@
     {
       "id": "spotify",
       "name": "Spotify",
-      "url": null,
-      "artistId": null,
-      "status": "unlinked",
+      "url": "https://open.spotify.com/artist/5TbtdWFW8NTWVX7JEVmDH3",
+      "artistId": "5TbtdWFW8NTWVX7JEVmDH3",
+      "status": "verified",
       "statsCapable": false,
       "color": "#1db954",
-      "note": "Add your Spotify artist URL here in data/platforms.json to light up Spotify links across the portal."
+      "note": "Canonical VOIDRIDE Spotify artist profile; consolidated catalog verified on this profile via public Spotify embed pages (Dec 27, 2026). Excludes unrelated 0KUBEdvgNANvuKSLffE1oQ (Lunox Media).",
+      "uri": "spotify:artist:5TbtdWFW8NTWVX7JEVmDH3",
+      "excludedProfiles": [
+        {
+          "artistId": "0KUBEdvgNANvuKSLffE1oQ",
+          "url": "https://open.spotify.com/artist/0KUBEdvgNANvuKSLffE1oQ",
+          "reason": "Unrelated VOIDRIDE (Lunox Media). Never link or claim."
+        }
+      ]
+    },
+    {
+      "id": "amazon_music",
+      "name": "Amazon Music",
+      "url": null,
+      "artistId": null,
+      "status": "pending",
+      "statsCapable": false,
+      "color": "#25d1da",
+      "note": "Amazon Music for Artists profile not claimed yet. Add the canonical Amazon artist ID and URL here once claimed."
     }
-  ]
+  ],
+  "canonicalProfiles": {
+    "note": "Source of truth for VOIDRIDE store profiles. SoundCloud distribution must map every release to these existing profiles; never create a new profile.",
+    "soundcloud": {
+      "userId": "1729466396",
+      "url": "https://soundcloud.com/ridethevoid"
+    },
+    "spotify": {
+      "artistId": "5TbtdWFW8NTWVX7JEVmDH3",
+      "uri": "spotify:artist:5TbtdWFW8NTWVX7JEVmDH3",
+      "url": "https://open.spotify.com/artist/5TbtdWFW8NTWVX7JEVmDH3"
+    },
+    "apple_music": {
+      "artistId": "6804787579",
+      "url": "https://music.apple.com/us/artist/voidride/6804787579"
+    },
+    "deezer": {
+      "artistId": "340490111",
+      "url": "https://www.deezer.com/artist/340490111"
+    },
+    "amazon_music": {
+      "artistId": null,
+      "url": null,
+      "status": "pending_claim"
+    }
+  }
 }
