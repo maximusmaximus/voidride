@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-27T23:19:13Z",
+  "generated_at": "2026-12-28T05:19:11Z",
   "artist": {
     "name": "VØIDRIDE",
     "slug": "voidride",
@@ -121,7 +121,7 @@
       "track_count": 5,
       "duration_ms": 1114203,
       "stats": {
-        "plays": 232,
+        "plays": 337,
         "likes": 3,
         "reposts": 0,
         "comments": 0,
@@ -154,7 +154,7 @@
           "stream_source": null,
           "stream_is_full": false,
           "stats": {
-            "plays": 17,
+            "plays": 23,
             "likes": 0,
             "reposts": 0,
             "comments": 0,
@@ -190,7 +190,7 @@
           "stream_source": null,
           "stream_is_full": false,
           "stats": {
-            "plays": 52,
+            "plays": 65,
             "likes": 0,
             "reposts": 0,
             "comments": 0,
@@ -226,7 +226,7 @@
           "stream_source": null,
           "stream_is_full": false,
           "stats": {
-            "plays": 33,
+            "plays": 48,
             "likes": 0,
             "reposts": 0,
             "comments": 0,
@@ -262,7 +262,7 @@
           "stream_source": null,
           "stream_is_full": false,
           "stats": {
-            "plays": 29,
+            "plays": 64,
             "likes": 0,
             "reposts": 0,
             "comments": 0,
@@ -298,7 +298,7 @@
           "stream_source": null,
           "stream_is_full": false,
           "stats": {
-            "plays": 101,
+            "plays": 137,
             "likes": 3,
             "reposts": 0,
             "comments": 0,
@@ -330,7 +330,7 @@
       "track_count": 5,
       "duration_ms": 1114126,
       "stats": {
-        "plays": 607,
+        "plays": 627,
         "likes": 12,
         "reposts": 0,
         "comments": 0,
@@ -363,7 +363,7 @@
           "stream_source": null,
           "stream_is_full": false,
           "stats": {
-            "plays": 129,
+            "plays": 131,
             "likes": 2,
             "reposts": 0,
             "comments": 0,
@@ -399,7 +399,7 @@
           "stream_source": null,
           "stream_is_full": false,
           "stats": {
-            "plays": 119,
+            "plays": 121,
             "likes": 2,
             "reposts": 0,
             "comments": 0,
@@ -435,7 +435,7 @@
           "stream_source": null,
           "stream_is_full": false,
           "stats": {
-            "plays": 110,
+            "plays": 112,
             "likes": 4,
             "reposts": 0,
             "comments": 0,
@@ -471,7 +471,7 @@
           "stream_source": null,
           "stream_is_full": false,
           "stats": {
-            "plays": 125,
+            "plays": 128,
             "likes": 2,
             "reposts": 0,
             "comments": 0,
@@ -507,7 +507,7 @@
           "stream_source": null,
           "stream_is_full": false,
           "stats": {
-            "plays": 124,
+            "plays": 135,
             "likes": 2,
             "reposts": 0,
             "comments": 0,
@@ -539,7 +539,7 @@
       "track_count": 5,
       "duration_ms": 1088238,
       "stats": {
-        "plays": 780,
+        "plays": 785,
         "likes": 8,
         "reposts": 0,
         "comments": 0,
@@ -572,7 +572,7 @@
           "stream_source": "r2_flac",
           "stream_is_full": true,
           "stats": {
-            "plays": 129,
+            "plays": 130,
             "likes": 2,
             "reposts": 0,
             "comments": 0,
@@ -608,7 +608,7 @@
           "stream_source": "r2_flac",
           "stream_is_full": true,
           "stats": {
-            "plays": 161,
+            "plays": 162,
             "likes": 2,
             "reposts": 0,
             "comments": 0,
@@ -644,7 +644,7 @@
           "stream_source": "r2_flac",
           "stream_is_full": true,
           "stats": {
-            "plays": 122,
+            "plays": 123,
             "likes": 1,
             "reposts": 0,
             "comments": 0,
@@ -680,7 +680,7 @@
           "stream_source": "r2_flac",
           "stream_is_full": true,
           "stats": {
-            "plays": 146,
+            "plays": 147,
             "likes": 2,
             "reposts": 0,
             "comments": 0,
@@ -716,7 +716,7 @@
           "stream_source": "r2_flac",
           "stream_is_full": true,
           "stats": {
-            "plays": 222,
+            "plays": 223,
             "likes": 1,
             "reposts": 0,
             "comments": 0,
@@ -748,7 +748,7 @@
       "track_count": 5,
       "duration_ms": 1110129,
       "stats": {
-        "plays": 721,
+        "plays": 722,
         "likes": 9,
         "reposts": 0,
         "comments": 0,
@@ -781,7 +781,7 @@
           "stream_source": "r2_flac",
           "stream_is_full": true,
           "stats": {
-            "plays": 141,
+            "plays": 142,
             "likes": 0,
             "reposts": 0,
             "comments": 0,
@@ -1375,7 +1375,7 @@
       "track_count": 5,
       "duration_ms": 1100072,
       "stats": {
-        "plays": 806,
+        "plays": 808,
         "likes": 8,
         "reposts": 1,
         "comments": 2,
@@ -1408,7 +1408,7 @@
           "stream_source": "r2_flac",
           "stream_is_full": true,
           "stats": {
-            "plays": 222,
+            "plays": 223,
             "likes": 1,
             "reposts": 0,
             "comments": 0,
@@ -1444,7 +1444,7 @@
           "stream_source": "r2_flac",
           "stream_is_full": true,
           "stats": {
-            "plays": 187,
+            "plays": 188,
             "likes": 2,
             "reposts": 0,
             "comments": 0,
@@ -2002,7 +2002,7 @@
       "track_count": 5,
       "duration_ms": 1092208,
       "stats": {
-        "plays": 867,
+        "plays": 868,
         "likes": 8,
         "reposts": 0,
         "comments": 0,
@@ -2107,7 +2107,7 @@
           "stream_source": "r2_flac",
           "stream_is_full": true,
           "stats": {
-            "plays": 282,
+            "plays": 283,
             "likes": 2,
             "reposts": 0,
             "comments": 0,
