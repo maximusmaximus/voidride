@@ -1,19 +1,19 @@
 {
   "schema_version": "1.0.0",
-  "recorded_at": "2026-12-28T23:19:12Z",
-  "snapshot_date": "2026-12-28",
+  "recorded_at": "2026-12-29T03:39:57Z",
+  "snapshot_date": "2026-12-29",
   "totals": {
-    "plays": 31328,
+    "plays": 31362,
     "likes": 412,
     "reposts": 14,
     "comments": 16,
     "downloads": 13,
     "followers": 34,
-    "tracks": 203,
-    "playlists": 39
+    "tracks": 208,
+    "playlists": 40
   },
   "platform_coverage": {
-    "soundcloud": 203,
+    "soundcloud": 208,
     "apple_music": 53,
     "deezer": 49,
     "r2_mp3": 62,
@@ -558,7 +558,7 @@
     {
       "slug": "server-farm-rain",
       "title": "SERVER FARM RAIN",
-      "plays": 868,
+      "plays": 869,
       "likes": 8,
       "track_count": 5,
       "cover_url": "https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/server-farm-rain/artwork/album_cover.jpg",

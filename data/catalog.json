@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-28T23:19:12Z",
+  "generated_at": "2026-12-29T03:39:57Z",
   "artist": {
     "name": "VØIDRIDE",
     "slug": "voidride",
@@ -18,11 +18,11 @@
     "credit_prefix": "made with partial support from:"
   },
   "counts": {
-    "albums": 49,
-    "published_albums": 39,
-    "tracks": 240,
-    "soundcloud_tracks": 203,
-    "soundcloud_playlists": 39,
+    "albums": 50,
+    "published_albums": 40,
+    "tracks": 245,
+    "soundcloud_tracks": 208,
+    "soundcloud_playlists": 40,
     "singles": 0,
     "apple_music_singles": 53,
     "deezer_matched": 49
@@ -108,6 +108,215 @@
   ],
   "albums": [
     {
+      "slug": "sakura-strip",
+      "title": "SAKURA STRIP",
+      "display_title": "SAKURA STRIP",
+      "status": "published",
+      "release_date": "2026-12-29",
+      "genre": "witch-house bass / west coast bass / dark nightride phonk",
+      "cover_url": "https://i1.sndcdn.com/artworks-CDc4ov5yNFjdaWZt-SfOiuA-t500x500.jpg",
+      "soundcloud_playlist_id": "2352931752",
+      "soundcloud_playlist_url": "https://soundcloud.com/ridethevoid/sets/sakura-strip",
+      "description": "SAKURA STRIP — VØIDRIDE",
+      "track_count": 5,
+      "duration_ms": 1120213,
+      "stats": {
+        "plays": 0,
+        "likes": 0,
+        "reposts": 0,
+        "comments": 0,
+        "playlist_likes": 0
+      },
+      "sponsorship": {
+        "tier": "previous",
+        "price_usd": 65,
+        "credit_prefix": "made with partial support from:",
+        "sponsors": []
+      },
+      "tracks": [
+        {
+          "id": "sc-2465862216",
+          "soundcloud_id": "2465862216",
+          "track_number": 1,
+          "title": "NEON KATANA CRUISE",
+          "slug": "neon-katana-cruise",
+          "album_slug": "sakura-strip",
+          "album_title": "SAKURA STRIP",
+          "duration_ms": 220030,
+          "bpm": null,
+          "key_signature": "",
+          "genre": "witch-house bass",
+          "isrc": null,
+          "release_date": "2026-12-29",
+          "artwork_url": "https://i1.sndcdn.com/artworks-Gf22QVhnBRFVx03M-4WpMsw-t500x500.jpg",
+          "waveform_url": "https://wave.sndcdn.com/3DnmPEbW59TL_m.png",
+          "stream_url": null,
+          "stream_source": null,
+          "stream_is_full": false,
+          "stats": {
+            "plays": 0,
+            "likes": 0,
+            "reposts": 0,
+            "comments": 0,
+            "downloads": 0
+          },
+          "links": {
+            "soundcloud": "https://soundcloud.com/ridethevoid/neon-katana-cruise",
+            "apple_music": null,
+            "deezer": null,
+            "youtube_music": null,
+            "r2_mp3": null,
+            "r2_flac": null,
+            "spotify": null
+          }
+        },
+        {
+          "id": "sc-2465862489",
+          "soundcloud_id": "2465862489",
+          "track_number": 2,
+          "title": "GRILLWORK",
+          "slug": "grillwork",
+          "album_slug": "sakura-strip",
+          "album_title": "SAKURA STRIP",
+          "duration_ms": 224053,
+          "bpm": null,
+          "key_signature": "",
+          "genre": "witch-house bass",
+          "isrc": null,
+          "release_date": "2026-12-29",
+          "artwork_url": "https://i1.sndcdn.com/artworks-xEpvghMiy7syJ7Zd-rgAsRQ-t500x500.jpg",
+          "waveform_url": "https://wave.sndcdn.com/2xdPL2DDnAJA_m.png",
+          "stream_url": null,
+          "stream_source": null,
+          "stream_is_full": false,
+          "stats": {
+            "plays": 0,
+            "likes": 0,
+            "reposts": 0,
+            "comments": 0,
+            "downloads": 0
+          },
+          "links": {
+            "soundcloud": "https://soundcloud.com/ridethevoid/grillwork",
+            "apple_music": null,
+            "deezer": null,
+            "youtube_music": null,
+            "r2_mp3": null,
+            "r2_flac": null,
+            "spotify": null
+          }
+        },
+        {
+          "id": "sc-2465862789",
+          "soundcloud_id": "2465862789",
+          "track_number": 3,
+          "title": "BLACK GOLD BOULEVARD",
+          "slug": "black-gold-boulevard",
+          "album_slug": "sakura-strip",
+          "album_title": "SAKURA STRIP",
+          "duration_ms": 218019,
+          "bpm": null,
+          "key_signature": "",
+          "genre": "witch-house bass",
+          "isrc": null,
+          "release_date": "2026-12-29",
+          "artwork_url": "https://i1.sndcdn.com/artworks-zmFR79Uc0YIC99qA-85bFMw-t500x500.jpg",
+          "waveform_url": "https://wave.sndcdn.com/1FImez1fqx6m_m.png",
+          "stream_url": null,
+          "stream_source": null,
+          "stream_is_full": false,
+          "stats": {
+            "plays": 0,
+            "likes": 0,
+            "reposts": 0,
+            "comments": 0,
+            "downloads": 0
+          },
+          "links": {
+            "soundcloud": "https://soundcloud.com/ridethevoid/black-gold-boulevard",
+            "apple_music": null,
+            "deezer": null,
+            "youtube_music": null,
+            "r2_mp3": null,
+            "r2_flac": null,
+            "spotify": null
+          }
+        },
+        {
+          "id": "sc-2465863083",
+          "soundcloud_id": "2465863083",
+          "track_number": 4,
+          "title": "TWELVE CYLINDER SAINT",
+          "slug": "twelve-cylinder-saint",
+          "album_slug": "sakura-strip",
+          "album_title": "SAKURA STRIP",
+          "duration_ms": 222068,
+          "bpm": null,
+          "key_signature": "",
+          "genre": "witch-house bass",
+          "isrc": null,
+          "release_date": "2026-12-29",
+          "artwork_url": "https://i1.sndcdn.com/artworks-SBfYkmXc8Ls3aC7t-V633hQ-t500x500.jpg",
+          "waveform_url": "https://wave.sndcdn.com/Qsf89dzpSK7c_m.png",
+          "stream_url": null,
+          "stream_source": null,
+          "stream_is_full": false,
+          "stats": {
+            "plays": 0,
+            "likes": 0,
+            "reposts": 0,
+            "comments": 0,
+            "downloads": 0
+          },
+          "links": {
+            "soundcloud": "https://soundcloud.com/ridethevoid/twelve-cylinder-saint",
+            "apple_music": null,
+            "deezer": null,
+            "youtube_music": null,
+            "r2_mp3": null,
+            "r2_flac": null,
+            "spotify": null
+          }
+        },
+        {
+          "id": "sc-2465863188",
+          "soundcloud_id": "2465863188",
+          "track_number": 5,
+          "title": "SHEATHED AT DAWN",
+          "slug": "sheathed-at-dawn",
+          "album_slug": "sakura-strip",
+          "album_title": "SAKURA STRIP",
+          "duration_ms": 236043,
+          "bpm": null,
+          "key_signature": "",
+          "genre": "witch-house bass",
+          "isrc": null,
+          "release_date": "2026-12-29",
+          "artwork_url": "https://i1.sndcdn.com/artworks-lQcEd5dw4dyBrGz1-dgLCQw-t500x500.jpg",
+          "waveform_url": "https://wave.sndcdn.com/FpD7AZtsr6FQ_m.png",
+          "stream_url": null,
+          "stream_source": null,
+          "stream_is_full": false,
+          "stats": {
+            "plays": 0,
+            "likes": 0,
+            "reposts": 0,
+            "comments": 0,
+            "downloads": 0
+          },
+          "links": {
+            "soundcloud": "https://soundcloud.com/ridethevoid/sheathed-at-dawn",
+            "apple_music": null,
+            "deezer": null,
+            "youtube_music": null,
+            "r2_mp3": null,
+            "r2_flac": null,
+            "spotify": null
+          }
+        }
+      ]
+    },
+    {
       "slug": "black-tide-casino",
       "title": "BLACK TIDE CASINO",
       "display_title": "BLACK TIDE CASINO",
@@ -121,7 +330,7 @@
       "track_count": 5,
       "duration_ms": 1114203,
       "stats": {
-        "plays": 490,
+        "plays": 519,
         "likes": 2,
         "reposts": 0,
         "comments": 0,
@@ -154,7 +363,7 @@
           "stream_source": null,
           "stream_is_full": false,
           "stats": {
-            "plays": 28,
+            "plays": 34,
             "likes": 0,
             "reposts": 0,
             "comments": 0,
@@ -190,7 +399,7 @@
           "stream_source": null,
           "stream_is_full": false,
           "stats": {
-            "plays": 115,
+            "plays": 120,
             "likes": 0,
             "reposts": 0,
             "comments": 0,
@@ -226,7 +435,7 @@
           "stream_source": null,
           "stream_is_full": false,
           "stats": {
-            "plays": 93,
+            "plays": 98,
             "likes": 0,
             "reposts": 0,
             "comments": 0,
@@ -262,7 +471,7 @@
           "stream_source": null,
           "stream_is_full": false,
           "stats": {
-            "plays": 101,
+            "plays": 113,
             "likes": 0,
             "reposts": 0,
             "comments": 0,
@@ -298,7 +507,7 @@
           "stream_source": null,
           "stream_is_full": false,
           "stats": {
-            "plays": 153,
+            "plays": 154,
             "likes": 2,
             "reposts": 0,
             "comments": 0,
@@ -330,7 +539,7 @@
       "track_count": 5,
       "duration_ms": 1114126,
       "stats": {
-        "plays": 639,
+        "plays": 643,
         "likes": 12,
         "reposts": 0,
         "comments": 0,
@@ -507,7 +716,7 @@
           "stream_source": null,
           "stream_is_full": false,
           "stats": {
-            "plays": 138,
+            "plays": 142,
             "likes": 2,
             "reposts": 0,
             "comments": 0,
@@ -2002,7 +2211,7 @@
       "track_count": 5,
       "duration_ms": 1092208,
       "stats": {
-        "plays": 868,
+        "plays": 869,
         "likes": 8,
         "reposts": 0,
         "comments": 0,
@@ -2143,7 +2352,7 @@
           "stream_source": "r2_flac",
           "stream_is_full": true,
           "stats": {
-            "plays": 148,
+            "plays": 149,
             "likes": 2,
             "reposts": 0,
             "comments": 0,
