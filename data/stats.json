@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0.0",
-  "recorded_at": "2026-12-29T05:19:11Z",
+  "recorded_at": "2026-12-29T11:19:11Z",
   "snapshot_date": "2026-12-29",
   "totals": {
-    "plays": 31385,
+    "plays": 31526,
     "likes": 412,
     "reposts": 14,
     "comments": 16,
@@ -237,7 +237,7 @@
       "title": "SHORT CIRCUIT",
       "album_title": "NEON VOLTAGE",
       "album_slug": "neon-voltage",
-      "plays": 223,
+      "plays": 224,
       "likes": 1,
       "reposts": 0,
       "comments": 0,
@@ -639,7 +639,7 @@
     {
       "slug": "voltage-arc",
       "title": "VOLTAGE ARC",
-      "plays": 808,
+      "plays": 809,
       "likes": 8,
       "track_count": 5,
       "cover_url": "https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/voltage-arc/artwork/album_cover.jpg",
@@ -648,7 +648,7 @@
     {
       "slug": "neon-voltage",
       "title": "NEON VOLTAGE",
-      "plays": 786,
+      "plays": 787,
       "likes": 8,
       "track_count": 5,
       "cover_url": "https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/neon-voltage/artwork/album_cover.jpg",
