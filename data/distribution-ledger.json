@@ -1,0 +1,2739 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-28T06:23:28Z",
+  "description": "VOIDRIDE per-release distribution ledger. Records where each processed release is confirmed on the canonical store profiles. Spotify links come only from data/spotify-links.json (verified on canonical artist 5TbtdWFW8NTWVX7JEVmDH3); 'not_verified' means no verified Spotify link is recorded yet, not that the release is absent from Spotify.",
+  "canonical_profiles": {
+    "note": "Source of truth for VOIDRIDE store profiles. SoundCloud distribution must map every release to these existing profiles; never create a new profile.",
+    "soundcloud": {
+      "userId": "1729466396",
+      "url": "https://soundcloud.com/ridethevoid"
+    },
+    "spotify": {
+      "artistId": "5TbtdWFW8NTWVX7JEVmDH3",
+      "uri": "spotify:artist:5TbtdWFW8NTWVX7JEVmDH3",
+      "url": "https://open.spotify.com/artist/5TbtdWFW8NTWVX7JEVmDH3"
+    },
+    "apple_music": {
+      "artistId": "6804787579",
+      "url": "https://music.apple.com/us/artist/voidride/6804787579"
+    },
+    "deezer": {
+      "artistId": "340490111",
+      "url": "https://www.deezer.com/artist/340490111"
+    },
+    "amazon_music": {
+      "artistId": null,
+      "url": null,
+      "status": "pending_claim"
+    }
+  },
+  "summary": {
+    "releases": 71,
+    "apple_canonical": 53,
+    "apple_split_pending_merge": 1,
+    "spotify_canonical": 39,
+    "deezer_live": 49,
+    "canonical_confirmed": 38,
+    "pending_not_yet_live": 17
+  },
+  "releases": [
+    {
+      "title": "GHOST FREQUENCY",
+      "album": "ORIGINS",
+      "album_slug": "origins",
+      "soundcloud_url": "https://soundcloud.com/ridethevoid/v-idride-ghost-frequency",
+      "upc": "715778654620",
+      "isrc": "QM42K2611520",
+      "release_date": "2026-07-21",
+      "stores": {
+        "soundcloud": {
+          "userId": "1729466396",
+          "url": "https://soundcloud.com/ridethevoid/v-idride-ghost-frequency",
+          "status": "live"
+        },
+        "apple_music": {
+          "artistId": "6804787579",
+          "url": "https://music.apple.com/us/album/ghost-frequency/6842308749?i=6842308750",
+          "status": "canonical"
+        },
+        "spotify": {
+          "artistId": "5TbtdWFW8NTWVX7JEVmDH3",
+          "url": "https://open.spotify.com/track/38pXWpEwEhqMyhmVuqfIoo",
+          "status": "canonical"
+        },
+        "deezer": {
+          "artistId": "340490111",
+          "url": "https://www.deezer.com/album/1161414391",
+          "status": "live"
+        },
+        "amazon_music": {
+          "artistId": null,
+          "url": null,
+          "status": "unclaimed"
+        }
+      },
+      "canonical_confirmed": true,
+      "store_date": "2026-12-02"
+    },
+    {
+      "title": "PHANTOM LANE",
+      "album": "ORIGINS",
+      "album_slug": "origins",
+      "soundcloud_url": "https://soundcloud.com/ridethevoid/v-idride-phantom-lane",
+      "upc": "885975611075",
+      "isrc": "QZMHK2690998",
+      "release_date": "2026-07-21",
+      "stores": {
+        "soundcloud": {
+          "userId": "1729466396",
+          "url": "https://soundcloud.com/ridethevoid/v-idride-phantom-lane",
+          "status": "live"
+        },
+        "apple_music": {
+          "artistId": "6804787579",
+          "url": "https://music.apple.com/us/album/phantom-lane/6804787401?i=6804787402",
+          "status": "canonical"
+        },
+        "spotify": {
+          "artistId": "5TbtdWFW8NTWVX7JEVmDH3",
+          "url": "https://open.spotify.com/track/6bYlbOOCi1ChV9lP8MJOeW",
+          "status": "canonical"
+        },
+        "deezer": {
+          "artistId": "340490111",
+          "url": "https://www.deezer.com/album/1061906862",
+          "status": "live"
+        },
+        "amazon_music": {
+          "artistId": null,
+          "url": null,
+          "status": "unclaimed"
+        }
+      },
+      "canonical_confirmed": true,
+      "store_date": "2026-09-04"
+    },
+    {
+      "title": "GRAVE ENGINE",
+      "album": "UNDERPASS",
+      "album_slug": "underpass",
+      "soundcloud_url": "https://soundcloud.com/ridethevoid/v-idride-d-1",
+      "upc": "885975791524",
+      "isrc": "QM42K2691391",
+      "release_date": "2026-08-09",
+      "stores": {
+        "soundcloud": {
+          "userId": "1729466396",
+          "url": "https://soundcloud.com/ridethevoid/v-idride-d-1",
+          "status": "live"
+        },
+        "apple_music": {
+          "artistId": "6804787579",
+          "url": "https://music.apple.com/us/album/grave-engine/6805489333?i=6805489334",
+          "status": "canonical"
+        },
+        "spotify": {
+          "artistId": "5TbtdWFW8NTWVX7JEVmDH3",
+          "url": "https://open.spotify.com/track/5SKSiUZVanJqgyXG2wr0vK",
+          "status": "canonical"
+        },
+        "deezer": {
+          "artistId": "340490111",
+          "url": "https://www.deezer.com/album/1063529061",
+          "status": "live"
+        },
+        "amazon_music": {
+          "artistId": null,
+          "url": null,
+          "status": "unclaimed"
+        }
+      },
+      "canonical_confirmed": true,
+      "store_date": "2026-09-11"
+    },
+    {
+      "title": "WRAITH ENGINE",
+      "album": "VOIDLINES",
+      "album_slug": "voidlines",
+      "soundcloud_url": "https://soundcloud.com/ridethevoid/v-idride-d",
+      "upc": "885975965840",
+      "isrc": "QM42K2652984",
+      "release_date": "2026-08-09",
+      "stores": {
+        "soundcloud": {
+          "userId": "1729466396",
+          "url": "https://soundcloud.com/ridethevoid/v-idride-d",
+          "status": "live"
+        },
+        "apple_music": {
+          "artistId": "6804787579",
+          "url": "https://music.apple.com/us/album/wraith-engine/6805102280?i=6805102281",
+          "status": "canonical"
+        },
+        "spotify": {
+          "artistId": "5TbtdWFW8NTWVX7JEVmDH3",
+          "url": "https://open.spotify.com/track/4oNdIzeYqwJ3zseh8OtWcG",
+          "status": "canonical"
+        },
+        "deezer": {
+          "artistId": "340490111",
+          "url": "https://www.deezer.com/album/1062648371",
+          "status": "live"
+        },
+        "amazon_music": {
+          "artistId": null,
+          "url": null,
+          "status": "unclaimed"
+        }
+      },
+      "canonical_confirmed": true,
+      "store_date": "2026-09-11"
+    },
+    {
+      "title": "THUNDERVEIL",
+      "album": "SOUNDDESIGN",
+      "album_slug": "sounddesign",
+      "soundcloud_url": "https://soundcloud.com/ridethevoid/v-idride-v",
+      "upc": "885975292311",
+      "isrc": "QM42K2601729",
+      "release_date": "2026-08-18",
+      "stores": {
+        "soundcloud": {
+          "userId": "1729466396",
+          "url": "https://soundcloud.com/ridethevoid/v-idride-v",
+          "status": "live"
+        },
+        "apple_music": {
+          "artistId": "6804787579",
+          "url": "https://music.apple.com/us/album/thunderveil/6806555256?i=6806555257",
+          "status": "canonical"
+        },
+        "spotify": {
+          "artistId": "5TbtdWFW8NTWVX7JEVmDH3",
+          "url": "https://open.spotify.com/track/5FBt1hPGIKqA0D9Crs0l56",
+          "status": "canonical"
+        },
+        "deezer": {
+          "artistId": "340490111",
+          "url": "https://www.deezer.com/album/1065847731",
+          "status": "live"
+        },
+        "amazon_music": {
+          "artistId": null,
+          "url": null,
+          "status": "unclaimed"
+        }
+      },
+      "canonical_confirmed": true,
+      "store_date": "2026-09-11"
+    },
+    {
+      "title": "ENTRYWOUND",
+      "album": "INTERIORRENCE",
+      "album_slug": "interiorrence",
+      "soundcloud_url": "https://soundcloud.com/ridethevoid/entrywound",
+      "upc": "885975984827",
+      "isrc": "QZMHK2632559",
+      "release_date": "2026-08-22",
+      "stores": {
+        "soundcloud": {
+          "userId": "1729466396",
+          "url": "https://soundcloud.com/ridethevoid/entrywound",
+          "status": "live"
+        },
+        "apple_music": {
+          "artistId": "6804968309",
+          "url": "https://music.apple.com/us/album/entrywound/6804968503?i=6804968506",
+          "status": "split_pending_merge"
+        },
+        "spotify": {
+          "artistId": "5TbtdWFW8NTWVX7JEVmDH3",
+          "url": "https://open.spotify.com/track/4kOEkNGx0iR04YFqGOsKFJ",
+          "status": "canonical"
+        },
+        "deezer": {
+          "artistId": "340490111",
+          "url": "https://www.deezer.com/album/1062440452",
+          "status": "live"
+        },
+        "amazon_music": {
+          "artistId": null,
+          "url": null,
+          "status": "unclaimed"
+        }
+      },
+      "canonical_confirmed": false,
+      "store_date": "2026-09-11"
+    },
+    {
+      "title": "NIGHTRITE",
+      "album": "INTERIORRENCE",
+      "album_slug": "interiorrence",
+      "soundcloud_url": "https://soundcloud.com/ridethevoid/nightrite",
+      "upc": "885975017099",
+      "isrc": "QM42K2684720",
+      "release_date": "2026-08-22",
+      "stores": {
+        "soundcloud": {
+          "userId": "1729466396",
+          "url": "https://soundcloud.com/ridethevoid/nightrite",
+          "status": "live"
+        },
+        "apple_music": {
+          "artistId": "6804787579",
+          "url": "https://music.apple.com/us/album/nightrite/6807050444?i=6807050445",
+          "status": "canonical"
+        },
+        "spotify": {
+          "artistId": "5TbtdWFW8NTWVX7JEVmDH3",
+          "url": "https://open.spotify.com/track/7GPbjGEvYTZic0QbALsZed",
+          "status": "canonical"
+        },
+        "deezer": {
+          "artistId": "340490111",
+          "url": "https://www.deezer.com/album/1067201801",
+          "status": "live"
+        },
+        "amazon_music": {
+          "artistId": null,
+          "url": null,
+          "status": "unclaimed"
+        }
+      },
+      "canonical_confirmed": true,
+      "store_date": "2026-09-18"
+    },
+    {
+      "title": "ASH PROCESSION",
+      "album": "DESERT VOID II",
+      "album_slug": "desert-void-ii",
+      "soundcloud_url": "https://soundcloud.com/ridethevoid/ash-procession",
+      "upc": "885975344546",
+      "isrc": "QM42K2623691",
+      "release_date": "2026-08-23",
+      "stores": {
+        "soundcloud": {
+          "userId": "1729466396",
+          "url": "https://soundcloud.com/ridethevoid/ash-procession",
+          "status": "live"
+        },
+        "apple_music": {
+          "artistId": "6804787579",
+          "url": "https://music.apple.com/us/album/ash-procession/6804968654?i=6804968655",
+          "status": "canonical"
+        },
+        "spotify": {
+          "artistId": "5TbtdWFW8NTWVX7JEVmDH3",
+          "url": "https://open.spotify.com/track/7b6za2WauHh9SyNwp48ECu",
+          "status": "canonical"
+        },
+        "deezer": {
+          "artistId": "340490111",
+          "url": "https://www.deezer.com/album/1062440702",
+          "status": "live"
+        },
+        "amazon_music": {
+          "artistId": null,
+          "url": null,
+          "status": "unclaimed"
+        }
+      },
+      "canonical_confirmed": true,
+      "store_date": "2026-09-11"
+    },
+    {
+      "title": "PHANTOM PRISM",
+      "album": "DESERT VOID II",
+      "album_slug": "desert-void-ii",
+      "soundcloud_url": "https://soundcloud.com/ridethevoid/phantom-prism",
+      "upc": "885975366890",
+      "isrc": "QZMHK2636891",
+      "release_date": "2026-08-23",
+      "stores": {
+        "soundcloud": {
+          "userId": "1729466396",
+          "url": "https://soundcloud.com/ridethevoid/phantom-prism",
+          "status": "live"
+        },
+        "apple_music": {
+          "artistId": "6804787579",
+          "url": "https://music.apple.com/us/album/phantom-prism/6807024581?i=6807024586",
+          "status": "canonical"
+        },
+        "spotify": {
+          "artistId": "5TbtdWFW8NTWVX7JEVmDH3",
+          "url": "https://open.spotify.com/track/2VZZzugep9L1R78S7F9jUe",
+          "status": "canonical"
+        },
+        "deezer": {
+          "artistId": "340490111",
+          "url": "https://www.deezer.com/album/1067138741",
+          "status": "live"
+        },
+        "amazon_music": {
+          "artistId": null,
+          "url": null,
+          "status": "unclaimed"
+        }
+      },
+      "canonical_confirmed": true,
+      "store_date": "2026-09-18"
+    },
+    {
+      "title": "RED REQUIEM",
+      "album": "MARS DESCENT",
+      "album_slug": "mars-descent",
+      "soundcloud_url": "https://soundcloud.com/ridethevoid/red-requiem",
+      "upc": "885975337623",
+      "isrc": "QZS632667688",
+      "release_date": "2026-08-27",
+      "stores": {
+        "soundcloud": {
+          "userId": "1729466396",
+          "url": "https://soundcloud.com/ridethevoid/red-requiem",
+          "status": "live"
+        },
+        "apple_music": {
+          "artistId": "6804787579",
+          "url": "https://music.apple.com/us/album/red-requiem/6807024830?i=6807024842",
+          "status": "canonical"
+        },
+        "spotify": {
+          "artistId": "5TbtdWFW8NTWVX7JEVmDH3",
+          "url": "https://open.spotify.com/track/23q02h1gUsucnkFU8NPRzY",
+          "status": "canonical"
+        },
+        "deezer": {
+          "artistId": "340490111",
+          "url": "https://www.deezer.com/album/1067138621",
+          "status": "live"
+        },
+        "amazon_music": {
+          "artistId": null,
+          "url": null,
+          "status": "unclaimed"
+        }
+      },
+      "canonical_confirmed": true,
+      "store_date": "2026-09-18"
+    },
+    {
+      "title": "DATA MAUSOLEUM",
+      "album": "SYNAPSE NECROPOLIS",
+      "album_slug": "synapse-necropolis",
+      "soundcloud_url": "https://soundcloud.com/ridethevoid/data-mausoleum",
+      "upc": "885975579085",
+      "isrc": "QZS662621724",
+      "release_date": "2026-08-30",
+      "stores": {
+        "soundcloud": {
+          "userId": "1729466396",
+          "url": "https://soundcloud.com/ridethevoid/data-mausoleum",
+          "status": "live"
+        },
+        "apple_music": {
+          "artistId": "6804787579",
+          "url": "https://music.apple.com/us/album/data-mausoleum/6808151376?i=6808151377",
+          "status": "canonical"
+        },
+        "spotify": {
+          "artistId": "5TbtdWFW8NTWVX7JEVmDH3",
+          "url": "https://open.spotify.com/track/2ZARDWQ4Zgn8s9B2J9Nwb8",
+          "status": "canonical"
+        },
+        "deezer": {
+          "artistId": "340490111",
+          "url": "https://www.deezer.com/album/1069930982",
+          "status": "live"
+        },
+        "amazon_music": {
+          "artistId": null,
+          "url": null,
+          "status": "unclaimed"
+        }
+      },
+      "canonical_confirmed": true,
+      "store_date": "2026-09-18"
+    },
+    {
+      "title": "HEX CODE",
+      "album": "SIGIL ENGINE",
+      "album_slug": "sigil-engine",
+      "soundcloud_url": "https://soundcloud.com/ridethevoid/hex-code",
+      "upc": "885975872582",
+      "isrc": "QZMHN2686915",
+      "release_date": "2026-08-30",
+      "stores": {
+        "soundcloud": {
+          "userId": "1729466396",
+          "url": "https://soundcloud.com/ridethevoid/hex-code",
+          "status": "live"
+        },
+        "apple_music": {
+          "artistId": "6804787579",
+          "url": "https://music.apple.com/us/album/hex-code/6808513127?i=6808513129",
+          "status": "canonical"
+        },
+        "spotify": {
+          "artistId": "5TbtdWFW8NTWVX7JEVmDH3",
+          "url": "https://open.spotify.com/track/2XxIPF82j1V4KNeCai63wm",
+          "status": "canonical"
+        },
+        "deezer": {
+          "artistId": "340490111",
+          "url": "https://www.deezer.com/album/1070624482",
+          "status": "live"
+        },
+        "amazon_music": {
+          "artistId": null,
+          "url": null,
+          "status": "unclaimed"
+        }
+      },
+      "canonical_confirmed": true,
+      "store_date": "2026-09-18"
+    },
+    {
+      "title": "NITRO SURGE",
+      "album": "KINETIC OVERDRIVE",
+      "album_slug": "kinetic-overdrive",
+      "soundcloud_url": "https://soundcloud.com/ridethevoid/nitro-surge",
+      "upc": "885975163093",
+      "isrc": "QZS662681437",
+      "release_date": "2026-08-30",
+      "stores": {
+        "soundcloud": {
+          "userId": "1729466396",
+          "url": "https://soundcloud.com/ridethevoid/nitro-surge",
+          "status": "live"
+        },
+        "apple_music": {
+          "artistId": "6804787579",
+          "url": "https://music.apple.com/us/album/nitro-surge/6808146989?i=6808146990",
+          "status": "canonical"
+        },
+        "spotify": {
+          "artistId": "5TbtdWFW8NTWVX7JEVmDH3",
+          "url": "https://open.spotify.com/track/2EsrbaSMOKpF8dLlYSn2RF",
+          "status": "canonical"
+        },
+        "deezer": {
+          "artistId": "340490111",
+          "url": "https://www.deezer.com/album/1069913742",
+          "status": "live"
+        },
+        "amazon_music": {
+          "artistId": null,
+          "url": null,
+          "status": "unclaimed"
+        }
+      },
+      "canonical_confirmed": true,
+      "store_date": "2026-09-18"
+    },
+    {
+      "title": "RAIN SICKLE",
+      "album": "NOCTURNE OVERPASS",
+      "album_slug": "nocturne-overpass",
+      "soundcloud_url": "https://soundcloud.com/ridethevoid/rain-sickle",
+      "upc": "885975159225",
+      "isrc": "QZMHM2608614",
+      "release_date": "2026-08-30",
+      "stores": {
+        "soundcloud": {
+          "userId": "1729466396",
+          "url": "https://soundcloud.com/ridethevoid/rain-sickle",
+          "status": "live"
+        },
+        "apple_music": {
+          "artistId": "6804787579",
+          "url": "https://music.apple.com/us/album/rain-sickle/6809117819?i=6809117821",
+          "status": "canonical"
+        },
+        "spotify": {
+          "artistId": "5TbtdWFW8NTWVX7JEVmDH3",
+          "url": "https://open.spotify.com/track/4sdkdErZQCc3TKLL9iEsze",
+          "status": "canonical"
+        },
+        "deezer": {
+          "artistId": "340490111",
+          "url": "https://www.deezer.com/album/1072103732",
+          "status": "live"
+        },
+        "amazon_music": {
+          "artistId": null,
+          "url": null,
+          "status": "unclaimed"
+        }
+      },
+      "canonical_confirmed": true,
+      "store_date": "2026-09-18"
+    },
+    {
+      "title": "SHINJUKU BLACKOUT",
+      "album": "KINETIC OVERDRIVE",
+      "album_slug": "kinetic-overdrive",
+      "soundcloud_url": "https://soundcloud.com/ridethevoid/shinjuku-blackout-1",
+      "upc": "885975138282",
+      "isrc": "QZMHL2678662",
+      "release_date": "2026-08-30",
+      "stores": {
+        "soundcloud": {
+          "userId": "1729466396",
+          "url": "https://soundcloud.com/ridethevoid/shinjuku-blackout-1",
+          "status": "live"
+        },
+        "apple_music": {
+          "artistId": "6804787579",
+          "url": "https://music.apple.com/us/album/shinjuku-blackout/6818948502?i=6818948503",
+          "status": "canonical"
+        },
+        "spotify": {
+          "artistId": "5TbtdWFW8NTWVX7JEVmDH3",
+          "url": "https://open.spotify.com/track/74ZUpJEyl3H9lQqOpc8iV7",
+          "status": "canonical"
+        },
+        "deezer": {
+          "artistId": "340490111",
+          "url": "https://www.deezer.com/album/1113244102",
+          "status": "live"
+        },
+        "amazon_music": {
+          "artistId": null,
+          "url": null,
+          "status": "unclaimed"
+        }
+      },
+      "canonical_confirmed": true,
+      "store_date": "2026-10-16"
+    },
+    {
+      "title": "GAMMA HAUNT",
+      "album": "CHERENKOV HORIZON",
+      "album_slug": "cherenkov-horizon",
+      "soundcloud_url": "https://soundcloud.com/ridethevoid/gamma-haunt",
+      "upc": "715778100257",
+      "isrc": "QZS652684049",
+      "release_date": "2026-08-31",
+      "stores": {
+        "soundcloud": {
+          "userId": "1729466396",
+          "url": "https://soundcloud.com/ridethevoid/gamma-haunt",
+          "status": "live"
+        },
+        "apple_music": {
+          "artistId": "6804787579",
+          "url": "https://music.apple.com/us/album/gamma-haunt/6849162263?i=6849162264",
+          "status": "canonical"
+        },
+        "spotify": {
+          "artistId": "5TbtdWFW8NTWVX7JEVmDH3",
+          "url": "https://open.spotify.com/track/7v1WcUJFYzziwMuYW46pF3",
+          "status": "canonical"
+        },
+        "deezer": {
+          "artistId": "340490111",
+          "url": "https://www.deezer.com/album/1172988852",
+          "status": "live"
+        },
+        "amazon_music": {
+          "artistId": null,
+          "url": null,
+          "status": "unclaimed"
+        }
+      },
+      "canonical_confirmed": true,
+      "store_date": "2026-12-17"
+    },
+    {
+      "title": "LIVE WIRE SPARK",
+      "album": "BLACKOUT TORRENT",
+      "album_slug": "blackout-torrent",
+      "soundcloud_url": "https://soundcloud.com/ridethevoid/02-live-wire-spark-2",
+      "upc": "885975608570",
+      "isrc": "QZMHL2609487",
+      "release_date": "2026-09-02",
+      "stores": {
+        "soundcloud": {
+          "userId": "1729466396",
+          "url": "https://soundcloud.com/ridethevoid/02-live-wire-spark-2",
+          "status": "live"
+        },
+        "apple_music": {
+          "artistId": "6804787579",
+          "url": "https://music.apple.com/us/album/live-wire-spark/6809115130?i=6809115131",
+          "status": "canonical"
+        },
+        "spotify": {
+          "artistId": "5TbtdWFW8NTWVX7JEVmDH3",
+          "url": "https://open.spotify.com/track/6FAJI3Bi77lrpQuwgZmNoO",
+          "status": "canonical"
+        },
+        "deezer": {
+          "artistId": "340490111",
+          "url": "https://www.deezer.com/album/1072095792",
+          "status": "live"
+        },
+        "amazon_music": {
+          "artistId": null,
+          "url": null,
+          "status": "unclaimed"
+        }
+      },
+      "canonical_confirmed": true,
+      "store_date": "2026-09-25"
+    },
+    {
+      "title": "PHANTOM TAILLIGHTS",
+      "album": "BLACKOUT TORRENT",
+      "album_slug": "blackout-torrent",
+      "soundcloud_url": "https://soundcloud.com/ridethevoid/03-phantom-taillights-1",
+      "upc": "885975437941",
+      "isrc": "QZMHM2686509",
+      "release_date": "2026-09-02",
+      "stores": {
+        "soundcloud": {
+          "userId": "1729466396",
+          "url": "https://soundcloud.com/ridethevoid/03-phantom-taillights-1",
+          "status": "live"
+        },
+        "apple_music": {
+          "artistId": "6804787579",
+          "url": "https://music.apple.com/us/album/phantom-taillights/6808598124?i=6808598125",
+          "status": "canonical"
+        },
+        "spotify": {
+          "artistId": "5TbtdWFW8NTWVX7JEVmDH3",
+          "url": "https://open.spotify.com/track/4GfziCUqTKjiTbtOee48IQ",
+          "status": "canonical"
+        },
+        "deezer": {
+          "artistId": "340490111",
+          "url": "https://www.deezer.com/album/1070807972",
+          "status": "live"
+        },
+        "amazon_music": {
+          "artistId": null,
+          "url": null,
+          "status": "unclaimed"
+        }
+      },
+      "canonical_confirmed": true,
+      "store_date": "2026-09-18"
+    },
+    {
+      "title": "CRITICAL MASS",
+      "album": "POSITRON BLEED",
+      "album_slug": "positron-bleed",
+      "soundcloud_url": "https://soundcloud.com/ridethevoid/critical-mass",
+      "upc": "885975584973",
+      "isrc": "QZS672670905",
+      "release_date": "2026-09-03",
+      "stores": {
+        "soundcloud": {
+          "userId": "1729466396",
+          "url": "https://soundcloud.com/ridethevoid/critical-mass",
+          "status": "live"
+        },
+        "apple_music": {
+          "artistId": "6804787579",
+          "url": "https://music.apple.com/us/album/critical-mass/6809445236?i=6809445237",
+          "status": "canonical"
+        },
+        "spotify": {
+          "artistId": "5TbtdWFW8NTWVX7JEVmDH3",
+          "url": "https://open.spotify.com/track/229SnkZjTeaDh5INeZ1L3a",
+          "status": "canonical"
+        },
+        "deezer": {
+          "artistId": "340490111",
+          "url": "https://www.deezer.com/album/1072949722",
+          "status": "live"
+        },
+        "amazon_music": {
+          "artistId": null,
+          "url": null,
+          "status": "unclaimed"
+        }
+      },
+      "canonical_confirmed": true,
+      "store_date": "2026-09-25"
+    },
+    {
+      "title": "GLASSWAKE",
+      "album": "PACIFIC CYCLONE DRIFT",
+      "album_slug": "pacific-cyclone-drift",
+      "soundcloud_url": "https://soundcloud.com/ridethevoid/glasswake",
+      "upc": "885975469560",
+      "isrc": "QZMHP2670254",
+      "release_date": "2026-09-04",
+      "stores": {
+        "soundcloud": {
+          "userId": "1729466396",
+          "url": "https://soundcloud.com/ridethevoid/glasswake",
+          "status": "live"
+        },
+        "apple_music": {
+          "artistId": "6804787579",
+          "url": "https://music.apple.com/us/album/glasswake/6809132585?i=6809132586",
+          "status": "canonical"
+        },
+        "spotify": {
+          "artistId": "5TbtdWFW8NTWVX7JEVmDH3",
+          "url": "https://open.spotify.com/track/5vFn9bZqt87izImZ3Szzih",
+          "status": "canonical"
+        },
+        "deezer": {
+          "artistId": "340490111",
+          "url": "https://www.deezer.com/album/1072168052",
+          "status": "live"
+        },
+        "amazon_music": {
+          "artistId": null,
+          "url": null,
+          "status": "unclaimed"
+        }
+      },
+      "canonical_confirmed": true,
+      "store_date": "2026-09-18"
+    },
+    {
+      "title": "SONAR MAW",
+      "album": "ABYSS THROTTLE",
+      "album_slug": "abyss-throttle",
+      "soundcloud_url": "https://soundcloud.com/ridethevoid/sonar-maw",
+      "upc": "885975948959",
+      "isrc": "QZS662648971",
+      "release_date": "2026-09-07",
+      "stores": {
+        "soundcloud": {
+          "userId": "1729466396",
+          "url": "https://soundcloud.com/ridethevoid/sonar-maw",
+          "status": "live"
+        },
+        "apple_music": {
+          "artistId": "6804787579",
+          "url": "https://music.apple.com/us/album/sonar-maw/6811574818?i=6811574819",
+          "status": "canonical"
+        },
+        "spotify": {
+          "artistId": "5TbtdWFW8NTWVX7JEVmDH3",
+          "url": "https://open.spotify.com/track/0L9qBfwaHrudPN2sJNrFxO",
+          "status": "canonical"
+        },
+        "deezer": {
+          "artistId": "340490111",
+          "url": "https://www.deezer.com/album/1077646562",
+          "status": "live"
+        },
+        "amazon_music": {
+          "artistId": null,
+          "url": null,
+          "status": "unclaimed"
+        }
+      },
+      "canonical_confirmed": true,
+      "store_date": "2026-10-02"
+    },
+    {
+      "title": "CRASH CART",
+      "album": "CHROMA MORGUE",
+      "album_slug": "chroma-morgue",
+      "soundcloud_url": "https://soundcloud.com/ridethevoid/crash-cart",
+      "upc": "885975163130",
+      "isrc": "QZMHL2699537",
+      "release_date": "2026-09-22",
+      "stores": {
+        "soundcloud": {
+          "userId": "1729466396",
+          "url": "https://soundcloud.com/ridethevoid/crash-cart",
+          "status": "live"
+        },
+        "apple_music": {
+          "artistId": "6804787579",
+          "url": "https://music.apple.com/us/album/crash-cart/6819618977?i=6819618982",
+          "status": "canonical"
+        },
+        "spotify": {
+          "artistId": "5TbtdWFW8NTWVX7JEVmDH3",
+          "url": "https://open.spotify.com/track/7DasvNMykqDTMQInMmiGaC",
+          "status": "canonical"
+        },
+        "deezer": {
+          "artistId": "340490111",
+          "url": "https://www.deezer.com/album/1114823902",
+          "status": "live"
+        },
+        "amazon_music": {
+          "artistId": null,
+          "url": null,
+          "status": "unclaimed"
+        }
+      },
+      "canonical_confirmed": true,
+      "store_date": "2026-10-30"
+    },
+    {
+      "title": "GOLD TEETH",
+      "album": "PAWNSHOP ECLIPSE",
+      "album_slug": "pawnshop-eclipse",
+      "soundcloud_url": "https://soundcloud.com/ridethevoid/track-3",
+      "upc": "885975853253",
+      "isrc": "QZMHM2608506",
+      "release_date": "2026-09-29",
+      "stores": {
+        "soundcloud": {
+          "userId": "1729466396",
+          "url": "https://soundcloud.com/ridethevoid/track-3",
+          "status": "live"
+        },
+        "apple_music": {
+          "artistId": "6804787579",
+          "url": "https://music.apple.com/us/album/gold-teeth/6818946978?i=6818946979",
+          "status": "canonical"
+        },
+        "spotify": {
+          "artistId": "5TbtdWFW8NTWVX7JEVmDH3",
+          "url": "https://open.spotify.com/track/1CUUBrixS9nLj1LSsBejCx",
+          "status": "canonical"
+        },
+        "deezer": {
+          "artistId": "340490111",
+          "url": "https://www.deezer.com/album/1113240672",
+          "status": "live"
+        },
+        "amazon_music": {
+          "artistId": null,
+          "url": null,
+          "status": "unclaimed"
+        }
+      },
+      "canonical_confirmed": true,
+      "store_date": "2026-10-23"
+    },
+    {
+      "title": "FLATLINE FREEWAY",
+      "album": "BASEMENT BAY",
+      "album_slug": "basement-bay",
+      "soundcloud_url": "https://soundcloud.com/ridethevoid/flatline-freeway",
+      "upc": "885975558912",
+      "isrc": "QZMHN2654388",
+      "release_date": "2026-10-03",
+      "stores": {
+        "soundcloud": {
+          "userId": "1729466396",
+          "url": "https://soundcloud.com/ridethevoid/flatline-freeway",
+          "status": "live"
+        },
+        "apple_music": {
+          "artistId": "6804787579",
+          "url": "https://music.apple.com/us/album/flatline-freeway/6818948871?i=6818948872",
+          "status": "canonical"
+        },
+        "spotify": {
+          "artistId": "5TbtdWFW8NTWVX7JEVmDH3",
+          "url": "https://open.spotify.com/track/0iN5CnvQzhM9jBIOTDoRL3",
+          "status": "canonical"
+        },
+        "deezer": {
+          "artistId": "340490111",
+          "url": "https://www.deezer.com/album/1113244122",
+          "status": "live"
+        },
+        "amazon_music": {
+          "artistId": null,
+          "url": null,
+          "status": "unclaimed"
+        }
+      },
+      "canonical_confirmed": true,
+      "store_date": "2026-10-23"
+    },
+    {
+      "title": "GRID BURN",
+      "album": "OVERPASS SODIUM",
+      "album_slug": "overpass-sodium",
+      "soundcloud_url": "https://soundcloud.com/ridethevoid/grid-burn",
+      "upc": "199348698229",
+      "isrc": "QZMHN2640187",
+      "release_date": "2026-10-08",
+      "stores": {
+        "soundcloud": {
+          "userId": "1729466396",
+          "url": "https://soundcloud.com/ridethevoid/grid-burn",
+          "status": "live"
+        },
+        "apple_music": {
+          "artistId": "6804787579",
+          "url": "https://music.apple.com/us/album/grid-burn/6825298891?i=6825298892",
+          "status": "canonical"
+        },
+        "spotify": {
+          "artistId": "5TbtdWFW8NTWVX7JEVmDH3",
+          "url": "https://open.spotify.com/track/4NamRC2zUxQ22JOlD79k6y",
+          "status": "canonical"
+        },
+        "deezer": {
+          "artistId": "340490111",
+          "url": "https://www.deezer.com/album/1127038061",
+          "status": "live"
+        },
+        "amazon_music": {
+          "artistId": null,
+          "url": null,
+          "status": "unclaimed"
+        }
+      },
+      "canonical_confirmed": true,
+      "store_date": "2026-11-06"
+    },
+    {
+      "title": "COLD FUSELAGE",
+      "album": "HANGAR SEVENTEEN",
+      "album_slug": "hangar-seventeen",
+      "soundcloud_url": "https://soundcloud.com/ridethevoid/cold-fuselage",
+      "upc": "715778439593",
+      "isrc": "QZMHP2620051",
+      "release_date": "2026-10-18",
+      "stores": {
+        "soundcloud": {
+          "userId": "1729466396",
+          "url": "https://soundcloud.com/ridethevoid/cold-fuselage",
+          "status": "live"
+        },
+        "apple_music": {
+          "artistId": "6804787579",
+          "url": "https://music.apple.com/us/album/cold-fuselage/6849162627?i=6849162629",
+          "status": "canonical"
+        },
+        "spotify": {
+          "artistId": "5TbtdWFW8NTWVX7JEVmDH3",
+          "url": "https://open.spotify.com/track/2UZ3sSE6TbnTlPURe42edi",
+          "status": "canonical"
+        },
+        "deezer": {
+          "artistId": "340490111",
+          "url": "https://www.deezer.com/album/1172988922",
+          "status": "live"
+        },
+        "amazon_music": {
+          "artistId": null,
+          "url": null,
+          "status": "unclaimed"
+        }
+      },
+      "canonical_confirmed": true,
+      "store_date": "2026-12-18"
+    },
+    {
+      "title": "COLD CRACK",
+      "album": "REFINERY MOON",
+      "album_slug": "refinery-moon",
+      "soundcloud_url": "https://soundcloud.com/ridethevoid/cold-crack",
+      "upc": "715778933190",
+      "isrc": "QZMHP2654413",
+      "release_date": "2026-10-19",
+      "stores": {
+        "soundcloud": {
+          "userId": "1729466396",
+          "url": "https://soundcloud.com/ridethevoid/cold-crack",
+          "status": "live"
+        },
+        "apple_music": {
+          "artistId": "6804787579",
+          "url": "https://music.apple.com/us/album/cold-crack/6842377013?i=6842377014",
+          "status": "canonical"
+        },
+        "spotify": {
+          "artistId": "5TbtdWFW8NTWVX7JEVmDH3",
+          "url": "https://open.spotify.com/track/4FWEjNMwX8MrkXAKxctGFI",
+          "status": "canonical"
+        },
+        "deezer": {
+          "artistId": "340490111",
+          "url": "https://www.deezer.com/album/1161547321",
+          "status": "live"
+        },
+        "amazon_music": {
+          "artistId": null,
+          "url": null,
+          "status": "unclaimed"
+        }
+      },
+      "canonical_confirmed": true,
+      "store_date": "2026-12-02"
+    },
+    {
+      "title": "FLARE STACK",
+      "album": "REFINERY MOON",
+      "album_slug": "refinery-moon",
+      "soundcloud_url": "https://soundcloud.com/ridethevoid/flare-stack",
+      "upc": "715778981153",
+      "isrc": "QZMHL2632614",
+      "release_date": "2026-10-19",
+      "stores": {
+        "soundcloud": {
+          "userId": "1729466396",
+          "url": "https://soundcloud.com/ridethevoid/flare-stack",
+          "status": "live"
+        },
+        "apple_music": {
+          "artistId": "6804787579",
+          "url": "https://music.apple.com/us/album/flare-stack/6833976824?i=6833977017",
+          "status": "canonical"
+        },
+        "spotify": {
+          "artistId": "5TbtdWFW8NTWVX7JEVmDH3",
+          "url": "https://open.spotify.com/track/55kreRIEfIh2TmeJU6HdhR",
+          "status": "canonical"
+        },
+        "deezer": {
+          "artistId": "340490111",
+          "url": "https://www.deezer.com/album/1145235001",
+          "status": "live"
+        },
+        "amazon_music": {
+          "artistId": null,
+          "url": null,
+          "status": "unclaimed"
+        }
+      },
+      "canonical_confirmed": true,
+      "store_date": "2026-11-27"
+    },
+    {
+      "title": "GOLD BARS",
+      "album": "CRYPTO VAULT",
+      "album_slug": "crypto-vault",
+      "soundcloud_url": "https://soundcloud.com/ridethevoid/gold-bars",
+      "upc": "715778893715",
+      "isrc": "QZS642676144",
+      "release_date": "2026-11-11",
+      "stores": {
+        "soundcloud": {
+          "userId": "1729466396",
+          "url": "https://soundcloud.com/ridethevoid/gold-bars",
+          "status": "live"
+        },
+        "apple_music": {
+          "artistId": "6804787579",
+          "url": "https://music.apple.com/us/album/gold-bars/6837692962?i=6837692963",
+          "status": "canonical"
+        },
+        "spotify": {
+          "artistId": "5TbtdWFW8NTWVX7JEVmDH3",
+          "url": "https://open.spotify.com/track/673xqjiagtgzsAicM1CN5B",
+          "status": "canonical"
+        },
+        "deezer": {
+          "artistId": "340490111",
+          "url": "https://www.deezer.com/album/1152396191",
+          "status": "live"
+        },
+        "amazon_music": {
+          "artistId": null,
+          "url": null,
+          "status": "unclaimed"
+        }
+      },
+      "canonical_confirmed": true,
+      "store_date": "2026-12-04"
+    },
+    {
+      "title": "FIBER OPTIC",
+      "album": "SERVER FARM RAIN",
+      "album_slug": "server-farm-rain",
+      "soundcloud_url": "https://soundcloud.com/ridethevoid/fiber-optic",
+      "upc": "715778564332",
+      "isrc": "QZMHL2612301",
+      "release_date": "2026-11-14",
+      "stores": {
+        "soundcloud": {
+          "userId": "1729466396",
+          "url": "https://soundcloud.com/ridethevoid/fiber-optic",
+          "status": "live"
+        },
+        "apple_music": {
+          "artistId": "6804787579",
+          "url": "https://music.apple.com/us/album/fiber-optic/6849162343?i=6849162344",
+          "status": "canonical"
+        },
+        "spotify": {
+          "artistId": "5TbtdWFW8NTWVX7JEVmDH3",
+          "url": "https://open.spotify.com/track/2JIq8StGQrdgNLa8UqkwMR",
+          "status": "canonical"
+        },
+        "deezer": {
+          "artistId": "340490111",
+          "url": "https://www.deezer.com/album/1172988832",
+          "status": "live"
+        },
+        "amazon_music": {
+          "artistId": null,
+          "url": null,
+          "status": "unclaimed"
+        }
+      },
+      "canonical_confirmed": true,
+      "store_date": "2026-12-17"
+    },
+    {
+      "title": "DEEP CUT",
+      "album": "NEON QUARRY",
+      "album_slug": "neon-quarry",
+      "soundcloud_url": "https://soundcloud.com/ridethevoid/deep-cut",
+      "upc": null,
+      "isrc": "QZS662699859",
+      "release_date": "2026-12-01",
+      "stores": {
+        "soundcloud": {
+          "userId": "1729466396",
+          "url": "https://soundcloud.com/ridethevoid/deep-cut",
+          "status": "live"
+        },
+        "apple_music": {
+          "artistId": "6804787579",
+          "url": "https://music.apple.com/us/album/deep-cut/6847575050?i=6847575051",
+          "status": "canonical"
+        },
+        "spotify": {
+          "artistId": "5TbtdWFW8NTWVX7JEVmDH3",
+          "url": "https://open.spotify.com/track/1AjAMXMSrK8yvJ44z6zdE4",
+          "status": "canonical"
+        },
+        "deezer": {
+          "artistId": null,
+          "url": null,
+          "status": "not_linked"
+        },
+        "amazon_music": {
+          "artistId": null,
+          "url": null,
+          "status": "unclaimed"
+        }
+      },
+      "canonical_confirmed": true,
+      "store_date": "2026-12-15"
+    },
+    {
+      "title": "FLOOD BASIN",
+      "album": "NEON QUARRY",
+      "album_slug": "neon-quarry",
+      "soundcloud_url": "https://soundcloud.com/ridethevoid/flood-basin",
+      "upc": "715778994696",
+      "isrc": "QZMHP2643207",
+      "release_date": "2026-12-01",
+      "stores": {
+        "soundcloud": {
+          "userId": "1729466396",
+          "url": "https://soundcloud.com/ridethevoid/flood-basin",
+          "status": "live"
+        },
+        "apple_music": {
+          "artistId": "6804787579",
+          "url": "https://music.apple.com/us/album/flood-basin/6849162560?i=6849162563",
+          "status": "canonical"
+        },
+        "spotify": {
+          "artistId": "5TbtdWFW8NTWVX7JEVmDH3",
+          "url": "https://open.spotify.com/track/75eP6zua8lJDebp7wdJxgQ",
+          "status": "canonical"
+        },
+        "deezer": {
+          "artistId": "340490111",
+          "url": "https://www.deezer.com/album/1172988952",
+          "status": "live"
+        },
+        "amazon_music": {
+          "artistId": null,
+          "url": null,
+          "status": "unclaimed"
+        }
+      },
+      "canonical_confirmed": true,
+      "store_date": "2026-12-17"
+    },
+    {
+      "title": "PITCH DARK",
+      "album": "NEON QUARRY",
+      "album_slug": "neon-quarry",
+      "soundcloud_url": "https://soundcloud.com/ridethevoid/pitch-dark",
+      "upc": null,
+      "isrc": "QZS672662015",
+      "release_date": "2026-12-01",
+      "stores": {
+        "soundcloud": {
+          "userId": "1729466396",
+          "url": "https://soundcloud.com/ridethevoid/pitch-dark",
+          "status": "live"
+        },
+        "apple_music": {
+          "artistId": "6804787579",
+          "url": "https://music.apple.com/us/album/pitch-dark/6847581509?i=6847581510",
+          "status": "canonical"
+        },
+        "spotify": {
+          "artistId": "5TbtdWFW8NTWVX7JEVmDH3",
+          "url": "https://open.spotify.com/track/47SYrGr2TeWrvXvMYF3cfV",
+          "status": "canonical"
+        },
+        "deezer": {
+          "artistId": null,
+          "url": null,
+          "status": "not_linked"
+        },
+        "amazon_music": {
+          "artistId": null,
+          "url": null,
+          "status": "unclaimed"
+        }
+      },
+      "canonical_confirmed": true,
+      "store_date": "2026-12-15"
+    },
+    {
+      "title": "STONE ECHO",
+      "album": "NEON QUARRY",
+      "album_slug": "neon-quarry",
+      "soundcloud_url": "https://soundcloud.com/ridethevoid/stone-echo",
+      "upc": null,
+      "isrc": "QZS652660616",
+      "release_date": "2026-12-01",
+      "stores": {
+        "soundcloud": {
+          "userId": "1729466396",
+          "url": "https://soundcloud.com/ridethevoid/stone-echo",
+          "status": "live"
+        },
+        "apple_music": {
+          "artistId": "6804787579",
+          "url": "https://music.apple.com/us/album/stone-echo/6847575035?i=6847575036",
+          "status": "canonical"
+        },
+        "spotify": {
+          "artistId": "5TbtdWFW8NTWVX7JEVmDH3",
+          "url": "https://open.spotify.com/track/2Gc283LjCMUuMsbmjBkzIP",
+          "status": "canonical"
+        },
+        "deezer": {
+          "artistId": null,
+          "url": null,
+          "status": "not_linked"
+        },
+        "amazon_music": {
+          "artistId": null,
+          "url": null,
+          "status": "unclaimed"
+        }
+      },
+      "canonical_confirmed": true,
+      "store_date": "2026-12-15"
+    },
+    {
+      "title": "WATER VEIN",
+      "album": "NEON QUARRY",
+      "album_slug": "neon-quarry",
+      "soundcloud_url": "https://soundcloud.com/ridethevoid/water-vein",
+      "upc": null,
+      "isrc": "QZS642657663",
+      "release_date": "2026-12-01",
+      "stores": {
+        "soundcloud": {
+          "userId": "1729466396",
+          "url": "https://soundcloud.com/ridethevoid/water-vein",
+          "status": "live"
+        },
+        "apple_music": {
+          "artistId": "6804787579",
+          "url": "https://music.apple.com/us/album/water-vein/6847574829?i=6847574834",
+          "status": "canonical"
+        },
+        "spotify": {
+          "artistId": "5TbtdWFW8NTWVX7JEVmDH3",
+          "url": "https://open.spotify.com/track/3WtpLXK3pp0CbHNR47GLiD",
+          "status": "canonical"
+        },
+        "deezer": {
+          "artistId": null,
+          "url": null,
+          "status": "not_linked"
+        },
+        "amazon_music": {
+          "artistId": null,
+          "url": null,
+          "status": "unclaimed"
+        }
+      },
+      "canonical_confirmed": true,
+      "store_date": "2026-12-15"
+    },
+    {
+      "title": "BLUE PLASMA",
+      "album": "VOLTAGE ARC",
+      "album_slug": "voltage-arc",
+      "soundcloud_url": "https://soundcloud.com/ridethevoid/blue-plasma",
+      "upc": null,
+      "isrc": "QZS642612476",
+      "release_date": "2026-12-03",
+      "stores": {
+        "soundcloud": {
+          "userId": "1729466396",
+          "url": "https://soundcloud.com/ridethevoid/blue-plasma",
+          "status": "live"
+        },
+        "apple_music": {
+          "artistId": "6804787579",
+          "url": "https://music.apple.com/us/album/blue-plasma/6852668668?i=6852668669",
+          "status": "canonical"
+        },
+        "spotify": {
+          "artistId": null,
+          "url": null,
+          "status": "not_verified"
+        },
+        "deezer": {
+          "artistId": "340490111",
+          "url": "https://www.deezer.com/album/1178649571",
+          "status": "live"
+        },
+        "amazon_music": {
+          "artistId": null,
+          "url": null,
+          "status": "unclaimed"
+        }
+      },
+      "canonical_confirmed": false,
+      "store_date": "2026-12-10"
+    },
+    {
+      "title": "GRID SURGE",
+      "album": "VOLTAGE ARC",
+      "album_slug": "voltage-arc",
+      "soundcloud_url": "https://soundcloud.com/ridethevoid/grid-surge",
+      "upc": null,
+      "isrc": "QT6Y22674727",
+      "release_date": "2026-12-03",
+      "stores": {
+        "soundcloud": {
+          "userId": "1729466396",
+          "url": "https://soundcloud.com/ridethevoid/grid-surge",
+          "status": "live"
+        },
+        "apple_music": {
+          "artistId": "6804787579",
+          "url": "https://music.apple.com/us/album/grid-surge/6852668783?i=6852668784",
+          "status": "canonical"
+        },
+        "spotify": {
+          "artistId": null,
+          "url": null,
+          "status": "not_verified"
+        },
+        "deezer": {
+          "artistId": "340490111",
+          "url": "https://www.deezer.com/album/1178649941",
+          "status": "live"
+        },
+        "amazon_music": {
+          "artistId": null,
+          "url": null,
+          "status": "unclaimed"
+        }
+      },
+      "canonical_confirmed": false,
+      "store_date": "2026-12-10"
+    },
+    {
+      "title": "INSULATOR BREAK",
+      "album": "VOLTAGE ARC",
+      "album_slug": "voltage-arc",
+      "soundcloud_url": "https://soundcloud.com/ridethevoid/insulator-break",
+      "upc": null,
+      "isrc": "QZMHN2672093",
+      "release_date": "2026-12-03",
+      "stores": {
+        "soundcloud": {
+          "userId": "1729466396",
+          "url": "https://soundcloud.com/ridethevoid/insulator-break",
+          "status": "live"
+        },
+        "apple_music": {
+          "artistId": "6804787579",
+          "url": "https://music.apple.com/us/album/insulator-break/6852668522?i=6852668523",
+          "status": "canonical"
+        },
+        "spotify": {
+          "artistId": null,
+          "url": null,
+          "status": "not_verified"
+        },
+        "deezer": {
+          "artistId": "340490111",
+          "url": "https://www.deezer.com/album/1178650011",
+          "status": "live"
+        },
+        "amazon_music": {
+          "artistId": null,
+          "url": null,
+          "status": "unclaimed"
+        }
+      },
+      "canonical_confirmed": false,
+      "store_date": "2026-12-10"
+    },
+    {
+      "title": "LIGHTNING ROD",
+      "album": "VOLTAGE ARC",
+      "album_slug": "voltage-arc",
+      "soundcloud_url": "https://soundcloud.com/ridethevoid/lightning-rod",
+      "upc": null,
+      "isrc": "QZS642692101",
+      "release_date": "2026-12-03",
+      "stores": {
+        "soundcloud": {
+          "userId": "1729466396",
+          "url": "https://soundcloud.com/ridethevoid/lightning-rod",
+          "status": "live"
+        },
+        "apple_music": {
+          "artistId": "6804787579",
+          "url": "https://music.apple.com/us/album/lightning-rod/6852667488?i=6852667489",
+          "status": "canonical"
+        },
+        "spotify": {
+          "artistId": null,
+          "url": null,
+          "status": "not_verified"
+        },
+        "deezer": {
+          "artistId": "340490111",
+          "url": "https://www.deezer.com/album/1178650351",
+          "status": "live"
+        },
+        "amazon_music": {
+          "artistId": null,
+          "url": null,
+          "status": "unclaimed"
+        }
+      },
+      "canonical_confirmed": false,
+      "store_date": "2026-12-10"
+    },
+    {
+      "title": "SHORT CIRCUIT",
+      "album": "NEON VOLTAGE",
+      "album_slug": "neon-voltage",
+      "soundcloud_url": "https://soundcloud.com/ridethevoid/short-circuit",
+      "upc": null,
+      "isrc": "QZS662668187",
+      "release_date": "2026-12-03",
+      "stores": {
+        "soundcloud": {
+          "userId": "1729466396",
+          "url": "https://soundcloud.com/ridethevoid/short-circuit",
+          "status": "live"
+        },
+        "apple_music": {
+          "artistId": "6804787579",
+          "url": "https://music.apple.com/us/album/short-circuit/6852668749?i=6852668750",
+          "status": "canonical"
+        },
+        "spotify": {
+          "artistId": null,
+          "url": null,
+          "status": "not_verified"
+        },
+        "deezer": {
+          "artistId": "340490111",
+          "url": "https://www.deezer.com/album/1178650491",
+          "status": "live"
+        },
+        "amazon_music": {
+          "artistId": null,
+          "url": null,
+          "status": "unclaimed"
+        }
+      },
+      "canonical_confirmed": false,
+      "store_date": "2026-12-10"
+    },
+    {
+      "title": "COLD AISLE",
+      "album": "FIBER VOID",
+      "album_slug": "fiber-void",
+      "soundcloud_url": "https://soundcloud.com/ridethevoid/cold-aisle",
+      "upc": null,
+      "isrc": "QZS642625526",
+      "release_date": "2026-12-04",
+      "stores": {
+        "soundcloud": {
+          "userId": "1729466396",
+          "url": "https://soundcloud.com/ridethevoid/cold-aisle",
+          "status": "live"
+        },
+        "apple_music": {
+          "artistId": "6804787579",
+          "url": "https://music.apple.com/us/album/cold-aisle/6852668479?i=6852668480",
+          "status": "canonical"
+        },
+        "spotify": {
+          "artistId": null,
+          "url": null,
+          "status": "not_verified"
+        },
+        "deezer": {
+          "artistId": "340490111",
+          "url": "https://www.deezer.com/album/1178649631",
+          "status": "live"
+        },
+        "amazon_music": {
+          "artistId": null,
+          "url": null,
+          "status": "unclaimed"
+        }
+      },
+      "canonical_confirmed": false,
+      "store_date": "2026-12-10"
+    },
+    {
+      "title": "DATA DARK",
+      "album": "FIBER VOID",
+      "album_slug": "fiber-void",
+      "soundcloud_url": "https://soundcloud.com/ridethevoid/data-dark",
+      "upc": null,
+      "isrc": "QZS642694223",
+      "release_date": "2026-12-04",
+      "stores": {
+        "soundcloud": {
+          "userId": "1729466396",
+          "url": "https://soundcloud.com/ridethevoid/data-dark",
+          "status": "live"
+        },
+        "apple_music": {
+          "artistId": "6804787579",
+          "url": "https://music.apple.com/us/album/data-dark/6852668486?i=6852668487",
+          "status": "canonical"
+        },
+        "spotify": {
+          "artistId": null,
+          "url": null,
+          "status": "not_verified"
+        },
+        "deezer": {
+          "artistId": "340490111",
+          "url": "https://www.deezer.com/album/1178650331",
+          "status": "live"
+        },
+        "amazon_music": {
+          "artistId": null,
+          "url": null,
+          "status": "unclaimed"
+        }
+      },
+      "canonical_confirmed": false,
+      "store_date": "2026-12-10"
+    },
+    {
+      "title": "LEAK STATIC",
+      "album": "FIBER VOID",
+      "album_slug": "fiber-void",
+      "soundcloud_url": "https://soundcloud.com/ridethevoid/leak-static",
+      "upc": null,
+      "isrc": "QZMHP2630883",
+      "release_date": "2026-12-04",
+      "stores": {
+        "soundcloud": {
+          "userId": "1729466396",
+          "url": "https://soundcloud.com/ridethevoid/leak-static",
+          "status": "live"
+        },
+        "apple_music": {
+          "artistId": "6804787579",
+          "url": "https://music.apple.com/us/album/leak-static/6852667804?i=6852667805",
+          "status": "canonical"
+        },
+        "spotify": {
+          "artistId": null,
+          "url": null,
+          "status": "not_verified"
+        },
+        "deezer": {
+          "artistId": "340490111",
+          "url": "https://www.deezer.com/album/1178650511",
+          "status": "live"
+        },
+        "amazon_music": {
+          "artistId": null,
+          "url": null,
+          "status": "unclaimed"
+        }
+      },
+      "canonical_confirmed": false,
+      "store_date": "2026-12-10"
+    },
+    {
+      "title": "RED LED",
+      "album": "FIBER VOID",
+      "album_slug": "fiber-void",
+      "soundcloud_url": "https://soundcloud.com/ridethevoid/red-led",
+      "upc": null,
+      "isrc": "QZS662641826",
+      "release_date": "2026-12-04",
+      "stores": {
+        "soundcloud": {
+          "userId": "1729466396",
+          "url": "https://soundcloud.com/ridethevoid/red-led",
+          "status": "live"
+        },
+        "apple_music": {
+          "artistId": "6804787579",
+          "url": "https://music.apple.com/us/album/red-led/6852668601?i=6852668602",
+          "status": "canonical"
+        },
+        "spotify": {
+          "artistId": null,
+          "url": null,
+          "status": "not_verified"
+        },
+        "deezer": {
+          "artistId": "340490111",
+          "url": "https://www.deezer.com/album/1178649781",
+          "status": "live"
+        },
+        "amazon_music": {
+          "artistId": null,
+          "url": null,
+          "status": "unclaimed"
+        }
+      },
+      "canonical_confirmed": false,
+      "store_date": "2026-12-10"
+    },
+    {
+      "title": "SERVER HUM",
+      "album": "FIBER VOID",
+      "album_slug": "fiber-void",
+      "soundcloud_url": "https://soundcloud.com/ridethevoid/server-hum",
+      "upc": null,
+      "isrc": "QZMHP2659096",
+      "release_date": "2026-12-04",
+      "stores": {
+        "soundcloud": {
+          "userId": "1729466396",
+          "url": "https://soundcloud.com/ridethevoid/server-hum",
+          "status": "live"
+        },
+        "apple_music": {
+          "artistId": "6804787579",
+          "url": "https://music.apple.com/us/album/server-hum/6852668613?i=6852668614",
+          "status": "canonical"
+        },
+        "spotify": {
+          "artistId": null,
+          "url": null,
+          "status": "not_verified"
+        },
+        "deezer": {
+          "artistId": "340490111",
+          "url": "https://www.deezer.com/album/1178649821",
+          "status": "live"
+        },
+        "amazon_music": {
+          "artistId": null,
+          "url": null,
+          "status": "unclaimed"
+        }
+      },
+      "canonical_confirmed": false,
+      "store_date": "2026-12-10"
+    },
+    {
+      "title": "ALLOY CORE",
+      "album": "GRAPHITE SPINE",
+      "album_slug": "graphite-spine",
+      "soundcloud_url": "https://soundcloud.com/ridethevoid/alloy-core",
+      "upc": null,
+      "isrc": "QT6Y22625899",
+      "release_date": "2026-12-06",
+      "stores": {
+        "soundcloud": {
+          "userId": "1729466396",
+          "url": "https://soundcloud.com/ridethevoid/alloy-core",
+          "status": "live"
+        },
+        "apple_music": {
+          "artistId": "6804787579",
+          "url": "https://music.apple.com/us/album/alloy-core/6852734710?i=6852734711",
+          "status": "canonical"
+        },
+        "spotify": {
+          "artistId": null,
+          "url": null,
+          "status": "not_verified"
+        },
+        "deezer": {
+          "artistId": null,
+          "url": null,
+          "status": "not_linked"
+        },
+        "amazon_music": {
+          "artistId": null,
+          "url": null,
+          "status": "unclaimed"
+        }
+      },
+      "canonical_confirmed": false,
+      "store_date": "2026-12-10"
+    },
+    {
+      "title": "CARBON LATTICE",
+      "album": "GRAPHITE SPINE",
+      "album_slug": "graphite-spine",
+      "soundcloud_url": "https://soundcloud.com/ridethevoid/carbon-lattice",
+      "upc": null,
+      "isrc": "QZS662639690",
+      "release_date": "2026-12-06",
+      "stores": {
+        "soundcloud": {
+          "userId": "1729466396",
+          "url": "https://soundcloud.com/ridethevoid/carbon-lattice",
+          "status": "live"
+        },
+        "apple_music": {
+          "artistId": "6804787579",
+          "url": "https://music.apple.com/us/album/carbon-lattice/6852669013?i=6852669014",
+          "status": "canonical"
+        },
+        "spotify": {
+          "artistId": null,
+          "url": null,
+          "status": "not_verified"
+        },
+        "deezer": {
+          "artistId": "340490111",
+          "url": "https://www.deezer.com/album/1178650101",
+          "status": "live"
+        },
+        "amazon_music": {
+          "artistId": null,
+          "url": null,
+          "status": "unclaimed"
+        }
+      },
+      "canonical_confirmed": false,
+      "store_date": "2026-12-10"
+    },
+    {
+      "title": "CRYSTAL FRACTURE",
+      "album": "GRAPHITE SPINE",
+      "album_slug": "graphite-spine",
+      "soundcloud_url": "https://soundcloud.com/ridethevoid/crystal-fracture",
+      "upc": null,
+      "isrc": "QZMHM2685302",
+      "release_date": "2026-12-06",
+      "stores": {
+        "soundcloud": {
+          "userId": "1729466396",
+          "url": "https://soundcloud.com/ridethevoid/crystal-fracture",
+          "status": "live"
+        },
+        "apple_music": {
+          "artistId": "6804787579",
+          "url": "https://music.apple.com/us/album/crystal-fracture/6852734665?i=6852734666",
+          "status": "canonical"
+        },
+        "spotify": {
+          "artistId": null,
+          "url": null,
+          "status": "not_verified"
+        },
+        "deezer": {
+          "artistId": "340490111",
+          "url": "https://www.deezer.com/album/1178780791",
+          "status": "live"
+        },
+        "amazon_music": {
+          "artistId": null,
+          "url": null,
+          "status": "unclaimed"
+        }
+      },
+      "canonical_confirmed": false,
+      "store_date": "2026-12-10"
+    },
+    {
+      "title": "MOLECULAR CHAIN",
+      "album": "GRAPHITE SPINE",
+      "album_slug": "graphite-spine",
+      "soundcloud_url": "https://soundcloud.com/ridethevoid/molecular-chain",
+      "upc": null,
+      "isrc": "QT6Y22685779",
+      "release_date": "2026-12-06",
+      "stores": {
+        "soundcloud": {
+          "userId": "1729466396",
+          "url": "https://soundcloud.com/ridethevoid/molecular-chain",
+          "status": "live"
+        },
+        "apple_music": {
+          "artistId": "6804787579",
+          "url": "https://music.apple.com/us/album/molecular-chain/6852668930?i=6852668931",
+          "status": "canonical"
+        },
+        "spotify": {
+          "artistId": null,
+          "url": null,
+          "status": "not_verified"
+        },
+        "deezer": {
+          "artistId": "340490111",
+          "url": "https://www.deezer.com/album/1178649831",
+          "status": "live"
+        },
+        "amazon_music": {
+          "artistId": null,
+          "url": null,
+          "status": "unclaimed"
+        }
+      },
+      "canonical_confirmed": false,
+      "store_date": "2026-12-10"
+    },
+    {
+      "title": "STATIC BOND",
+      "album": "GRAPHITE SPINE",
+      "album_slug": "graphite-spine",
+      "soundcloud_url": "https://soundcloud.com/ridethevoid/static-bond",
+      "upc": null,
+      "isrc": "QZS642632180",
+      "release_date": "2026-12-06",
+      "stores": {
+        "soundcloud": {
+          "userId": "1729466396",
+          "url": "https://soundcloud.com/ridethevoid/static-bond",
+          "status": "live"
+        },
+        "apple_music": {
+          "artistId": "6804787579",
+          "url": "https://music.apple.com/us/album/static-bond/6852734490?i=6852734491",
+          "status": "canonical"
+        },
+        "spotify": {
+          "artistId": null,
+          "url": null,
+          "status": "not_verified"
+        },
+        "deezer": {
+          "artistId": "340490111",
+          "url": "https://www.deezer.com/album/1178781111",
+          "status": "live"
+        },
+        "amazon_music": {
+          "artistId": null,
+          "url": null,
+          "status": "unclaimed"
+        }
+      },
+      "canonical_confirmed": false,
+      "store_date": "2026-12-10"
+    },
+    {
+      "title": "EVENT HORIZON",
+      "album": "VOID DRIFTER",
+      "album_slug": "void-drifter",
+      "soundcloud_url": "https://soundcloud.com/ridethevoid/event-horizon",
+      "upc": "715778605868",
+      "isrc": "QZS642666282",
+      "release_date": "2026-12-13",
+      "stores": {
+        "soundcloud": {
+          "userId": "1729466396",
+          "url": "https://soundcloud.com/ridethevoid/event-horizon",
+          "status": "live"
+        },
+        "apple_music": {
+          "artistId": "6804787579",
+          "url": "https://music.apple.com/us/album/event-horizon/6847990234?i=6847990235",
+          "status": "canonical"
+        },
+        "spotify": {
+          "artistId": "5TbtdWFW8NTWVX7JEVmDH3",
+          "url": "https://open.spotify.com/track/5MlIJ61zuZ9qOaUJIG80jC",
+          "status": "canonical"
+        },
+        "deezer": {
+          "artistId": "340490111",
+          "url": "https://www.deezer.com/album/1171038312",
+          "status": "live"
+        },
+        "amazon_music": {
+          "artistId": null,
+          "url": null,
+          "status": "unclaimed"
+        }
+      },
+      "canonical_confirmed": true,
+      "store_date": "2026-12-16"
+    },
+    {
+      "title": "ORBIT DECAY",
+      "album": "VOID DRIFTER",
+      "album_slug": "void-drifter",
+      "soundcloud_url": "https://soundcloud.com/ridethevoid/orbit-decay",
+      "upc": "715778776841",
+      "isrc": "QZS632625717",
+      "release_date": "2026-12-13",
+      "stores": {
+        "soundcloud": {
+          "userId": "1729466396",
+          "url": "https://soundcloud.com/ridethevoid/orbit-decay",
+          "status": "live"
+        },
+        "apple_music": {
+          "artistId": "6804787579",
+          "url": "https://music.apple.com/us/album/orbit-decay/6847990002?i=6847990003",
+          "status": "canonical"
+        },
+        "spotify": {
+          "artistId": "5TbtdWFW8NTWVX7JEVmDH3",
+          "url": "https://open.spotify.com/track/6ar5ULI2Y2XidfxFx8arhT",
+          "status": "canonical"
+        },
+        "deezer": {
+          "artistId": "340490111",
+          "url": "https://www.deezer.com/album/1171039192",
+          "status": "live"
+        },
+        "amazon_music": {
+          "artistId": null,
+          "url": null,
+          "status": "unclaimed"
+        }
+      },
+      "canonical_confirmed": true,
+      "store_date": "2026-12-16"
+    },
+    {
+      "title": "STATIC VOID",
+      "album": "VOID DRIFTER",
+      "album_slug": "void-drifter",
+      "soundcloud_url": "https://soundcloud.com/ridethevoid/static-void",
+      "upc": "715778890394",
+      "isrc": "QZS662657151",
+      "release_date": "2026-12-13",
+      "stores": {
+        "soundcloud": {
+          "userId": "1729466396",
+          "url": "https://soundcloud.com/ridethevoid/static-void",
+          "status": "live"
+        },
+        "apple_music": {
+          "artistId": "6804787579",
+          "url": "https://music.apple.com/us/album/static-void/6847990267?i=6847990268",
+          "status": "canonical"
+        },
+        "spotify": {
+          "artistId": "5TbtdWFW8NTWVX7JEVmDH3",
+          "url": "https://open.spotify.com/track/65aT0IdfUeBqeJHMkocnCJ",
+          "status": "canonical"
+        },
+        "deezer": {
+          "artistId": "340490111",
+          "url": "https://www.deezer.com/album/1171038992",
+          "status": "live"
+        },
+        "amazon_music": {
+          "artistId": null,
+          "url": null,
+          "status": "unclaimed"
+        }
+      },
+      "canonical_confirmed": true,
+      "store_date": "2026-12-16"
+    },
+    {
+      "title": "ZERO GRAVITY",
+      "album": "VOID DRIFTER",
+      "album_slug": "void-drifter",
+      "soundcloud_url": "https://soundcloud.com/ridethevoid/zero-gravity",
+      "upc": "715778172681",
+      "isrc": "QT6Y22668840",
+      "release_date": "2026-12-13",
+      "stores": {
+        "soundcloud": {
+          "userId": "1729466396",
+          "url": "https://soundcloud.com/ridethevoid/zero-gravity",
+          "status": "live"
+        },
+        "apple_music": {
+          "artistId": "6804787579",
+          "url": "https://music.apple.com/us/album/zero-gravity/6847989872?i=6847989873",
+          "status": "canonical"
+        },
+        "spotify": {
+          "artistId": "5TbtdWFW8NTWVX7JEVmDH3",
+          "url": "https://open.spotify.com/track/05Yu1nYe7kvAo5jv0PmLTb",
+          "status": "canonical"
+        },
+        "deezer": {
+          "artistId": "340490111",
+          "url": "https://www.deezer.com/album/1171038222",
+          "status": "live"
+        },
+        "amazon_music": {
+          "artistId": null,
+          "url": null,
+          "status": "unclaimed"
+        }
+      },
+      "canonical_confirmed": true,
+      "store_date": "2026-12-16"
+    },
+    {
+      "title": "DEAD CHIP LOUNGE",
+      "album": "BLACK TIDE CASINO",
+      "album_slug": "black-tide-casino",
+      "soundcloud_url": "https://soundcloud.com/ridethevoid/dead-chip-lounge",
+      "upc": null,
+      "isrc": null,
+      "release_date": null,
+      "distribution_status": "BLACK TIDE CASINO — Ready for release Dec 27, 2026 (store Jan 14–15, 2027)",
+      "stores": {
+        "soundcloud": {
+          "userId": "1729466396",
+          "url": "https://soundcloud.com/ridethevoid/dead-chip-lounge",
+          "status": "live"
+        },
+        "apple_music": {
+          "artistId": null,
+          "url": null,
+          "status": "pending"
+        },
+        "spotify": {
+          "artistId": null,
+          "url": null,
+          "status": "pending"
+        },
+        "deezer": {
+          "artistId": null,
+          "url": null,
+          "status": "pending"
+        },
+        "amazon_music": {
+          "artistId": null,
+          "url": null,
+          "status": "unclaimed"
+        }
+      },
+      "canonical_confirmed": false
+    },
+    {
+      "title": "HIGH ROLLER WRAITH",
+      "album": "BLACK TIDE CASINO",
+      "album_slug": "black-tide-casino",
+      "soundcloud_url": "https://soundcloud.com/ridethevoid/high-roller-wraith",
+      "upc": null,
+      "isrc": null,
+      "release_date": null,
+      "distribution_status": "BLACK TIDE CASINO — Ready for release Dec 27, 2026 (store Jan 14–15, 2027)",
+      "stores": {
+        "soundcloud": {
+          "userId": "1729466396",
+          "url": "https://soundcloud.com/ridethevoid/high-roller-wraith",
+          "status": "live"
+        },
+        "apple_music": {
+          "artistId": null,
+          "url": null,
+          "status": "pending"
+        },
+        "spotify": {
+          "artistId": null,
+          "url": null,
+          "status": "pending"
+        },
+        "deezer": {
+          "artistId": null,
+          "url": null,
+          "status": "pending"
+        },
+        "amazon_music": {
+          "artistId": null,
+          "url": null,
+          "status": "unclaimed"
+        }
+      },
+      "canonical_confirmed": false
+    },
+    {
+      "title": "VELVET ROPE HEX",
+      "album": "BLACK TIDE CASINO",
+      "album_slug": "black-tide-casino",
+      "soundcloud_url": "https://soundcloud.com/ridethevoid/velvet-rope-hex",
+      "upc": null,
+      "isrc": null,
+      "release_date": null,
+      "distribution_status": "BLACK TIDE CASINO — Ready for release Dec 27, 2026 (store Jan 14–15, 2027)",
+      "stores": {
+        "soundcloud": {
+          "userId": "1729466396",
+          "url": "https://soundcloud.com/ridethevoid/velvet-rope-hex",
+          "status": "live"
+        },
+        "apple_music": {
+          "artistId": null,
+          "url": null,
+          "status": "pending"
+        },
+        "spotify": {
+          "artistId": null,
+          "url": null,
+          "status": "pending"
+        },
+        "deezer": {
+          "artistId": null,
+          "url": null,
+          "status": "pending"
+        },
+        "amazon_music": {
+          "artistId": null,
+          "url": null,
+          "status": "unclaimed"
+        }
+      },
+      "canonical_confirmed": false
+    },
+    {
+      "title": "HOUSE ALWAYS WINS",
+      "album": "BLACK TIDE CASINO",
+      "album_slug": "black-tide-casino",
+      "soundcloud_url": "https://soundcloud.com/ridethevoid/house-always-wins",
+      "upc": null,
+      "isrc": null,
+      "release_date": null,
+      "distribution_status": "BLACK TIDE CASINO — Ready for release Dec 27, 2026 (store Jan 14–15, 2027)",
+      "stores": {
+        "soundcloud": {
+          "userId": "1729466396",
+          "url": "https://soundcloud.com/ridethevoid/house-always-wins",
+          "status": "live"
+        },
+        "apple_music": {
+          "artistId": null,
+          "url": null,
+          "status": "pending"
+        },
+        "spotify": {
+          "artistId": null,
+          "url": null,
+          "status": "pending"
+        },
+        "deezer": {
+          "artistId": null,
+          "url": null,
+          "status": "pending"
+        },
+        "amazon_music": {
+          "artistId": null,
+          "url": null,
+          "status": "unclaimed"
+        }
+      },
+      "canonical_confirmed": false
+    },
+    {
+      "title": "LAST CALL SUBWOOFER",
+      "album": "BLACK TIDE CASINO",
+      "album_slug": "black-tide-casino",
+      "soundcloud_url": "https://soundcloud.com/ridethevoid/last-call-subwoofer",
+      "upc": null,
+      "isrc": null,
+      "release_date": null,
+      "distribution_status": "BLACK TIDE CASINO — Ready for release Dec 27, 2026 (store Jan 14–15, 2027)",
+      "stores": {
+        "soundcloud": {
+          "userId": "1729466396",
+          "url": "https://soundcloud.com/ridethevoid/last-call-subwoofer",
+          "status": "live"
+        },
+        "apple_music": {
+          "artistId": null,
+          "url": null,
+          "status": "pending"
+        },
+        "spotify": {
+          "artistId": null,
+          "url": null,
+          "status": "pending"
+        },
+        "deezer": {
+          "artistId": null,
+          "url": null,
+          "status": "pending"
+        },
+        "amazon_music": {
+          "artistId": null,
+          "url": null,
+          "status": "unclaimed"
+        }
+      },
+      "canonical_confirmed": false
+    },
+    {
+      "title": "COIN GRAVE",
+      "album": "ARCADE MAUSOLEUM",
+      "album_slug": "arcade-mausoleum",
+      "soundcloud_url": "https://soundcloud.com/ridethevoid/coin-grave",
+      "upc": null,
+      "isrc": "QZYB32514902",
+      "release_date": null,
+      "distribution_status": "ARCADE MAUSOLEUM — Ready for release Dec 25, 2026 (store Jan 7–8, 2027)",
+      "stores": {
+        "soundcloud": {
+          "userId": "1729466396",
+          "url": "https://soundcloud.com/ridethevoid/coin-grave",
+          "status": "live"
+        },
+        "apple_music": {
+          "artistId": null,
+          "url": null,
+          "status": "pending"
+        },
+        "spotify": {
+          "artistId": null,
+          "url": null,
+          "status": "pending"
+        },
+        "deezer": {
+          "artistId": null,
+          "url": null,
+          "status": "pending"
+        },
+        "amazon_music": {
+          "artistId": null,
+          "url": null,
+          "status": "unclaimed"
+        }
+      },
+      "canonical_confirmed": false
+    },
+    {
+      "title": "CRT CANDLES",
+      "album": "ARCADE MAUSOLEUM",
+      "album_slug": "arcade-mausoleum",
+      "soundcloud_url": "https://soundcloud.com/ridethevoid/crt-candles",
+      "upc": null,
+      "isrc": "QZTH92549209",
+      "release_date": null,
+      "distribution_status": "ARCADE MAUSOLEUM — Ready for release Dec 25, 2026 (store Jan 7–8, 2027)",
+      "stores": {
+        "soundcloud": {
+          "userId": "1729466396",
+          "url": "https://soundcloud.com/ridethevoid/crt-candles",
+          "status": "live"
+        },
+        "apple_music": {
+          "artistId": null,
+          "url": null,
+          "status": "pending"
+        },
+        "spotify": {
+          "artistId": null,
+          "url": null,
+          "status": "pending"
+        },
+        "deezer": {
+          "artistId": null,
+          "url": null,
+          "status": "pending"
+        },
+        "amazon_music": {
+          "artistId": null,
+          "url": null,
+          "status": "unclaimed"
+        }
+      },
+      "canonical_confirmed": false
+    },
+    {
+      "title": "JOYSTICK RITE",
+      "album": "ARCADE MAUSOLEUM",
+      "album_slug": "arcade-mausoleum",
+      "soundcloud_url": "https://soundcloud.com/ridethevoid/joystick-rite",
+      "upc": null,
+      "isrc": "QZH5E2536392",
+      "release_date": null,
+      "distribution_status": "ARCADE MAUSOLEUM — Ready for release Dec 25, 2026 (store Jan 7–8, 2027)",
+      "stores": {
+        "soundcloud": {
+          "userId": "1729466396",
+          "url": "https://soundcloud.com/ridethevoid/joystick-rite",
+          "status": "live"
+        },
+        "apple_music": {
+          "artistId": null,
+          "url": null,
+          "status": "pending"
+        },
+        "spotify": {
+          "artistId": null,
+          "url": null,
+          "status": "pending"
+        },
+        "deezer": {
+          "artistId": null,
+          "url": null,
+          "status": "pending"
+        },
+        "amazon_music": {
+          "artistId": null,
+          "url": null,
+          "status": "unclaimed"
+        }
+      },
+      "canonical_confirmed": false
+    },
+    {
+      "title": "PIXEL WAKE",
+      "album": "ARCADE MAUSOLEUM",
+      "album_slug": "arcade-mausoleum",
+      "soundcloud_url": "https://soundcloud.com/ridethevoid/pixel-wake",
+      "upc": null,
+      "isrc": "QZRPB2507054",
+      "release_date": null,
+      "distribution_status": "ARCADE MAUSOLEUM — Ready for release Dec 25, 2026 (store Jan 7–8, 2027)",
+      "stores": {
+        "soundcloud": {
+          "userId": "1729466396",
+          "url": "https://soundcloud.com/ridethevoid/pixel-wake",
+          "status": "live"
+        },
+        "apple_music": {
+          "artistId": null,
+          "url": null,
+          "status": "pending"
+        },
+        "spotify": {
+          "artistId": null,
+          "url": null,
+          "status": "pending"
+        },
+        "deezer": {
+          "artistId": null,
+          "url": null,
+          "status": "pending"
+        },
+        "amazon_music": {
+          "artistId": null,
+          "url": null,
+          "status": "unclaimed"
+        }
+      },
+      "canonical_confirmed": false
+    },
+    {
+      "title": "GAME OVER",
+      "album": "ARCADE MAUSOLEUM",
+      "album_slug": "arcade-mausoleum",
+      "soundcloud_url": "https://soundcloud.com/ridethevoid/game-over",
+      "upc": null,
+      "isrc": "QT6Y32549798",
+      "release_date": null,
+      "distribution_status": "ARCADE MAUSOLEUM — Ready for release Dec 25, 2026 (store Jan 7–8, 2027)",
+      "stores": {
+        "soundcloud": {
+          "userId": "1729466396",
+          "url": "https://soundcloud.com/ridethevoid/game-over",
+          "status": "live"
+        },
+        "apple_music": {
+          "artistId": null,
+          "url": null,
+          "status": "pending"
+        },
+        "spotify": {
+          "artistId": null,
+          "url": null,
+          "status": "pending"
+        },
+        "deezer": {
+          "artistId": null,
+          "url": null,
+          "status": "pending"
+        },
+        "amazon_music": {
+          "artistId": null,
+          "url": null,
+          "status": "unclaimed"
+        }
+      },
+      "canonical_confirmed": false
+    },
+    {
+      "title": "ARC FLASH",
+      "album": "NEON VOLTAGE",
+      "album_slug": "neon-voltage",
+      "soundcloud_url": "https://soundcloud.com/ridethevoid/arc-flash",
+      "upc": null,
+      "isrc": "QZMHN2617541",
+      "release_date": null,
+      "distribution_status": "scheduled Jan 7–8, 2027 (Dec 24 audit)",
+      "stores": {
+        "soundcloud": {
+          "userId": "1729466396",
+          "url": "https://soundcloud.com/ridethevoid/arc-flash",
+          "status": "live"
+        },
+        "apple_music": {
+          "artistId": null,
+          "url": null,
+          "status": "pending"
+        },
+        "spotify": {
+          "artistId": null,
+          "url": null,
+          "status": "pending"
+        },
+        "deezer": {
+          "artistId": null,
+          "url": null,
+          "status": "pending"
+        },
+        "amazon_music": {
+          "artistId": null,
+          "url": null,
+          "status": "unclaimed"
+        }
+      },
+      "canonical_confirmed": false
+    },
+    {
+      "title": "CIRCUIT BREAK",
+      "album": "NEON VOLTAGE",
+      "album_slug": "neon-voltage",
+      "soundcloud_url": "https://soundcloud.com/ridethevoid/circuit-break",
+      "upc": null,
+      "isrc": "QZS632689832",
+      "release_date": null,
+      "distribution_status": "approved Dec 22, 2026",
+      "stores": {
+        "soundcloud": {
+          "userId": "1729466396",
+          "url": "https://soundcloud.com/ridethevoid/circuit-break",
+          "status": "live"
+        },
+        "apple_music": {
+          "artistId": null,
+          "url": null,
+          "status": "pending"
+        },
+        "spotify": {
+          "artistId": null,
+          "url": null,
+          "status": "pending"
+        },
+        "deezer": {
+          "artistId": null,
+          "url": null,
+          "status": "pending"
+        },
+        "amazon_music": {
+          "artistId": null,
+          "url": null,
+          "status": "unclaimed"
+        }
+      },
+      "canonical_confirmed": false
+    },
+    {
+      "title": "SURGE PROTOCOL",
+      "album": "NEON VOLTAGE",
+      "album_slug": "neon-voltage",
+      "soundcloud_url": "https://soundcloud.com/ridethevoid/surge-protocol",
+      "upc": null,
+      "isrc": "QZMHP2662067",
+      "release_date": null,
+      "distribution_status": "approved Dec 22, 2026",
+      "stores": {
+        "soundcloud": {
+          "userId": "1729466396",
+          "url": "https://soundcloud.com/ridethevoid/surge-protocol",
+          "status": "live"
+        },
+        "apple_music": {
+          "artistId": null,
+          "url": null,
+          "status": "pending"
+        },
+        "spotify": {
+          "artistId": null,
+          "url": null,
+          "status": "pending"
+        },
+        "deezer": {
+          "artistId": null,
+          "url": null,
+          "status": "pending"
+        },
+        "amazon_music": {
+          "artistId": null,
+          "url": null,
+          "status": "unclaimed"
+        }
+      },
+      "canonical_confirmed": false
+    },
+    {
+      "title": "GRID LOCK",
+      "album": "NEON VOLTAGE",
+      "album_slug": "neon-voltage",
+      "soundcloud_url": "https://soundcloud.com/ridethevoid/grid-lock",
+      "upc": null,
+      "isrc": "QZMHK2613996",
+      "release_date": null,
+      "distribution_status": "scheduled Jan 7–8, 2027 (Dec 24 audit)",
+      "stores": {
+        "soundcloud": {
+          "userId": "1729466396",
+          "url": "https://soundcloud.com/ridethevoid/grid-lock",
+          "status": "live"
+        },
+        "apple_music": {
+          "artistId": null,
+          "url": null,
+          "status": "pending"
+        },
+        "spotify": {
+          "artistId": null,
+          "url": null,
+          "status": "pending"
+        },
+        "deezer": {
+          "artistId": null,
+          "url": null,
+          "status": "pending"
+        },
+        "amazon_music": {
+          "artistId": null,
+          "url": null,
+          "status": "unclaimed"
+        }
+      },
+      "canonical_confirmed": false
+    },
+    {
+      "title": "NULL SPACE",
+      "album": "VOID DRIFTER",
+      "album_slug": "void-drifter",
+      "soundcloud_url": "https://soundcloud.com/ridethevoid/null-space",
+      "upc": null,
+      "isrc": "QZS662661378",
+      "release_date": null,
+      "distribution_status": "SoundCloud monetization only (Dec 24 audit: in review)",
+      "stores": {
+        "soundcloud": {
+          "userId": "1729466396",
+          "url": "https://soundcloud.com/ridethevoid/null-space",
+          "status": "live"
+        },
+        "apple_music": {
+          "artistId": null,
+          "url": null,
+          "status": "pending"
+        },
+        "spotify": {
+          "artistId": null,
+          "url": null,
+          "status": "pending"
+        },
+        "deezer": {
+          "artistId": null,
+          "url": null,
+          "status": "pending"
+        },
+        "amazon_music": {
+          "artistId": null,
+          "url": null,
+          "status": "unclaimed"
+        }
+      },
+      "canonical_confirmed": false
+    },
+    {
+      "title": "VISUAL ECHO",
+      "album": "ACID REFLEX",
+      "album_slug": "acid-reflex",
+      "soundcloud_url": "https://soundcloud.com/ridethevoid/visual-echo",
+      "upc": null,
+      "isrc": "QZS672653026",
+      "release_date": null,
+      "distribution_status": "scheduled Jan 7–8, 2027 (Dec 24 audit)",
+      "stores": {
+        "soundcloud": {
+          "userId": "1729466396",
+          "url": "https://soundcloud.com/ridethevoid/visual-echo",
+          "status": "live"
+        },
+        "apple_music": {
+          "artistId": null,
+          "url": null,
+          "status": "pending"
+        },
+        "spotify": {
+          "artistId": null,
+          "url": null,
+          "status": "pending"
+        },
+        "deezer": {
+          "artistId": null,
+          "url": null,
+          "status": "pending"
+        },
+        "amazon_music": {
+          "artistId": null,
+          "url": null,
+          "status": "unclaimed"
+        }
+      },
+      "canonical_confirmed": false
+    },
+    {
+      "title": "MIDNIGHT PROTOCOL",
+      "album": "ORIGINS",
+      "album_slug": "origins",
+      "soundcloud_url": "https://soundcloud.com/ridethevoid/v-idride-midnight-protocol",
+      "upc": null,
+      "isrc": "QZMHK2663475",
+      "release_date": null,
+      "distribution_status": "distribution approved Aug 26, 2026; Dec 24 audit shows scheduled Aug 10, 2027",
+      "stores": {
+        "soundcloud": {
+          "userId": "1729466396",
+          "url": "https://soundcloud.com/ridethevoid/v-idride-midnight-protocol",
+          "status": "live"
+        },
+        "apple_music": {
+          "artistId": null,
+          "url": null,
+          "status": "pending"
+        },
+        "spotify": {
+          "artistId": null,
+          "url": null,
+          "status": "pending"
+        },
+        "deezer": {
+          "artistId": null,
+          "url": null,
+          "status": "pending"
+        },
+        "amazon_music": {
+          "artistId": null,
+          "url": null,
+          "status": "unclaimed"
+        }
+      },
+      "canonical_confirmed": false
+    }
+  ]
+}

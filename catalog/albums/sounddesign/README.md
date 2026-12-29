@@ -9,7 +9,7 @@
 
 | # | Track | Plays | Likes | BPM | Key | Links |
 | ---: | --- | ---: | ---: | ---: | --- | --- |
-| 01 | **THUNDERVEIL** | 166 | 2 | 71 | F:min | [SC](https://soundcloud.com/ridethevoid/v-idride-v) · [Apple](https://music.apple.com/us/album/thunderveil/6806555256?i=6806555257) · [Deezer](https://www.deezer.com/album/1065847731) |
+| 01 | **THUNDERVEIL** | 166 | 2 | 71 | F:min | [SC](https://soundcloud.com/ridethevoid/v-idride-v) · [Apple](https://music.apple.com/us/album/thunderveil/6806555256?i=6806555257) · [Deezer](https://www.deezer.com/album/1065847731) · [Spotify](https://open.spotify.com/track/5FBt1hPGIKqA0D9Crs0l56) |
 | 02 | **RAINSHADOW** | 160 | 1 | 64 | C:min | [SC](https://soundcloud.com/ridethevoid/v-idride-d-d) |
 | 03 | **REDLINE WRAITH** | 161 | 0 | 151 | Eb:min | [SC](https://soundcloud.com/ridethevoid/v-idride-d-4) |
 | 04 | **HOLLOW CHOIR** | 169 | 3 | 83 | Db:min | [SC](https://soundcloud.com/ridethevoid/v-idride-5) |

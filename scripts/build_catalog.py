@@ -5,9 +5,12 @@ VØIDRIDE Public Catalog & Listen-Stats Builder (stdlib only).
 Combines:
   1. SoundCloud export (tracks, playlists, live plays/likes/reposts/comments/followers)
   2. Cloudflare R2 media index (from Mcmusic/artists/voidride/catalog.json)
-  3. Apple Music Lookup API (artist ID 6804787579)
+  3. Apple Music Lookup API (canonical artist ID 6804787579, plus confirmed
+     Max-owned split profiles listed in data/platforms.json until merged)
   4. Deezer API (artist ID 340490111, filtered strictly to canonical VØIDRIDE tracks!)
   5. Verified platforms registry (data/platforms.json)
+  6. Verified Spotify track links on canonical artist 5TbtdWFW8NTWVX7JEVmDH3
+     (data/spotify-links.json)
 
 Writes:
   - data/catalog.json
@@ -16,6 +19,7 @@ Writes:
   - catalog/README.md
   - catalog/STATS.md
   - catalog/albums/<slug>/README.md
+  - data/distribution-ledger.json (per-release, per-store canonical placement)
 """
 
 import argparse
@@ -37,6 +41,10 @@ DEFAULT_R2_CATALOG_URL = (
     "https://raw.githubusercontent.com/maximusmaximus/Mcmusic/main/artists/voidride/catalog.json"
 )
 APPLE_ARTIST_ID = "6804787579"
+SPOTIFY_ARTIST_ID = "5TbtdWFW8NTWVX7JEVmDH3"
+SOUNDCLOUD_USER_ID = "1729466396"
+SPOTIFY_LINKS_PATH = DATA_DIR / "spotify-links.json"
+LEDGER_PATH = DATA_DIR / "distribution-ledger.json"
 DEEZER_ARTIST_ID = "340490111"
 # Deezer merges an older unrelated artist under the same name; only match canonical VØIDRIDE window/titles
 CANONICAL_MIN_DATE = "2026-08-01"
@@ -179,7 +187,65 @@ def load_apple_map(raw_apple: Optional[Dict[str, Any]]) -> Dict[str, Dict[str, A
             "artwork_url": art,
             "release_date": rel,
             "duration_ms": int(item.get("trackTimeMillis") or 0),
+            "artist_id": str(item.get("artistId") or ""),
         }
+    return out
+
+
+def apple_split_profile_ids(platforms_cfg: Dict[str, Any]) -> List[str]:
+    """Confirmed Max-owned Apple split profiles (data/platforms.json -> apple_music.splitProfiles).
+
+    Only profiles explicitly marked max_split_pending_merge are used, so unrelated
+    VOIDRIDE-named profiles (excludedProfiles) are never linked.
+    """
+    ids: List[str] = []
+    for p in platforms_cfg.get("platforms", []):
+        if p.get("id") != "apple_music":
+            continue
+        for sp in p.get("splitProfiles", []) or []:
+            if sp.get("status") == "max_split_pending_merge" and sp.get("artistId"):
+                ids.append(str(sp["artistId"]))
+    return ids
+
+
+def merge_apple_split_maps(
+    apple_map: Dict[str, Dict[str, Any]],
+    split_raws: Dict[str, Optional[Dict[str, Any]]],
+) -> Dict[str, Dict[str, Any]]:
+    """Add tracks from confirmed split profiles that are not already on the canonical profile."""
+    for aid, raw in split_raws.items():
+        split_map = load_apple_map(raw)
+        for k, entry in split_map.items():
+            if entry.get("artist_id") and entry["artist_id"] != str(aid):
+                continue
+            if k in apple_map:
+                continue
+            entry = dict(entry)
+            entry["artist_id"] = str(aid)
+            entry["split_profile"] = True
+            apple_map[k] = entry
+        if split_map:
+            print(f"[apple] split profile {aid}: {len(split_map)} track(s) checked")
+    return apple_map
+
+
+def load_spotify_links(path: Path = SPOTIFY_LINKS_PATH) -> Dict[str, Dict[str, Any]]:
+    """Verified Spotify track links keyed by normalized title (canonical artist only)."""
+    out: Dict[str, Dict[str, Any]] = {}
+    if not path.is_file():
+        return out
+    data = json.loads(path.read_text(encoding="utf-8"))
+    canonical = str(data.get("canonicalArtistId") or SPOTIFY_ARTIST_ID)
+    for t in data.get("tracks", []):
+        if str(t.get("artistId") or "") != canonical or canonical != SPOTIFY_ARTIST_ID:
+            continue
+        url = str(t.get("url") or "")
+        if not url.startswith("https://open.spotify.com/track/"):
+            continue
+        for title in (t.get("catalogTitle"), t.get("title")):
+            k = norm_key(title or "")
+            if k and k not in out:
+                out[k] = t
     return out
 
 
@@ -248,6 +314,8 @@ def build_catalog(
     deezer_raw: Optional[Dict[str, Any]],
     platforms_cfg: Dict[str, Any],
     check_r2: bool = True,
+    apple_split_raws: Optional[Dict[str, Optional[Dict[str, Any]]]] = None,
+    spotify_links: Optional[Dict[str, Dict[str, Any]]] = None,
 ) -> Tuple[Dict[str, Any], Dict[str, Any]]:
     now_iso = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     today = now_iso[:10]
@@ -262,6 +330,10 @@ def build_catalog(
             sc_tracks_by_key[k] = t
 
     apple_map = load_apple_map(apple_raw)
+    if apple_split_raws:
+        apple_map = merge_apple_split_maps(apple_map, apple_split_raws)
+    if spotify_links is None:
+        spotify_links = load_spotify_links()
     known_keys = set(sc_tracks_by_key.keys()) | set(apple_map.keys())
     if r2_data:
         for alb in r2_data.get("albums", []):
@@ -343,6 +415,7 @@ def build_catalog(
         tk = norm_key(title)
         ap = apple_map.get(tk)
         dz = deezer_map.get(tk)
+        sp = spotify_links.get(tk)
         if not r2_t:
             r2_t = r2_tracks_by_key.get(tk)
 
@@ -380,7 +453,12 @@ def build_catalog(
             "youtube_music": "https://music.youtube.com/channel/UCjaN7on-RO-AwzxnFB-UFbQ" if (ap or dz) else None,
             "r2_mp3": r2_mp3,
             "r2_flac": r2_flac,
-            "spotify": None,
+            "spotify": sp["url"] if sp else None,
+        }
+        store_profiles: Dict[str, Optional[str]] = {
+            "apple_music": (ap.get("artist_id") or APPLE_ARTIST_ID) if ap else None,
+            "spotify": SPOTIFY_ARTIST_ID if sp else None,
+            "deezer": DEEZER_ARTIST_ID if dz else None,
         }
         obj = {
             "id": track_id,
@@ -409,6 +487,7 @@ def build_catalog(
                 "downloads": downloads,
             },
             "links": links,
+            "store_profiles": store_profiles,
         }
         return obj
 
@@ -568,7 +647,7 @@ def build_catalog(
                 "stream_source": stream_source,
                 "stream_is_full": is_full,
                 "stats": {"plays": 0, "likes": 0, "reposts": 0, "comments": 0, "downloads": 0},
-                "links": {"soundcloud": None, "apple_music": None, "deezer": None, "youtube_music": None, "r2_mp3": r2_mp3, "r2_flac": r2_flac, "spotify": None},
+                "links": {"soundcloud": None, "apple_music": None, "deezer": None, "youtube_music": None, "r2_mp3": r2_mp3, "r2_flac": r2_flac, "spotify": (spotify_links.get(k) or {}).get("url")},
             })
 
     # Sort albums newest first, then plays
@@ -595,6 +674,7 @@ def build_catalog(
         "soundcloud": len(sc_all),
         "apple_music": sum(1 for t in unique_tracks if t["links"].get("apple_music")),
         "deezer": sum(1 for t in unique_tracks if t["links"].get("deezer")),
+        "spotify": sum(1 for t in unique_tracks if t["links"].get("spotify")),
         "r2_mp3": sum(1 for t in unique_tracks if t["links"].get("r2_mp3")),
         "r2_flac": sum(1 for t in unique_tracks if t["links"].get("r2_flac")),
         "playable_full": sum(1 for t in unique_tracks if t["stream_is_full"]),
@@ -636,6 +716,7 @@ def build_catalog(
             "singles": len(loose_out) + len(r2_singles_out),
             "apple_music_singles": len(apple_map),
             "deezer_matched": len(deezer_map),
+            "spotify_matched": len({norm_key(t.get("catalogTitle") or t.get("title") or "") for t in spotify_links.values()}),
         },
         "platforms": platforms_cfg.get("platforms", []),
         "albums": albums_out,
@@ -722,6 +803,150 @@ def _write_lf(path: Path, text: str) -> None:
         f.write(text)
 
 
+def build_distribution_ledger(
+    catalog: Dict[str, Any],
+    platforms_cfg: Dict[str, Any],
+    previous: Optional[Dict[str, Any]] = None,
+) -> Dict[str, Any]:
+    """Per-release record of confirmed per-store presence on the canonical VOIDRIDE profiles.
+
+    One row per unique release title that is live on at least one external store
+    (Apple Music, Deezer, Spotify) or was already tracked in the previous ledger.
+    Manual fields from a previous ledger (upc, notes, amazon_music status) are preserved.
+    canonical_confirmed is true only when Apple Music and Spotify are both confirmed on
+    their canonical profiles and Amazon Music is confirmed (once claimed).
+    """
+    prev_rows: Dict[str, Dict[str, Any]] = {}
+    for row in (previous or {}).get("releases", []) or []:
+        prev_rows[norm_key(row.get("title", ""))] = row
+
+    split_ids = set(apple_split_profile_ids(platforms_cfg))
+    split_collections: Dict[str, str] = {}
+    for p in platforms_cfg.get("platforms", []):
+        if p.get("id") == "apple_music":
+            for sp in p.get("splitProfiles", []) or []:
+                if str(sp.get("artistId")) in split_ids:
+                    for cid in sp.get("collectionIds", []) or []:
+                        split_collections[str(cid)] = str(sp["artistId"])
+    amazon_cfg = next((p for p in platforms_cfg.get("platforms", []) if p.get("id") == "amazon_music"), {})
+    amazon_claimed = bool(amazon_cfg.get("artistId"))
+    verified_at = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+    rows: Dict[str, Dict[str, Any]] = {}
+    for alb in catalog.get("albums", []):
+        for t in alb.get("tracks", []):
+            k = norm_key(t.get("title", ""))
+            if not k or k in rows:
+                continue
+            links = t.get("links") or {}
+            profiles = t.get("store_profiles") or {}
+            prev = prev_rows.get(k, {})
+            live_any = any(links.get(x) for x in ("apple_music", "deezer", "spotify"))
+            if not live_any and k not in prev_rows:
+                continue
+
+            apple_artist = profiles.get("apple_music")
+            if links.get("apple_music") and not apple_artist:
+                # Catalog snapshots without store_profiles: identify split releases by Apple collection ID.
+                for spl in split_collections:
+                    if f"/{spl}/" in links["apple_music"] or f"id={spl}" in links["apple_music"]:
+                        apple_artist = split_collections[spl]
+                        break
+            if links.get("apple_music"):
+                if apple_artist in split_ids:
+                    apple_status = "split_pending_merge"
+                elif apple_artist in (None, "", APPLE_ARTIST_ID):
+                    apple_status = "canonical"
+                    apple_artist = apple_artist or APPLE_ARTIST_ID
+                else:
+                    apple_status = "non_canonical"
+            else:
+                apple_status = "not_linked"
+            spotify_status = "canonical" if links.get("spotify") else "not_verified"
+            deezer_status = "live" if links.get("deezer") else "not_linked"
+
+            prev_amazon = ((prev.get("stores") or {}).get("amazon_music") or {})
+            if prev_amazon.get("status") in ("canonical", "split", "non_canonical"):
+                amazon = prev_amazon
+            else:
+                amazon = {
+                    "artistId": amazon_cfg.get("artistId"),
+                    "url": None,
+                    "status": "pending_verification" if amazon_claimed else "unclaimed",
+                }
+
+            canonical_confirmed = (
+                apple_status == "canonical"
+                and spotify_status == "canonical"
+                and (not amazon_claimed or amazon.get("status") == "canonical")
+            )
+            rows[k] = {
+                "title": t.get("title"),
+                "album": alb.get("title"),
+                "album_slug": alb.get("slug"),
+                "soundcloud_url": links.get("soundcloud"),
+                "upc": prev.get("upc"),
+                "isrc": t.get("isrc") or prev.get("isrc"),
+                "release_date": t.get("release_date") or None,
+                "stores": {
+                    "soundcloud": {
+                        "userId": SOUNDCLOUD_USER_ID,
+                        "url": links.get("soundcloud"),
+                        "status": "live" if links.get("soundcloud") else "not_linked",
+                    },
+                    "apple_music": {
+                        "artistId": apple_artist if links.get("apple_music") else None,
+                        "url": links.get("apple_music"),
+                        "status": apple_status,
+                    },
+                    "spotify": {
+                        "artistId": SPOTIFY_ARTIST_ID if links.get("spotify") else None,
+                        "url": links.get("spotify"),
+                        "status": spotify_status,
+                    },
+                    "deezer": {
+                        "artistId": DEEZER_ARTIST_ID if links.get("deezer") else None,
+                        "url": links.get("deezer"),
+                        "status": deezer_status,
+                    },
+                    "amazon_music": amazon,
+                },
+                "canonical_confirmed": canonical_confirmed,
+            }
+            if prev.get("notes"):
+                rows[k]["notes"] = prev["notes"]
+            if prev.get("store_date"):
+                rows[k]["store_date"] = prev["store_date"]
+            if not live_any and prev.get("distribution_status"):
+                rows[k]["distribution_status"] = prev["distribution_status"]
+                for store in ("apple_music", "spotify", "deezer"):
+                    if rows[k]["stores"][store]["status"] in ("not_linked", "not_verified"):
+                        rows[k]["stores"][store]["status"] = "pending"
+
+    releases = sorted(rows.values(), key=lambda r: (r.get("release_date") or "", r.get("title") or ""))
+    summary = {
+        "releases": len(releases),
+        "apple_canonical": sum(1 for r in releases if r["stores"]["apple_music"]["status"] == "canonical"),
+        "apple_split_pending_merge": sum(1 for r in releases if r["stores"]["apple_music"]["status"] == "split_pending_merge"),
+        "spotify_canonical": sum(1 for r in releases if r["stores"]["spotify"]["status"] == "canonical"),
+        "deezer_live": sum(1 for r in releases if r["stores"]["deezer"]["status"] == "live"),
+        "canonical_confirmed": sum(1 for r in releases if r["canonical_confirmed"]),
+    }
+    return {
+        "schema_version": "1.0.0",
+        "generated_at": verified_at,
+        "description": (
+            "VOIDRIDE per-release distribution ledger. Records where each processed release is confirmed "
+            "on the canonical store profiles. Spotify links come only from data/spotify-links.json "
+            "(verified on canonical artist 5TbtdWFW8NTWVX7JEVmDH3); 'not_verified' means no verified "
+            "Spotify link is recorded yet, not that the release is absent from Spotify."
+        ),
+        "canonical_profiles": platforms_cfg.get("canonicalProfiles", {}),
+        "summary": summary,
+        "releases": releases,
+    }
+
+
 def write_markdown_catalog(catalog: Dict[str, Any], stats: Dict[str, Any]) -> None:
     CATALOG_MD_DIR.mkdir(parents=True, exist_ok=True)
     albums_md_dir = CATALOG_MD_DIR / "albums"
@@ -793,6 +1018,8 @@ def write_markdown_catalog(catalog: Dict[str, Any], stats: Dict[str, Any]) -> No
                 lk.append(f"[Apple]({tr['links']['apple_music']})")
             if tr["links"].get("deezer"):
                 lk.append(f"[Deezer]({tr['links']['deezer']})")
+            if tr["links"].get("spotify"):
+                lk.append(f"[Spotify]({tr['links']['spotify']})")
             if tr["links"].get("r2_flac"):
                 lk.append(f"[FLAC]({tr['links']['r2_flac']})")
             if tr["links"].get("r2_mp3"):
@@ -859,6 +1086,12 @@ def main():
         else fetch_json(f"https://api.deezer.com/artist/{DEEZER_ARTIST_ID}/albums?limit=100")
     )
     platforms_cfg = json.loads((DATA_DIR / "platforms.json").read_text(encoding="utf-8"))
+    apple_split_raws: Dict[str, Optional[Dict[str, Any]]] = {}
+    for split_id in apple_split_profile_ids(platforms_cfg):
+        apple_split_raws[split_id] = fetch_json(
+            f"https://itunes.apple.com/lookup?id={split_id}&entity=song&limit=200"
+        )
+    spotify_links = load_spotify_links()
 
     catalog, stats = build_catalog(
         sc_data=sc_data,
@@ -867,20 +1100,28 @@ def main():
         deezer_raw=deezer_raw,
         platforms_cfg=platforms_cfg,
         check_r2=not args.skip_r2_head,
+        apple_split_raws=apple_split_raws,
+        spotify_links=spotify_links,
     )
+    previous_ledger = (
+        json.loads(LEDGER_PATH.read_text(encoding="utf-8")) if LEDGER_PATH.is_file() else None
+    )
+    ledger = build_distribution_ledger(catalog, platforms_cfg, previous_ledger)
     history = update_history(stats)
 
     DATA_DIR.mkdir(parents=True, exist_ok=True)
     _write_lf(DATA_DIR / "catalog.json", json.dumps(catalog, indent=2, ensure_ascii=False) + "\n")
     _write_lf(DATA_DIR / "stats.json", json.dumps(stats, indent=2, ensure_ascii=False) + "\n")
     _write_lf(DATA_DIR / "stats_history.json", json.dumps(history, indent=2, ensure_ascii=False) + "\n")
+    _write_lf(LEDGER_PATH, json.dumps(ledger, indent=2, ensure_ascii=False) + "\n")
     write_markdown_catalog(catalog, stats)
 
     print(
         f"[done] albums={catalog['counts']['albums']} tracks={catalog['counts']['tracks']} "
         f"plays={stats['totals']['plays']} likes={stats['totals']['likes']} "
         f"r2_mp3={stats['platform_coverage']['r2_mp3']} apple={stats['platform_coverage']['apple_music']} "
-        f"deezer={stats['platform_coverage']['deezer']} playable={stats['platform_coverage']['playable_any']}"
+        f"deezer={stats['platform_coverage']['deezer']} spotify={stats['platform_coverage'].get('spotify', 0)} "
+        f"playable={stats['platform_coverage']['playable_any']}"
     )
 
 

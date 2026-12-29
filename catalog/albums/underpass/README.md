@@ -9,7 +9,7 @@
 
 | # | Track | Plays | Likes | BPM | Key | Links |
 | ---: | --- | ---: | ---: | ---: | --- | --- |
-| 01 | **GRAVE ENGINE** | 174 | 3 | 140 | F:min | [SC](https://soundcloud.com/ridethevoid/v-idride-d-1) · [Apple](https://music.apple.com/us/album/grave-engine/6805489333?i=6805489334) · [Deezer](https://www.deezer.com/album/1063529061) |
+| 01 | **GRAVE ENGINE** | 174 | 3 | 140 | F:min | [SC](https://soundcloud.com/ridethevoid/v-idride-d-1) · [Apple](https://music.apple.com/us/album/grave-engine/6805489333?i=6805489334) · [Deezer](https://www.deezer.com/album/1063529061) · [Spotify](https://open.spotify.com/track/5SKSiUZVanJqgyXG2wr0vK) |
 | 02 | **NIGHTCRAWL** | 230 | 2 | 150 | C:min | [SC](https://soundcloud.com/ridethevoid/v-idride-d-2) |
 | 03 | **HOLLOW SIGNAL** | 164 | 3 | 68 | D:min | [SC](https://soundcloud.com/ridethevoid/v-idride-d-3) |
 | 04 | **RUST PULSE** | 192 | 6 | 146 | F:min | [SC](https://soundcloud.com/ridethevoid/v-idride-2) |
