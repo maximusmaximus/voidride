@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0.0",
-  "recorded_at": "2026-12-29T11:19:11Z",
+  "recorded_at": "2026-12-29T17:19:11Z",
   "snapshot_date": "2026-12-29",
   "totals": {
-    "plays": 31526,
+    "plays": 31769,
     "likes": 412,
     "reposts": 14,
     "comments": 16,
@@ -57,7 +57,7 @@
       "title": "FIBER OPTIC",
       "album_title": "SERVER FARM RAIN",
       "album_slug": "server-farm-rain",
-      "plays": 283,
+      "plays": 284,
       "likes": 2,
       "reposts": 0,
       "comments": 0,
@@ -87,7 +87,7 @@
       "title": "STATIC BOND",
       "album_title": "GRAPHITE SPINE",
       "album_slug": "graphite-spine",
-      "plays": 258,
+      "plays": 259,
       "likes": 3,
       "reposts": 0,
       "comments": 0,
@@ -177,7 +177,7 @@
       "title": "NIGHTCRAWL",
       "album_title": "UNDERPASS",
       "album_slug": "underpass",
-      "plays": 230,
+      "plays": 231,
       "likes": 2,
       "reposts": 0,
       "comments": 0,
@@ -522,7 +522,7 @@
     {
       "slug": "underpass",
       "title": "UNDERPASS",
-      "plays": 1112,
+      "plays": 1113,
       "likes": 19,
       "track_count": 6,
       "cover_url": "https://i1.sndcdn.com/artworks-2hMOdOm7qrKItnMd-EOqneA-t500x500.jpg",
@@ -549,7 +549,7 @@
     {
       "slug": "graphite-spine",
       "title": "GRAPHITE SPINE",
-      "plays": 890,
+      "plays": 891,
       "likes": 8,
       "track_count": 5,
       "cover_url": "https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/graphite-spine/artwork/album_cover.jpg",
@@ -558,7 +558,7 @@
     {
       "slug": "server-farm-rain",
       "title": "SERVER FARM RAIN",
-      "plays": 869,
+      "plays": 870,
       "likes": 8,
       "track_count": 5,
       "cover_url": "https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/server-farm-rain/artwork/album_cover.jpg",
@@ -594,7 +594,7 @@
     {
       "slug": "refinery-moon",
       "title": "REFINERY MOON",
-      "plays": 839,
+      "plays": 840,
       "likes": 15,
       "track_count": 5,
       "cover_url": "https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/refinery-moon/artwork/album_cover.jpg",
@@ -648,7 +648,7 @@
     {
       "slug": "neon-voltage",
       "title": "NEON VOLTAGE",
-      "plays": 787,
+      "plays": 788,
       "likes": 8,
       "track_count": 5,
       "cover_url": "https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/neon-voltage/artwork/album_cover.jpg",
