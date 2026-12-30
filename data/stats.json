@@ -1,14 +1,14 @@
 {
   "schema_version": "1.0.0",
-  "recorded_at": "2026-12-29T23:19:21Z",
-  "snapshot_date": "2026-12-29",
+  "recorded_at": "2026-12-30T05:19:11Z",
+  "snapshot_date": "2026-12-30",
   "totals": {
-    "plays": 31924,
+    "plays": 32020,
     "likes": 414,
     "reposts": 14,
     "comments": 16,
     "downloads": 13,
-    "followers": 34,
+    "followers": 35,
     "tracks": 208,
     "playlists": 40
   },
@@ -27,7 +27,7 @@
       "title": "DATA DARK",
       "album_title": "FIBER VOID",
       "album_slug": "fiber-void",
-      "plays": 625,
+      "plays": 626,
       "likes": 8,
       "reposts": 2,
       "comments": 0,
@@ -486,7 +486,7 @@
     {
       "slug": "fiber-void",
       "title": "FIBER VOID",
-      "plays": 1245,
+      "plays": 1248,
       "likes": 13,
       "track_count": 5,
       "cover_url": "https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/fiber-void/artwork/album_cover.jpg",
@@ -549,7 +549,7 @@
     {
       "slug": "graphite-spine",
       "title": "GRAPHITE SPINE",
-      "plays": 891,
+      "plays": 893,
       "likes": 8,
       "track_count": 5,
       "cover_url": "https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/graphite-spine/artwork/album_cover.jpg",
