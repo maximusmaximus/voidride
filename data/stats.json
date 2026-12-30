@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0.0",
-  "recorded_at": "2026-12-30T17:19:11Z",
+  "recorded_at": "2026-12-30T23:19:10Z",
   "snapshot_date": "2026-12-30",
   "totals": {
-    "plays": 32101,
+    "plays": 32134,
     "likes": 415,
     "reposts": 14,
     "comments": 16,
@@ -27,7 +27,7 @@
       "title": "DATA DARK",
       "album_title": "FIBER VOID",
       "album_slug": "fiber-void",
-      "plays": 628,
+      "plays": 630,
       "likes": 8,
       "reposts": 2,
       "comments": 0,
@@ -147,7 +147,7 @@
       "title": "CRESTFALL",
       "album_title": "PACIFIC CYCLONE DRIFT",
       "album_slug": "pacific-cyclone-drift",
-      "plays": 236,
+      "plays": 237,
       "likes": 7,
       "reposts": 0,
       "comments": 0,
@@ -486,7 +486,7 @@
     {
       "slug": "fiber-void",
       "title": "FIBER VOID",
-      "plays": 1250,
+      "plays": 1254,
       "likes": 13,
       "track_count": 5,
       "cover_url": "https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/fiber-void/artwork/album_cover.jpg",
@@ -513,7 +513,7 @@
     {
       "slug": "desert-void-ii",
       "title": "DESERT VOID II",
-      "plays": 1145,
+      "plays": 1146,
       "likes": 21,
       "track_count": 7,
       "cover_url": "https://i1.sndcdn.com/artworks-MktxiLFc1wVczqM1-AU7OTg-t500x500.jpg",
@@ -549,7 +549,7 @@
     {
       "slug": "graphite-spine",
       "title": "GRAPHITE SPINE",
-      "plays": 893,
+      "plays": 895,
       "likes": 8,
       "track_count": 5,
       "cover_url": "https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/graphite-spine/artwork/album_cover.jpg",
@@ -585,7 +585,7 @@
     {
       "slug": "pacific-cyclone-drift",
       "title": "PACIFIC CYCLONE DRIFT",
-      "plays": 846,
+      "plays": 847,
       "likes": 12,
       "track_count": 5,
       "cover_url": "https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/pacific-cyclone-drift/artwork/album_cover.png",
@@ -648,7 +648,7 @@
     {
       "slug": "neon-voltage",
       "title": "NEON VOLTAGE",
-      "plays": 791,
+      "plays": 794,
       "likes": 8,
       "track_count": 5,
       "cover_url": "https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/neon-voltage/artwork/album_cover.jpg",
