@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0.0",
-  "recorded_at": "2026-12-30T05:19:11Z",
+  "recorded_at": "2026-12-30T11:19:13Z",
   "snapshot_date": "2026-12-30",
   "totals": {
-    "plays": 32020,
-    "likes": 414,
+    "plays": 32069,
+    "likes": 415,
     "reposts": 14,
     "comments": 16,
     "downloads": 13,
@@ -27,7 +27,7 @@
       "title": "DATA DARK",
       "album_title": "FIBER VOID",
       "album_slug": "fiber-void",
-      "plays": 626,
+      "plays": 627,
       "likes": 8,
       "reposts": 2,
       "comments": 0,
@@ -158,6 +158,21 @@
       "soundcloud_url": "https://soundcloud.com/ridethevoid/crestfall"
     },
     {
+      "id": "sc-2378554439",
+      "title": "NIGHTCRAWL",
+      "album_title": "UNDERPASS",
+      "album_slug": "underpass",
+      "plays": 234,
+      "likes": 2,
+      "reposts": 0,
+      "comments": 0,
+      "bpm": 150,
+      "key_signature": "C:min",
+      "artwork_url": "https://i1.sndcdn.com/artworks-o870CMx85bcSBUKs-NGy2IQ-t500x500.jpg",
+      "stream_url": null,
+      "soundcloud_url": "https://soundcloud.com/ridethevoid/v-idride-d-2"
+    },
+    {
       "id": "sc-2393591802",
       "title": "AFTERGLOW",
       "album_title": "POSITRON BLEED",
@@ -171,21 +186,6 @@
       "artwork_url": "https://i1.sndcdn.com/artworks-kbbb9PLMsYUCTWtp-PcEWkg-t500x500.jpg",
       "stream_url": null,
       "soundcloud_url": "https://soundcloud.com/ridethevoid/afterglow"
-    },
-    {
-      "id": "sc-2378554439",
-      "title": "NIGHTCRAWL",
-      "album_title": "UNDERPASS",
-      "album_slug": "underpass",
-      "plays": 231,
-      "likes": 2,
-      "reposts": 0,
-      "comments": 0,
-      "bpm": 150,
-      "key_signature": "C:min",
-      "artwork_url": "https://i1.sndcdn.com/artworks-o870CMx85bcSBUKs-NGy2IQ-t500x500.jpg",
-      "stream_url": null,
-      "soundcloud_url": "https://soundcloud.com/ridethevoid/v-idride-d-2"
     },
     {
       "id": "sc-2372993948",
@@ -312,7 +312,7 @@
       "title": "VAULT BREACH",
       "album_title": "CRYPTO VAULT",
       "album_slug": "crypto-vault",
-      "plays": 197,
+      "plays": 199,
       "likes": 3,
       "reposts": 0,
       "comments": 1,
@@ -486,7 +486,7 @@
     {
       "slug": "fiber-void",
       "title": "FIBER VOID",
-      "plays": 1248,
+      "plays": 1249,
       "likes": 13,
       "track_count": 5,
       "cover_url": "https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/fiber-void/artwork/album_cover.jpg",
@@ -522,7 +522,7 @@
     {
       "slug": "underpass",
       "title": "UNDERPASS",
-      "plays": 1113,
+      "plays": 1116,
       "likes": 19,
       "track_count": 6,
       "cover_url": "https://i1.sndcdn.com/artworks-2hMOdOm7qrKItnMd-EOqneA-t500x500.jpg",
@@ -648,7 +648,7 @@
     {
       "slug": "neon-voltage",
       "title": "NEON VOLTAGE",
-      "plays": 788,
+      "plays": 789,
       "likes": 8,
       "track_count": 5,
       "cover_url": "https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/neon-voltage/artwork/album_cover.jpg",
