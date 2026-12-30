@@ -249,6 +249,96 @@ def load_spotify_links(path: Path = SPOTIFY_LINKS_PATH) -> Dict[str, Dict[str, A
     return out
 
 
+def load_distribution_ledger() -> Dict[str, Any]:
+    if LEDGER_PATH.is_file():
+        return json.loads(LEDGER_PATH.read_text(encoding="utf-8"))
+    return {}
+
+
+class SavedStoreLinks:
+    """Verified store links saved independently of the SoundCloud export."""
+
+    def __init__(
+        self,
+        platforms_cfg: Dict[str, Any],
+        ledger: Optional[Dict[str, Any]] = None,
+        spotify_links: Optional[Dict[str, Dict[str, Any]]] = None,
+    ) -> None:
+        self.rows = (ledger or {}).get("releases", []) or []
+        self.by_title: Dict[str, Dict[str, Any]] = {}
+        self.by_sc: Dict[str, Dict[str, Any]] = {}
+        self.by_isrc: Dict[str, Dict[str, Any]] = {}
+        for row in self.rows:
+            k = norm_key(row.get("title", ""))
+            if k:
+                self.by_title.setdefault(k, row)
+            sc = row.get("soundcloud_url")
+            if sc:
+                self.by_sc.setdefault(sc, row)
+            if row.get("isrc"):
+                self.by_isrc.setdefault(str(row["isrc"]), row)
+        self.spotify = load_spotify_links() if spotify_links is None else spotify_links
+        self.allowed = {
+            "apple_music": {APPLE_ARTIST_ID, *apple_split_profile_ids(platforms_cfg)},
+            "spotify": {SPOTIFY_ARTIST_ID},
+            "deezer": {DEEZER_ARTIST_ID},
+        }
+
+    def find(self, t: Dict[str, Any]) -> Dict[str, Any]:
+        k = norm_key(t.get("title", ""))
+        if k and k in self.by_title:
+            return self.by_title[k]
+        sc = (t.get("links") or {}).get("soundcloud")
+        if sc and sc in self.by_sc:
+            return self.by_sc[sc]
+        if t.get("isrc") and str(t["isrc"]) in self.by_isrc:
+            return self.by_isrc[str(t["isrc"])]
+        return {}
+
+    def valid(self, store: str, saved: Dict[str, Any]) -> bool:
+        url = str(saved.get("url") or "")
+        artist = str(saved.get("artistId") or "")
+        if artist not in self.allowed[store]:
+            return False
+        prefixes = {
+            "apple_music": ("https://music.apple.com/",),
+            "spotify": ("https://open.spotify.com/track/",),
+            "deezer": ("https://www.deezer.com/",),
+        }
+        return url.startswith(prefixes[store])
+
+    def apply(self, t: Dict[str, Any]) -> Dict[str, Any]:
+        row = self.find(t)
+        links = t.setdefault("links", {})
+        if links is None:
+            links = t["links"] = {}
+        stores = row.get("stores") or {}
+        sp = self.spotify.get(norm_key(t.get("title", "")))
+        if not sp and row:
+            sp = self.spotify.get(norm_key(row.get("title", "")))
+        for store in ("apple_music", "spotify", "deezer"):
+            saved = stores.get(store) or {}
+            if store == "spotify" and sp:
+                candidate = {"url": sp.get("url"), "artistId": sp.get("artistId")}
+                if self.valid(store, candidate):
+                    saved = candidate
+            if not self.valid(store, saved):
+                continue
+            # Verified Spotify links are authoritative; Apple and Deezer keep new
+            # upstream links (for example after a split Apple profile is merged).
+            if not links.get(store) or store == "spotify":
+                links[store] = saved["url"]
+                if isinstance(t.get("store_profiles"), dict):
+                    t["store_profiles"][store] = str(saved["artistId"])
+        return t
+
+
+def catalog_tracks(catalog: Dict[str, Any]) -> List[Dict[str, Any]]:
+    return [
+        t for alb in catalog.get("albums", []) or [] for t in alb.get("tracks", []) or []
+    ] + list(catalog.get("singles", []) or [])
+
+
 def fetch_deezer_canonical(
     raw_albums: Optional[Dict[str, Any]],
     known_keys: set,
@@ -316,6 +406,7 @@ def build_catalog(
     check_r2: bool = True,
     apple_split_raws: Optional[Dict[str, Optional[Dict[str, Any]]]] = None,
     spotify_links: Optional[Dict[str, Dict[str, Any]]] = None,
+    ledger: Optional[Dict[str, Any]] = None,
 ) -> Tuple[Dict[str, Any], Dict[str, Any]]:
     now_iso = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     today = now_iso[:10]
@@ -650,6 +741,18 @@ def build_catalog(
                 "links": {"soundcloud": None, "apple_music": None, "deezer": None, "youtube_music": None, "r2_mp3": r2_mp3, "r2_flac": r2_flac, "spotify": (spotify_links.get(k) or {}).get("url")},
             })
 
+    # Merge saved store links before computing coverage or writing any output.
+    saved_store_links = SavedStoreLinks(
+        platforms_cfg,
+        load_distribution_ledger() if ledger is None else ledger,
+        spotify_links,
+    )
+    for alb in albums_out:
+        for tr in alb["tracks"]:
+            saved_store_links.apply(tr)
+    for tr in loose_out + r2_singles_out:
+        saved_store_links.apply(tr)
+
     # Sort albums newest first, then plays
     albums_out.sort(key=lambda a: (a["status"] == "published", a["release_date"] or "", a["stats"]["plays"]), reverse=True)
 
@@ -819,6 +922,7 @@ def build_distribution_ledger(
     prev_rows: Dict[str, Dict[str, Any]] = {}
     for row in (previous or {}).get("releases", []) or []:
         prev_rows[norm_key(row.get("title", ""))] = row
+    saved_store_links = SavedStoreLinks(platforms_cfg, previous or {})
 
     split_ids = set(apple_split_profile_ids(platforms_cfg))
     split_collections: Dict[str, str] = {}
@@ -833,16 +937,24 @@ def build_distribution_ledger(
     verified_at = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
     rows: Dict[str, Dict[str, Any]] = {}
+    used_previous = set()
     for alb in catalog.get("albums", []):
         for t in alb.get("tracks", []):
             k = norm_key(t.get("title", ""))
             if not k or k in rows:
                 continue
-            links = t.get("links") or {}
-            profiles = t.get("store_profiles") or {}
-            prev = prev_rows.get(k, {})
+            prev = prev_rows.get(k) or saved_store_links.find(t)
+            merged = dict(t)
+            merged["links"] = dict(t.get("links") or {})
+            merged["store_profiles"] = dict(t.get("store_profiles") or {})
+            saved_store_links.apply(merged)
+            links = merged["links"]
+            profiles = merged["store_profiles"]
+            if prev:
+                prev_rows.pop(norm_key(prev.get("title", "")), None)
+                used_previous.add(id(prev))
             live_any = any(links.get(x) for x in ("apple_music", "deezer", "spotify"))
-            if not live_any and k not in prev_rows:
+            if not live_any and not prev:
                 continue
 
             apple_artist = profiles.get("apple_music")
@@ -923,6 +1035,11 @@ def build_distribution_ledger(
                     if rows[k]["stores"][store]["status"] in ("not_linked", "not_verified"):
                         rows[k]["stores"][store]["status"] = "pending"
 
+    # Keep saved releases even if an upstream snapshot temporarily omits them.
+    for k, prev in prev_rows.items():
+        if k not in rows and id(prev) not in used_previous:
+            rows[k] = json.loads(json.dumps(prev))
+
     releases = sorted(rows.values(), key=lambda r: (r.get("release_date") or "", r.get("title") or ""))
     summary = {
         "releases": len(releases),
@@ -932,6 +1049,12 @@ def build_distribution_ledger(
         "deezer_live": sum(1 for r in releases if r["stores"]["deezer"]["status"] == "live"),
         "canonical_confirmed": sum(1 for r in releases if r["canonical_confirmed"]),
     }
+    if "pending_not_yet_live" in ((previous or {}).get("summary") or {}):
+        summary["pending_not_yet_live"] = sum(
+            1 for r in releases
+            if not any((r.get("stores", {}).get(store) or {}).get("url") for store in ("apple_music", "spotify", "deezer"))
+            and r.get("distribution_status")
+        )
     return {
         "schema_version": "1.0.0",
         "generated_at": verified_at,
@@ -1060,14 +1183,70 @@ def write_markdown_catalog(catalog: Dict[str, Any], stats: Dict[str, Any]) -> No
     _write_lf(CATALOG_MD_DIR / "STATS.md", "\n".join(slines) + "\n")
 
 
+def report_store_links(catalog: Dict[str, Any], dry_run: bool) -> None:
+    tracks = catalog_tracks(catalog)
+    counts = {
+        store: sum(1 for t in tracks if (t.get("links") or {}).get(store))
+        for store in ("spotify", "apple_music", "deezer")
+    }
+    print(
+        f"[{'dry-run' if dry_run else 'links'}] spotify={counts['spotify']} "
+        f"apple={counts['apple_music']} deezer={counts['deezer']}"
+    )
+
+
 def main():
     parser = argparse.ArgumentParser(description="Build VØIDRIDE public catalog, stats, and Markdown views.")
-    parser.add_argument("--soundcloud-json", required=True, help="Path to SoundCloud export JSON")
+    source = parser.add_mutually_exclusive_group(required=True)
+    source.add_argument("--soundcloud-json", help="Path to SoundCloud export JSON")
+    source.add_argument(
+        "--restore-links",
+        action="store_true",
+        help="Offline: restore saved store links in the current catalog and Markdown pages",
+    )
+    parser.add_argument("--dry-run", action="store_true", help="Build and report links without writing repository files")
     parser.add_argument("--r2-catalog-json", default=None, help="Optional local path to Mcmusic voidride catalog.json")
     parser.add_argument("--apple-json", default=None, help="Optional local path to Apple Music lookup JSON")
     parser.add_argument("--deezer-json", default=None, help="Optional local path to Deezer albums JSON")
     parser.add_argument("--skip-r2-head", action="store_true", help="Skip HEAD verification of R2 URLs")
     args = parser.parse_args()
+
+    if args.restore_links:
+        read_json = lambda path: json.loads(path.read_text(encoding="utf-8"))
+        catalog_path = DATA_DIR / "catalog.json"
+        catalog = read_json(catalog_path)
+        stats = read_json(DATA_DIR / "stats.json")
+        platforms_cfg = read_json(DATA_DIR / "platforms.json")
+        saved = SavedStoreLinks(platforms_cfg, load_distribution_ledger(), load_spotify_links())
+        before = {
+            id(t): dict(t.get("links") or {})
+            for t in catalog_tracks(catalog)
+        }
+        tracks = catalog_tracks(catalog)
+        for t in tracks:
+            saved.apply(t)
+        if "platforms" in platforms_cfg:
+            catalog["platforms"] = platforms_cfg["platforms"]
+
+        # Update only the coverage counts affected by restored links.
+        unique = {}
+        for t in tracks:
+            key = t.get("soundcloud_id") or t.get("id")
+            unique.setdefault(key, t)
+        coverage = stats.setdefault("platform_coverage", {})
+        for store in ("apple_music", "spotify", "deezer"):
+            added = sum(
+                1 for t in unique.values()
+                if t["links"].get(store) and not before[id(t)].get(store)
+            )
+            if added:
+                coverage[store] = coverage.get(store, 0) + added
+        if not args.dry_run:
+            _write_lf(catalog_path, json.dumps(catalog, indent=2, ensure_ascii=False) + "\n")
+            _write_lf(DATA_DIR / "stats.json", json.dumps(stats, indent=2, ensure_ascii=False) + "\n")
+            write_markdown_catalog(catalog, stats)
+        report_store_links(catalog, args.dry_run)
+        return
 
     sc_data = json.loads(Path(args.soundcloud_json).read_text(encoding="utf-8"))
     r2_data = (
@@ -1107,6 +1286,9 @@ def main():
         json.loads(LEDGER_PATH.read_text(encoding="utf-8")) if LEDGER_PATH.is_file() else None
     )
     ledger = build_distribution_ledger(catalog, platforms_cfg, previous_ledger)
+    if args.dry_run:
+        report_store_links(catalog, True)
+        return
     history = update_history(stats)
 
     DATA_DIR.mkdir(parents=True, exist_ok=True)
