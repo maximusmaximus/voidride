@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0.0",
-  "recorded_at": "2026-12-31T05:19:11Z",
+  "recorded_at": "2026-12-31T11:19:12Z",
   "snapshot_date": "2026-12-31",
   "totals": {
-    "plays": 32117,
+    "plays": 32157,
     "likes": 415,
     "reposts": 14,
     "comments": 16,
@@ -27,7 +27,7 @@
       "title": "DATA DARK",
       "album_title": "FIBER VOID",
       "album_slug": "fiber-void",
-      "plays": 630,
+      "plays": 631,
       "likes": 8,
       "reposts": 2,
       "comments": 0,
@@ -132,7 +132,7 @@
       "title": "CRESTFALL",
       "album_title": "PACIFIC CYCLONE DRIFT",
       "album_slug": "pacific-cyclone-drift",
-      "plays": 238,
+      "plays": 239,
       "likes": 7,
       "reposts": 0,
       "comments": 0,
@@ -486,7 +486,7 @@
     {
       "slug": "fiber-void",
       "title": "FIBER VOID",
-      "plays": 1255,
+      "plays": 1256,
       "likes": 13,
       "track_count": 5,
       "cover_url": "https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/fiber-void/artwork/album_cover.jpg",
@@ -574,6 +574,15 @@
       "soundcloud_playlist_url": "https://soundcloud.com/ridethevoid/sets/voidlines"
     },
     {
+      "slug": "pacific-cyclone-drift",
+      "title": "PACIFIC CYCLONE DRIFT",
+      "plays": 849,
+      "likes": 12,
+      "track_count": 5,
+      "cover_url": "https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/pacific-cyclone-drift/artwork/album_cover.png",
+      "soundcloud_playlist_url": "https://soundcloud.com/ridethevoid/sets/pacific-cyclone-drift"
+    },
+    {
       "slug": "acid-reflex",
       "title": "ACID REFLEX",
       "plays": 848,
@@ -581,15 +590,6 @@
       "track_count": 5,
       "cover_url": "https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/acid-reflex/artwork/album_cover.jpg",
       "soundcloud_playlist_url": "https://soundcloud.com/ridethevoid/sets/acid-reflex"
-    },
-    {
-      "slug": "pacific-cyclone-drift",
-      "title": "PACIFIC CYCLONE DRIFT",
-      "plays": 848,
-      "likes": 12,
-      "track_count": 5,
-      "cover_url": "https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/pacific-cyclone-drift/artwork/album_cover.png",
-      "soundcloud_playlist_url": "https://soundcloud.com/ridethevoid/sets/pacific-cyclone-drift"
     },
     {
       "slug": "refinery-moon",
