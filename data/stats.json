@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0.0",
-  "recorded_at": "2026-12-30T23:19:10Z",
-  "snapshot_date": "2026-12-30",
+  "recorded_at": "2026-12-31T05:19:11Z",
+  "snapshot_date": "2026-12-31",
   "totals": {
-    "plays": 32134,
+    "plays": 32117,
     "likes": 415,
     "reposts": 14,
     "comments": 16,
@@ -128,6 +128,21 @@
       "soundcloud_url": "https://soundcloud.com/ridethevoid/undercroft"
     },
     {
+      "id": "sc-2394156072",
+      "title": "CRESTFALL",
+      "album_title": "PACIFIC CYCLONE DRIFT",
+      "album_slug": "pacific-cyclone-drift",
+      "plays": 238,
+      "likes": 7,
+      "reposts": 0,
+      "comments": 0,
+      "bpm": 118,
+      "key_signature": "G:min",
+      "artwork_url": "https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/pacific-cyclone-drift/artwork/05_CRESTFALL.png",
+      "stream_url": "https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/pacific-cyclone-drift/audio/05_CRESTFALL_MASTER.mp3",
+      "soundcloud_url": "https://soundcloud.com/ridethevoid/crestfall"
+    },
+    {
       "id": "sc-2389953498",
       "title": "APOGEE DRIFT",
       "album_title": "MARS DESCENT",
@@ -141,21 +156,6 @@
       "artwork_url": "https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/mars-descent/artwork/01_APOGEE_DRIFT.jpg",
       "stream_url": "https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/mars-descent/audio/01_APOGEE_DRIFT_MASTER.mp3",
       "soundcloud_url": "https://soundcloud.com/ridethevoid/apogee-drift"
-    },
-    {
-      "id": "sc-2394156072",
-      "title": "CRESTFALL",
-      "album_title": "PACIFIC CYCLONE DRIFT",
-      "album_slug": "pacific-cyclone-drift",
-      "plays": 237,
-      "likes": 7,
-      "reposts": 0,
-      "comments": 0,
-      "bpm": 118,
-      "key_signature": "G:min",
-      "artwork_url": "https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/pacific-cyclone-drift/artwork/05_CRESTFALL.png",
-      "stream_url": "https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/pacific-cyclone-drift/audio/05_CRESTFALL_MASTER.mp3",
-      "soundcloud_url": "https://soundcloud.com/ridethevoid/crestfall"
     },
     {
       "id": "sc-2378554439",
@@ -486,7 +486,7 @@
     {
       "slug": "fiber-void",
       "title": "FIBER VOID",
-      "plays": 1254,
+      "plays": 1255,
       "likes": 13,
       "track_count": 5,
       "cover_url": "https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/fiber-void/artwork/album_cover.jpg",
@@ -585,7 +585,7 @@
     {
       "slug": "pacific-cyclone-drift",
       "title": "PACIFIC CYCLONE DRIFT",
-      "plays": 847,
+      "plays": 848,
       "likes": 12,
       "track_count": 5,
       "cover_url": "https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/pacific-cyclone-drift/artwork/album_cover.png",
@@ -648,7 +648,7 @@
     {
       "slug": "neon-voltage",
       "title": "NEON VOLTAGE",
-      "plays": 794,
+      "plays": 796,
       "likes": 8,
       "track_count": 5,
       "cover_url": "https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/neon-voltage/artwork/album_cover.jpg",
