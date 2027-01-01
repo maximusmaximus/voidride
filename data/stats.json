@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0.0",
-  "recorded_at": "2027-01-01T17:19:10Z",
+  "recorded_at": "2027-01-01T23:19:11Z",
   "snapshot_date": "2027-01-01",
   "totals": {
-    "plays": 32226,
+    "plays": 32235,
     "likes": 415,
     "reposts": 14,
     "comments": 16,
@@ -14,13 +14,12 @@
   },
   "platform_coverage": {
     "soundcloud": 208,
-    "apple_music": 54,
+    "apple_music": 53,
     "deezer": 49,
     "r2_mp3": 62,
     "r2_flac": 161,
     "playable_full": 161,
-    "playable_any": 172,
-    "spotify": 39
+    "playable_any": 172
   },
   "top_tracks": [
     {
@@ -133,7 +132,7 @@
       "title": "CRESTFALL",
       "album_title": "PACIFIC CYCLONE DRIFT",
       "album_slug": "pacific-cyclone-drift",
-      "plays": 239,
+      "plays": 240,
       "likes": 7,
       "reposts": 0,
       "comments": 0,
@@ -487,7 +486,7 @@
     {
       "slug": "fiber-void",
       "title": "FIBER VOID",
-      "plays": 1260,
+      "plays": 1261,
       "likes": 13,
       "track_count": 5,
       "cover_url": "https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/fiber-void/artwork/album_cover.jpg",
@@ -577,7 +576,7 @@
     {
       "slug": "pacific-cyclone-drift",
       "title": "PACIFIC CYCLONE DRIFT",
-      "plays": 849,
+      "plays": 850,
       "likes": 12,
       "track_count": 5,
       "cover_url": "https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/pacific-cyclone-drift/artwork/album_cover.png",
@@ -649,7 +648,7 @@
     {
       "slug": "neon-voltage",
       "title": "NEON VOLTAGE",
-      "plays": 804,
+      "plays": 805,
       "likes": 8,
       "track_count": 5,
       "cover_url": "https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/neon-voltage/artwork/album_cover.jpg",
