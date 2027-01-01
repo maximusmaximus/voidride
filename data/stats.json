@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0.0",
-  "recorded_at": "2027-01-01T05:19:12Z",
+  "recorded_at": "2027-01-01T11:19:10Z",
   "snapshot_date": "2027-01-01",
   "totals": {
-    "plays": 32196,
+    "plays": 32214,
     "likes": 415,
     "reposts": 14,
     "comments": 16,
@@ -443,6 +443,21 @@
       "soundcloud_url": "https://soundcloud.com/ridethevoid/blue-plasma"
     },
     {
+      "id": "sc-2392039239",
+      "title": "GRAPHITE CORE",
+      "album_title": "CHERENKOV HORIZON",
+      "album_slug": "cherenkov-horizon",
+      "plays": 187,
+      "likes": 3,
+      "reposts": 0,
+      "comments": 0,
+      "bpm": 124,
+      "key_signature": "C:min",
+      "artwork_url": "https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/cherenkov-horizon/artwork/02_GRAPHITE_CORE.jpg",
+      "stream_url": "https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/cherenkov-horizon/audio/02_GRAPHITE_CORE_MASTER.flac",
+      "soundcloud_url": "https://soundcloud.com/ridethevoid/graphite-core"
+    },
+    {
       "id": "sc-2364898376",
       "title": "GHOST FREQUENCY",
       "album_title": "ORIGINS",
@@ -456,21 +471,6 @@
       "artwork_url": "https://i1.sndcdn.com/artworks-DZi8bmyfanTiopct-JAoKAw-t500x500.jpg",
       "stream_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ed/16/b9/ed16b9a0-03e5-33f6-d9ff-2947334decc6/mzaf_510807406376205252.plus.aac.p.m4a",
       "soundcloud_url": "https://soundcloud.com/ridethevoid/v-idride-ghost-frequency"
-    },
-    {
-      "id": "sc-2392039239",
-      "title": "GRAPHITE CORE",
-      "album_title": "CHERENKOV HORIZON",
-      "album_slug": "cherenkov-horizon",
-      "plays": 186,
-      "likes": 3,
-      "reposts": 0,
-      "comments": 0,
-      "bpm": 124,
-      "key_signature": "C:min",
-      "artwork_url": "https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/cherenkov-horizon/artwork/02_GRAPHITE_CORE.jpg",
-      "stream_url": "https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/cherenkov-horizon/audio/02_GRAPHITE_CORE_MASTER.flac",
-      "soundcloud_url": "https://soundcloud.com/ridethevoid/graphite-core"
     }
   ],
   "top_albums": [
@@ -540,7 +540,7 @@
     {
       "slug": "cherenkov-horizon",
       "title": "CHERENKOV HORIZON",
-      "plays": 932,
+      "plays": 933,
       "likes": 10,
       "track_count": 5,
       "cover_url": "https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/cherenkov-horizon/artwork/album_cover.jpg",
@@ -648,7 +648,7 @@
     {
       "slug": "neon-voltage",
       "title": "NEON VOLTAGE",
-      "plays": 800,
+      "plays": 804,
       "likes": 8,
       "track_count": 5,
       "cover_url": "https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/neon-voltage/artwork/album_cover.jpg",
