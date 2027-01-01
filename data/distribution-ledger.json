@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-28T06:23:28Z",
+  "generated_at": "2027-01-01T20:50:13Z",
   "description": "VOIDRIDE per-release distribution ledger. Records where each processed release is confirmed on the canonical store profiles. Spotify links come only from data/spotify-links.json (verified on canonical artist 5TbtdWFW8NTWVX7JEVmDH3); 'not_verified' means no verified Spotify link is recorded yet, not that the release is absent from Spotify.",
   "canonical_profiles": {
     "note": "Source of truth for VOIDRIDE store profiles. SoundCloud distribution must map every release to these existing profiles; never create a new profile.",
@@ -28,13 +28,13 @@
     }
   },
   "summary": {
-    "releases": 71,
+    "releases": 76,
     "apple_canonical": 53,
     "apple_split_pending_merge": 1,
     "spotify_canonical": 39,
     "deezer_live": 49,
     "canonical_confirmed": 38,
-    "pending_not_yet_live": 17
+    "pending_not_yet_live": 22
   },
   "releases": [
     {
@@ -74,6 +74,44 @@
       },
       "canonical_confirmed": true,
       "store_date": "2026-12-02"
+    },
+    {
+      "title": "MIDNIGHT PROTOCOL",
+      "album": "ORIGINS",
+      "album_slug": "origins",
+      "soundcloud_url": "https://soundcloud.com/ridethevoid/v-idride-midnight-protocol",
+      "upc": null,
+      "isrc": "QZMHK2663475",
+      "release_date": "2026-07-21",
+      "stores": {
+        "soundcloud": {
+          "userId": "1729466396",
+          "url": "https://soundcloud.com/ridethevoid/v-idride-midnight-protocol",
+          "status": "live"
+        },
+        "apple_music": {
+          "artistId": null,
+          "url": null,
+          "status": "pending"
+        },
+        "spotify": {
+          "artistId": null,
+          "url": null,
+          "status": "pending"
+        },
+        "deezer": {
+          "artistId": null,
+          "url": null,
+          "status": "pending"
+        },
+        "amazon_music": {
+          "artistId": null,
+          "url": null,
+          "status": "unclaimed"
+        }
+      },
+      "canonical_confirmed": false,
+      "distribution_status": "distribution approved Aug 26, 2026; Dec 24 audit shows scheduled Aug 10, 2027"
     },
     {
       "title": "PHANTOM LANE",
@@ -1178,6 +1216,44 @@
       "store_date": "2026-12-17"
     },
     {
+      "title": "VISUAL ECHO",
+      "album": "ACID REFLEX",
+      "album_slug": "acid-reflex",
+      "soundcloud_url": "https://soundcloud.com/ridethevoid/visual-echo",
+      "upc": null,
+      "isrc": "QZS672653026",
+      "release_date": "2026-11-15",
+      "stores": {
+        "soundcloud": {
+          "userId": "1729466396",
+          "url": "https://soundcloud.com/ridethevoid/visual-echo",
+          "status": "live"
+        },
+        "apple_music": {
+          "artistId": null,
+          "url": null,
+          "status": "pending"
+        },
+        "spotify": {
+          "artistId": null,
+          "url": null,
+          "status": "pending"
+        },
+        "deezer": {
+          "artistId": null,
+          "url": null,
+          "status": "pending"
+        },
+        "amazon_music": {
+          "artistId": null,
+          "url": null,
+          "status": "unclaimed"
+        }
+      },
+      "canonical_confirmed": false,
+      "distribution_status": "scheduled Jan 7–8, 2027 (Dec 24 audit)"
+    },
+    {
       "title": "DEEP CUT",
       "album": "NEON QUARRY",
       "album_slug": "neon-quarry",
@@ -1976,6 +2052,44 @@
       "store_date": "2026-12-16"
     },
     {
+      "title": "NULL SPACE",
+      "album": "VOID DRIFTER",
+      "album_slug": "void-drifter",
+      "soundcloud_url": "https://soundcloud.com/ridethevoid/null-space",
+      "upc": null,
+      "isrc": "QZS662661378",
+      "release_date": "2026-12-13",
+      "stores": {
+        "soundcloud": {
+          "userId": "1729466396",
+          "url": "https://soundcloud.com/ridethevoid/null-space",
+          "status": "live"
+        },
+        "apple_music": {
+          "artistId": null,
+          "url": null,
+          "status": "pending"
+        },
+        "spotify": {
+          "artistId": null,
+          "url": null,
+          "status": "pending"
+        },
+        "deezer": {
+          "artistId": null,
+          "url": null,
+          "status": "pending"
+        },
+        "amazon_music": {
+          "artistId": null,
+          "url": null,
+          "status": "unclaimed"
+        }
+      },
+      "canonical_confirmed": false,
+      "distribution_status": "SoundCloud monetization only (Dec 24 audit: in review)"
+    },
+    {
       "title": "ORBIT DECAY",
       "album": "VOID DRIFTER",
       "album_slug": "void-drifter",
@@ -2090,394 +2204,13 @@
       "store_date": "2026-12-16"
     },
     {
-      "title": "DEAD CHIP LOUNGE",
-      "album": "BLACK TIDE CASINO",
-      "album_slug": "black-tide-casino",
-      "soundcloud_url": "https://soundcloud.com/ridethevoid/dead-chip-lounge",
-      "upc": null,
-      "isrc": null,
-      "release_date": null,
-      "distribution_status": "BLACK TIDE CASINO — Ready for release Dec 27, 2026 (store Jan 14–15, 2027)",
-      "stores": {
-        "soundcloud": {
-          "userId": "1729466396",
-          "url": "https://soundcloud.com/ridethevoid/dead-chip-lounge",
-          "status": "live"
-        },
-        "apple_music": {
-          "artistId": null,
-          "url": null,
-          "status": "pending"
-        },
-        "spotify": {
-          "artistId": null,
-          "url": null,
-          "status": "pending"
-        },
-        "deezer": {
-          "artistId": null,
-          "url": null,
-          "status": "pending"
-        },
-        "amazon_music": {
-          "artistId": null,
-          "url": null,
-          "status": "unclaimed"
-        }
-      },
-      "canonical_confirmed": false
-    },
-    {
-      "title": "HIGH ROLLER WRAITH",
-      "album": "BLACK TIDE CASINO",
-      "album_slug": "black-tide-casino",
-      "soundcloud_url": "https://soundcloud.com/ridethevoid/high-roller-wraith",
-      "upc": null,
-      "isrc": null,
-      "release_date": null,
-      "distribution_status": "BLACK TIDE CASINO — Ready for release Dec 27, 2026 (store Jan 14–15, 2027)",
-      "stores": {
-        "soundcloud": {
-          "userId": "1729466396",
-          "url": "https://soundcloud.com/ridethevoid/high-roller-wraith",
-          "status": "live"
-        },
-        "apple_music": {
-          "artistId": null,
-          "url": null,
-          "status": "pending"
-        },
-        "spotify": {
-          "artistId": null,
-          "url": null,
-          "status": "pending"
-        },
-        "deezer": {
-          "artistId": null,
-          "url": null,
-          "status": "pending"
-        },
-        "amazon_music": {
-          "artistId": null,
-          "url": null,
-          "status": "unclaimed"
-        }
-      },
-      "canonical_confirmed": false
-    },
-    {
-      "title": "VELVET ROPE HEX",
-      "album": "BLACK TIDE CASINO",
-      "album_slug": "black-tide-casino",
-      "soundcloud_url": "https://soundcloud.com/ridethevoid/velvet-rope-hex",
-      "upc": null,
-      "isrc": null,
-      "release_date": null,
-      "distribution_status": "BLACK TIDE CASINO — Ready for release Dec 27, 2026 (store Jan 14–15, 2027)",
-      "stores": {
-        "soundcloud": {
-          "userId": "1729466396",
-          "url": "https://soundcloud.com/ridethevoid/velvet-rope-hex",
-          "status": "live"
-        },
-        "apple_music": {
-          "artistId": null,
-          "url": null,
-          "status": "pending"
-        },
-        "spotify": {
-          "artistId": null,
-          "url": null,
-          "status": "pending"
-        },
-        "deezer": {
-          "artistId": null,
-          "url": null,
-          "status": "pending"
-        },
-        "amazon_music": {
-          "artistId": null,
-          "url": null,
-          "status": "unclaimed"
-        }
-      },
-      "canonical_confirmed": false
-    },
-    {
-      "title": "HOUSE ALWAYS WINS",
-      "album": "BLACK TIDE CASINO",
-      "album_slug": "black-tide-casino",
-      "soundcloud_url": "https://soundcloud.com/ridethevoid/house-always-wins",
-      "upc": null,
-      "isrc": null,
-      "release_date": null,
-      "distribution_status": "BLACK TIDE CASINO — Ready for release Dec 27, 2026 (store Jan 14–15, 2027)",
-      "stores": {
-        "soundcloud": {
-          "userId": "1729466396",
-          "url": "https://soundcloud.com/ridethevoid/house-always-wins",
-          "status": "live"
-        },
-        "apple_music": {
-          "artistId": null,
-          "url": null,
-          "status": "pending"
-        },
-        "spotify": {
-          "artistId": null,
-          "url": null,
-          "status": "pending"
-        },
-        "deezer": {
-          "artistId": null,
-          "url": null,
-          "status": "pending"
-        },
-        "amazon_music": {
-          "artistId": null,
-          "url": null,
-          "status": "unclaimed"
-        }
-      },
-      "canonical_confirmed": false
-    },
-    {
-      "title": "LAST CALL SUBWOOFER",
-      "album": "BLACK TIDE CASINO",
-      "album_slug": "black-tide-casino",
-      "soundcloud_url": "https://soundcloud.com/ridethevoid/last-call-subwoofer",
-      "upc": null,
-      "isrc": null,
-      "release_date": null,
-      "distribution_status": "BLACK TIDE CASINO — Ready for release Dec 27, 2026 (store Jan 14–15, 2027)",
-      "stores": {
-        "soundcloud": {
-          "userId": "1729466396",
-          "url": "https://soundcloud.com/ridethevoid/last-call-subwoofer",
-          "status": "live"
-        },
-        "apple_music": {
-          "artistId": null,
-          "url": null,
-          "status": "pending"
-        },
-        "spotify": {
-          "artistId": null,
-          "url": null,
-          "status": "pending"
-        },
-        "deezer": {
-          "artistId": null,
-          "url": null,
-          "status": "pending"
-        },
-        "amazon_music": {
-          "artistId": null,
-          "url": null,
-          "status": "unclaimed"
-        }
-      },
-      "canonical_confirmed": false
-    },
-    {
-      "title": "COIN GRAVE",
-      "album": "ARCADE MAUSOLEUM",
-      "album_slug": "arcade-mausoleum",
-      "soundcloud_url": "https://soundcloud.com/ridethevoid/coin-grave",
-      "upc": null,
-      "isrc": "QZYB32514902",
-      "release_date": null,
-      "distribution_status": "ARCADE MAUSOLEUM — Ready for release Dec 25, 2026 (store Jan 7–8, 2027)",
-      "stores": {
-        "soundcloud": {
-          "userId": "1729466396",
-          "url": "https://soundcloud.com/ridethevoid/coin-grave",
-          "status": "live"
-        },
-        "apple_music": {
-          "artistId": null,
-          "url": null,
-          "status": "pending"
-        },
-        "spotify": {
-          "artistId": null,
-          "url": null,
-          "status": "pending"
-        },
-        "deezer": {
-          "artistId": null,
-          "url": null,
-          "status": "pending"
-        },
-        "amazon_music": {
-          "artistId": null,
-          "url": null,
-          "status": "unclaimed"
-        }
-      },
-      "canonical_confirmed": false
-    },
-    {
-      "title": "CRT CANDLES",
-      "album": "ARCADE MAUSOLEUM",
-      "album_slug": "arcade-mausoleum",
-      "soundcloud_url": "https://soundcloud.com/ridethevoid/crt-candles",
-      "upc": null,
-      "isrc": "QZTH92549209",
-      "release_date": null,
-      "distribution_status": "ARCADE MAUSOLEUM — Ready for release Dec 25, 2026 (store Jan 7–8, 2027)",
-      "stores": {
-        "soundcloud": {
-          "userId": "1729466396",
-          "url": "https://soundcloud.com/ridethevoid/crt-candles",
-          "status": "live"
-        },
-        "apple_music": {
-          "artistId": null,
-          "url": null,
-          "status": "pending"
-        },
-        "spotify": {
-          "artistId": null,
-          "url": null,
-          "status": "pending"
-        },
-        "deezer": {
-          "artistId": null,
-          "url": null,
-          "status": "pending"
-        },
-        "amazon_music": {
-          "artistId": null,
-          "url": null,
-          "status": "unclaimed"
-        }
-      },
-      "canonical_confirmed": false
-    },
-    {
-      "title": "JOYSTICK RITE",
-      "album": "ARCADE MAUSOLEUM",
-      "album_slug": "arcade-mausoleum",
-      "soundcloud_url": "https://soundcloud.com/ridethevoid/joystick-rite",
-      "upc": null,
-      "isrc": "QZH5E2536392",
-      "release_date": null,
-      "distribution_status": "ARCADE MAUSOLEUM — Ready for release Dec 25, 2026 (store Jan 7–8, 2027)",
-      "stores": {
-        "soundcloud": {
-          "userId": "1729466396",
-          "url": "https://soundcloud.com/ridethevoid/joystick-rite",
-          "status": "live"
-        },
-        "apple_music": {
-          "artistId": null,
-          "url": null,
-          "status": "pending"
-        },
-        "spotify": {
-          "artistId": null,
-          "url": null,
-          "status": "pending"
-        },
-        "deezer": {
-          "artistId": null,
-          "url": null,
-          "status": "pending"
-        },
-        "amazon_music": {
-          "artistId": null,
-          "url": null,
-          "status": "unclaimed"
-        }
-      },
-      "canonical_confirmed": false
-    },
-    {
-      "title": "PIXEL WAKE",
-      "album": "ARCADE MAUSOLEUM",
-      "album_slug": "arcade-mausoleum",
-      "soundcloud_url": "https://soundcloud.com/ridethevoid/pixel-wake",
-      "upc": null,
-      "isrc": "QZRPB2507054",
-      "release_date": null,
-      "distribution_status": "ARCADE MAUSOLEUM — Ready for release Dec 25, 2026 (store Jan 7–8, 2027)",
-      "stores": {
-        "soundcloud": {
-          "userId": "1729466396",
-          "url": "https://soundcloud.com/ridethevoid/pixel-wake",
-          "status": "live"
-        },
-        "apple_music": {
-          "artistId": null,
-          "url": null,
-          "status": "pending"
-        },
-        "spotify": {
-          "artistId": null,
-          "url": null,
-          "status": "pending"
-        },
-        "deezer": {
-          "artistId": null,
-          "url": null,
-          "status": "pending"
-        },
-        "amazon_music": {
-          "artistId": null,
-          "url": null,
-          "status": "unclaimed"
-        }
-      },
-      "canonical_confirmed": false
-    },
-    {
-      "title": "GAME OVER",
-      "album": "ARCADE MAUSOLEUM",
-      "album_slug": "arcade-mausoleum",
-      "soundcloud_url": "https://soundcloud.com/ridethevoid/game-over",
-      "upc": null,
-      "isrc": "QT6Y32549798",
-      "release_date": null,
-      "distribution_status": "ARCADE MAUSOLEUM — Ready for release Dec 25, 2026 (store Jan 7–8, 2027)",
-      "stores": {
-        "soundcloud": {
-          "userId": "1729466396",
-          "url": "https://soundcloud.com/ridethevoid/game-over",
-          "status": "live"
-        },
-        "apple_music": {
-          "artistId": null,
-          "url": null,
-          "status": "pending"
-        },
-        "spotify": {
-          "artistId": null,
-          "url": null,
-          "status": "pending"
-        },
-        "deezer": {
-          "artistId": null,
-          "url": null,
-          "status": "pending"
-        },
-        "amazon_music": {
-          "artistId": null,
-          "url": null,
-          "status": "unclaimed"
-        }
-      },
-      "canonical_confirmed": false
-    },
-    {
       "title": "ARC FLASH",
       "album": "NEON VOLTAGE",
       "album_slug": "neon-voltage",
       "soundcloud_url": "https://soundcloud.com/ridethevoid/arc-flash",
       "upc": null,
       "isrc": "QZMHN2617541",
-      "release_date": null,
-      "distribution_status": "scheduled Jan 7–8, 2027 (Dec 24 audit)",
+      "release_date": "2026-12-19",
       "stores": {
         "soundcloud": {
           "userId": "1729466396",
@@ -2505,7 +2238,8 @@
           "status": "unclaimed"
         }
       },
-      "canonical_confirmed": false
+      "canonical_confirmed": false,
+      "distribution_status": "scheduled Jan 7–8, 2027 (Dec 24 audit)"
     },
     {
       "title": "CIRCUIT BREAK",
@@ -2514,8 +2248,7 @@
       "soundcloud_url": "https://soundcloud.com/ridethevoid/circuit-break",
       "upc": null,
       "isrc": "QZS632689832",
-      "release_date": null,
-      "distribution_status": "approved Dec 22, 2026",
+      "release_date": "2026-12-19",
       "stores": {
         "soundcloud": {
           "userId": "1729466396",
@@ -2543,45 +2276,8 @@
           "status": "unclaimed"
         }
       },
-      "canonical_confirmed": false
-    },
-    {
-      "title": "SURGE PROTOCOL",
-      "album": "NEON VOLTAGE",
-      "album_slug": "neon-voltage",
-      "soundcloud_url": "https://soundcloud.com/ridethevoid/surge-protocol",
-      "upc": null,
-      "isrc": "QZMHP2662067",
-      "release_date": null,
-      "distribution_status": "approved Dec 22, 2026",
-      "stores": {
-        "soundcloud": {
-          "userId": "1729466396",
-          "url": "https://soundcloud.com/ridethevoid/surge-protocol",
-          "status": "live"
-        },
-        "apple_music": {
-          "artistId": null,
-          "url": null,
-          "status": "pending"
-        },
-        "spotify": {
-          "artistId": null,
-          "url": null,
-          "status": "pending"
-        },
-        "deezer": {
-          "artistId": null,
-          "url": null,
-          "status": "pending"
-        },
-        "amazon_music": {
-          "artistId": null,
-          "url": null,
-          "status": "unclaimed"
-        }
-      },
-      "canonical_confirmed": false
+      "canonical_confirmed": false,
+      "distribution_status": "approved Dec 22, 2026"
     },
     {
       "title": "GRID LOCK",
@@ -2590,8 +2286,7 @@
       "soundcloud_url": "https://soundcloud.com/ridethevoid/grid-lock",
       "upc": null,
       "isrc": "QZMHK2613996",
-      "release_date": null,
-      "distribution_status": "scheduled Jan 7–8, 2027 (Dec 24 audit)",
+      "release_date": "2026-12-19",
       "stores": {
         "soundcloud": {
           "userId": "1729466396",
@@ -2619,21 +2314,21 @@
           "status": "unclaimed"
         }
       },
-      "canonical_confirmed": false
+      "canonical_confirmed": false,
+      "distribution_status": "scheduled Jan 7–8, 2027 (Dec 24 audit)"
     },
     {
-      "title": "NULL SPACE",
-      "album": "VOID DRIFTER",
-      "album_slug": "void-drifter",
-      "soundcloud_url": "https://soundcloud.com/ridethevoid/null-space",
+      "title": "SURGE PROTOCOL",
+      "album": "NEON VOLTAGE",
+      "album_slug": "neon-voltage",
+      "soundcloud_url": "https://soundcloud.com/ridethevoid/surge-protocol",
       "upc": null,
-      "isrc": "QZS662661378",
-      "release_date": null,
-      "distribution_status": "SoundCloud monetization only (Dec 24 audit: in review)",
+      "isrc": "QZMHP2662067",
+      "release_date": "2026-12-19",
       "stores": {
         "soundcloud": {
           "userId": "1729466396",
-          "url": "https://soundcloud.com/ridethevoid/null-space",
+          "url": "https://soundcloud.com/ridethevoid/surge-protocol",
           "status": "live"
         },
         "apple_music": {
@@ -2657,21 +2352,21 @@
           "status": "unclaimed"
         }
       },
-      "canonical_confirmed": false
+      "canonical_confirmed": false,
+      "distribution_status": "approved Dec 22, 2026"
     },
     {
-      "title": "VISUAL ECHO",
-      "album": "ACID REFLEX",
-      "album_slug": "acid-reflex",
-      "soundcloud_url": "https://soundcloud.com/ridethevoid/visual-echo",
+      "title": "COIN GRAVE",
+      "album": "ARCADE MAUSOLEUM",
+      "album_slug": "arcade-mausoleum",
+      "soundcloud_url": "https://soundcloud.com/ridethevoid/coin-grave",
       "upc": null,
-      "isrc": "QZS672653026",
-      "release_date": null,
-      "distribution_status": "scheduled Jan 7–8, 2027 (Dec 24 audit)",
+      "isrc": "QZYB32514902",
+      "release_date": "2026-12-25",
       "stores": {
         "soundcloud": {
           "userId": "1729466396",
-          "url": "https://soundcloud.com/ridethevoid/visual-echo",
+          "url": "https://soundcloud.com/ridethevoid/coin-grave",
           "status": "live"
         },
         "apple_music": {
@@ -2695,21 +2390,21 @@
           "status": "unclaimed"
         }
       },
-      "canonical_confirmed": false
+      "canonical_confirmed": false,
+      "distribution_status": "ARCADE MAUSOLEUM — Ready for release Dec 25, 2026 (store Jan 7–8, 2027)"
     },
     {
-      "title": "MIDNIGHT PROTOCOL",
-      "album": "ORIGINS",
-      "album_slug": "origins",
-      "soundcloud_url": "https://soundcloud.com/ridethevoid/v-idride-midnight-protocol",
+      "title": "CRT CANDLES",
+      "album": "ARCADE MAUSOLEUM",
+      "album_slug": "arcade-mausoleum",
+      "soundcloud_url": "https://soundcloud.com/ridethevoid/crt-candles",
       "upc": null,
-      "isrc": "QZMHK2663475",
-      "release_date": null,
-      "distribution_status": "distribution approved Aug 26, 2026; Dec 24 audit shows scheduled Aug 10, 2027",
+      "isrc": "QZTH92549209",
+      "release_date": "2026-12-25",
       "stores": {
         "soundcloud": {
           "userId": "1729466396",
-          "url": "https://soundcloud.com/ridethevoid/v-idride-midnight-protocol",
+          "url": "https://soundcloud.com/ridethevoid/crt-candles",
           "status": "live"
         },
         "apple_music": {
@@ -2733,7 +2428,503 @@
           "status": "unclaimed"
         }
       },
-      "canonical_confirmed": false
+      "canonical_confirmed": false,
+      "distribution_status": "ARCADE MAUSOLEUM — Ready for release Dec 25, 2026 (store Jan 7–8, 2027)"
+    },
+    {
+      "title": "GAME OVER",
+      "album": "ARCADE MAUSOLEUM",
+      "album_slug": "arcade-mausoleum",
+      "soundcloud_url": "https://soundcloud.com/ridethevoid/game-over",
+      "upc": null,
+      "isrc": "QT6Y32549798",
+      "release_date": "2026-12-25",
+      "stores": {
+        "soundcloud": {
+          "userId": "1729466396",
+          "url": "https://soundcloud.com/ridethevoid/game-over",
+          "status": "live"
+        },
+        "apple_music": {
+          "artistId": null,
+          "url": null,
+          "status": "pending"
+        },
+        "spotify": {
+          "artistId": null,
+          "url": null,
+          "status": "pending"
+        },
+        "deezer": {
+          "artistId": null,
+          "url": null,
+          "status": "pending"
+        },
+        "amazon_music": {
+          "artistId": null,
+          "url": null,
+          "status": "unclaimed"
+        }
+      },
+      "canonical_confirmed": false,
+      "distribution_status": "ARCADE MAUSOLEUM — Ready for release Dec 25, 2026 (store Jan 7–8, 2027)"
+    },
+    {
+      "title": "JOYSTICK RITE",
+      "album": "ARCADE MAUSOLEUM",
+      "album_slug": "arcade-mausoleum",
+      "soundcloud_url": "https://soundcloud.com/ridethevoid/joystick-rite",
+      "upc": null,
+      "isrc": "QZH5E2536392",
+      "release_date": "2026-12-25",
+      "stores": {
+        "soundcloud": {
+          "userId": "1729466396",
+          "url": "https://soundcloud.com/ridethevoid/joystick-rite",
+          "status": "live"
+        },
+        "apple_music": {
+          "artistId": null,
+          "url": null,
+          "status": "pending"
+        },
+        "spotify": {
+          "artistId": null,
+          "url": null,
+          "status": "pending"
+        },
+        "deezer": {
+          "artistId": null,
+          "url": null,
+          "status": "pending"
+        },
+        "amazon_music": {
+          "artistId": null,
+          "url": null,
+          "status": "unclaimed"
+        }
+      },
+      "canonical_confirmed": false,
+      "distribution_status": "ARCADE MAUSOLEUM — Ready for release Dec 25, 2026 (store Jan 7–8, 2027)"
+    },
+    {
+      "title": "PIXEL WAKE",
+      "album": "ARCADE MAUSOLEUM",
+      "album_slug": "arcade-mausoleum",
+      "soundcloud_url": "https://soundcloud.com/ridethevoid/pixel-wake",
+      "upc": null,
+      "isrc": "QZRPB2507054",
+      "release_date": "2026-12-25",
+      "stores": {
+        "soundcloud": {
+          "userId": "1729466396",
+          "url": "https://soundcloud.com/ridethevoid/pixel-wake",
+          "status": "live"
+        },
+        "apple_music": {
+          "artistId": null,
+          "url": null,
+          "status": "pending"
+        },
+        "spotify": {
+          "artistId": null,
+          "url": null,
+          "status": "pending"
+        },
+        "deezer": {
+          "artistId": null,
+          "url": null,
+          "status": "pending"
+        },
+        "amazon_music": {
+          "artistId": null,
+          "url": null,
+          "status": "unclaimed"
+        }
+      },
+      "canonical_confirmed": false,
+      "distribution_status": "ARCADE MAUSOLEUM — Ready for release Dec 25, 2026 (store Jan 7–8, 2027)"
+    },
+    {
+      "title": "DEAD CHIP LOUNGE",
+      "album": "BLACK TIDE CASINO",
+      "album_slug": "black-tide-casino",
+      "soundcloud_url": "https://soundcloud.com/ridethevoid/dead-chip-lounge",
+      "upc": null,
+      "isrc": null,
+      "release_date": "2026-12-27",
+      "stores": {
+        "soundcloud": {
+          "userId": "1729466396",
+          "url": "https://soundcloud.com/ridethevoid/dead-chip-lounge",
+          "status": "live"
+        },
+        "apple_music": {
+          "artistId": null,
+          "url": null,
+          "status": "pending"
+        },
+        "spotify": {
+          "artistId": null,
+          "url": null,
+          "status": "pending"
+        },
+        "deezer": {
+          "artistId": null,
+          "url": null,
+          "status": "pending"
+        },
+        "amazon_music": {
+          "artistId": null,
+          "url": null,
+          "status": "unclaimed"
+        }
+      },
+      "canonical_confirmed": false,
+      "distribution_status": "BLACK TIDE CASINO — Ready for release Dec 27, 2026 (store Jan 14–15, 2027)"
+    },
+    {
+      "title": "HIGH ROLLER WRAITH",
+      "album": "BLACK TIDE CASINO",
+      "album_slug": "black-tide-casino",
+      "soundcloud_url": "https://soundcloud.com/ridethevoid/high-roller-wraith",
+      "upc": null,
+      "isrc": null,
+      "release_date": "2026-12-27",
+      "stores": {
+        "soundcloud": {
+          "userId": "1729466396",
+          "url": "https://soundcloud.com/ridethevoid/high-roller-wraith",
+          "status": "live"
+        },
+        "apple_music": {
+          "artistId": null,
+          "url": null,
+          "status": "pending"
+        },
+        "spotify": {
+          "artistId": null,
+          "url": null,
+          "status": "pending"
+        },
+        "deezer": {
+          "artistId": null,
+          "url": null,
+          "status": "pending"
+        },
+        "amazon_music": {
+          "artistId": null,
+          "url": null,
+          "status": "unclaimed"
+        }
+      },
+      "canonical_confirmed": false,
+      "distribution_status": "BLACK TIDE CASINO — Ready for release Dec 27, 2026 (store Jan 14–15, 2027)"
+    },
+    {
+      "title": "HOUSE ALWAYS WINS",
+      "album": "BLACK TIDE CASINO",
+      "album_slug": "black-tide-casino",
+      "soundcloud_url": "https://soundcloud.com/ridethevoid/house-always-wins",
+      "upc": null,
+      "isrc": null,
+      "release_date": "2026-12-27",
+      "stores": {
+        "soundcloud": {
+          "userId": "1729466396",
+          "url": "https://soundcloud.com/ridethevoid/house-always-wins",
+          "status": "live"
+        },
+        "apple_music": {
+          "artistId": null,
+          "url": null,
+          "status": "pending"
+        },
+        "spotify": {
+          "artistId": null,
+          "url": null,
+          "status": "pending"
+        },
+        "deezer": {
+          "artistId": null,
+          "url": null,
+          "status": "pending"
+        },
+        "amazon_music": {
+          "artistId": null,
+          "url": null,
+          "status": "unclaimed"
+        }
+      },
+      "canonical_confirmed": false,
+      "distribution_status": "BLACK TIDE CASINO — Ready for release Dec 27, 2026 (store Jan 14–15, 2027)"
+    },
+    {
+      "title": "LAST CALL SUBWOOFER",
+      "album": "BLACK TIDE CASINO",
+      "album_slug": "black-tide-casino",
+      "soundcloud_url": "https://soundcloud.com/ridethevoid/last-call-subwoofer",
+      "upc": null,
+      "isrc": null,
+      "release_date": "2026-12-27",
+      "stores": {
+        "soundcloud": {
+          "userId": "1729466396",
+          "url": "https://soundcloud.com/ridethevoid/last-call-subwoofer",
+          "status": "live"
+        },
+        "apple_music": {
+          "artistId": null,
+          "url": null,
+          "status": "pending"
+        },
+        "spotify": {
+          "artistId": null,
+          "url": null,
+          "status": "pending"
+        },
+        "deezer": {
+          "artistId": null,
+          "url": null,
+          "status": "pending"
+        },
+        "amazon_music": {
+          "artistId": null,
+          "url": null,
+          "status": "unclaimed"
+        }
+      },
+      "canonical_confirmed": false,
+      "distribution_status": "BLACK TIDE CASINO — Ready for release Dec 27, 2026 (store Jan 14–15, 2027)"
+    },
+    {
+      "title": "VELVET ROPE HEX",
+      "album": "BLACK TIDE CASINO",
+      "album_slug": "black-tide-casino",
+      "soundcloud_url": "https://soundcloud.com/ridethevoid/velvet-rope-hex",
+      "upc": null,
+      "isrc": null,
+      "release_date": "2026-12-27",
+      "stores": {
+        "soundcloud": {
+          "userId": "1729466396",
+          "url": "https://soundcloud.com/ridethevoid/velvet-rope-hex",
+          "status": "live"
+        },
+        "apple_music": {
+          "artistId": null,
+          "url": null,
+          "status": "pending"
+        },
+        "spotify": {
+          "artistId": null,
+          "url": null,
+          "status": "pending"
+        },
+        "deezer": {
+          "artistId": null,
+          "url": null,
+          "status": "pending"
+        },
+        "amazon_music": {
+          "artistId": null,
+          "url": null,
+          "status": "unclaimed"
+        }
+      },
+      "canonical_confirmed": false,
+      "distribution_status": "BLACK TIDE CASINO — Ready for release Dec 27, 2026 (store Jan 14–15, 2027)"
+    },
+    {
+      "title": "BLACK GOLD BOULEVARD",
+      "album": "SAKURA STRIP",
+      "album_slug": "sakura-strip",
+      "soundcloud_url": "https://soundcloud.com/ridethevoid/black-gold-boulevard",
+      "upc": null,
+      "isrc": null,
+      "release_date": "2026-12-29",
+      "stores": {
+        "soundcloud": {
+          "userId": "1729466396",
+          "url": "https://soundcloud.com/ridethevoid/black-gold-boulevard",
+          "status": "live"
+        },
+        "apple_music": {
+          "artistId": null,
+          "url": null,
+          "status": "pending"
+        },
+        "spotify": {
+          "artistId": null,
+          "url": null,
+          "status": "pending"
+        },
+        "deezer": {
+          "artistId": null,
+          "url": null,
+          "status": "pending"
+        },
+        "amazon_music": {
+          "artistId": null,
+          "url": null,
+          "status": "unclaimed"
+        }
+      },
+      "canonical_confirmed": false,
+      "distribution_status": "Published on SoundCloud; no store link confirmed yet"
+    },
+    {
+      "title": "GRILLWORK",
+      "album": "SAKURA STRIP",
+      "album_slug": "sakura-strip",
+      "soundcloud_url": "https://soundcloud.com/ridethevoid/grillwork",
+      "upc": null,
+      "isrc": null,
+      "release_date": "2026-12-29",
+      "stores": {
+        "soundcloud": {
+          "userId": "1729466396",
+          "url": "https://soundcloud.com/ridethevoid/grillwork",
+          "status": "live"
+        },
+        "apple_music": {
+          "artistId": null,
+          "url": null,
+          "status": "pending"
+        },
+        "spotify": {
+          "artistId": null,
+          "url": null,
+          "status": "pending"
+        },
+        "deezer": {
+          "artistId": null,
+          "url": null,
+          "status": "pending"
+        },
+        "amazon_music": {
+          "artistId": null,
+          "url": null,
+          "status": "unclaimed"
+        }
+      },
+      "canonical_confirmed": false,
+      "distribution_status": "Published on SoundCloud; no store link confirmed yet"
+    },
+    {
+      "title": "NEON KATANA CRUISE",
+      "album": "SAKURA STRIP",
+      "album_slug": "sakura-strip",
+      "soundcloud_url": "https://soundcloud.com/ridethevoid/neon-katana-cruise",
+      "upc": null,
+      "isrc": null,
+      "release_date": "2026-12-29",
+      "stores": {
+        "soundcloud": {
+          "userId": "1729466396",
+          "url": "https://soundcloud.com/ridethevoid/neon-katana-cruise",
+          "status": "live"
+        },
+        "apple_music": {
+          "artistId": null,
+          "url": null,
+          "status": "pending"
+        },
+        "spotify": {
+          "artistId": null,
+          "url": null,
+          "status": "pending"
+        },
+        "deezer": {
+          "artistId": null,
+          "url": null,
+          "status": "pending"
+        },
+        "amazon_music": {
+          "artistId": null,
+          "url": null,
+          "status": "unclaimed"
+        }
+      },
+      "canonical_confirmed": false,
+      "distribution_status": "Published on SoundCloud; no store link confirmed yet"
+    },
+    {
+      "title": "SHEATHED AT DAWN",
+      "album": "SAKURA STRIP",
+      "album_slug": "sakura-strip",
+      "soundcloud_url": "https://soundcloud.com/ridethevoid/sheathed-at-dawn",
+      "upc": null,
+      "isrc": null,
+      "release_date": "2026-12-29",
+      "stores": {
+        "soundcloud": {
+          "userId": "1729466396",
+          "url": "https://soundcloud.com/ridethevoid/sheathed-at-dawn",
+          "status": "live"
+        },
+        "apple_music": {
+          "artistId": null,
+          "url": null,
+          "status": "pending"
+        },
+        "spotify": {
+          "artistId": null,
+          "url": null,
+          "status": "pending"
+        },
+        "deezer": {
+          "artistId": null,
+          "url": null,
+          "status": "pending"
+        },
+        "amazon_music": {
+          "artistId": null,
+          "url": null,
+          "status": "unclaimed"
+        }
+      },
+      "canonical_confirmed": false,
+      "distribution_status": "Published on SoundCloud; no store link confirmed yet"
+    },
+    {
+      "title": "TWELVE CYLINDER SAINT",
+      "album": "SAKURA STRIP",
+      "album_slug": "sakura-strip",
+      "soundcloud_url": "https://soundcloud.com/ridethevoid/twelve-cylinder-saint",
+      "upc": null,
+      "isrc": null,
+      "release_date": "2026-12-29",
+      "stores": {
+        "soundcloud": {
+          "userId": "1729466396",
+          "url": "https://soundcloud.com/ridethevoid/twelve-cylinder-saint",
+          "status": "live"
+        },
+        "apple_music": {
+          "artistId": null,
+          "url": null,
+          "status": "pending"
+        },
+        "spotify": {
+          "artistId": null,
+          "url": null,
+          "status": "pending"
+        },
+        "deezer": {
+          "artistId": null,
+          "url": null,
+          "status": "pending"
+        },
+        "amazon_music": {
+          "artistId": null,
+          "url": null,
+          "status": "unclaimed"
+        }
+      },
+      "canonical_confirmed": false,
+      "distribution_status": "Published on SoundCloud; no store link confirmed yet"
     }
-  ]
+  ],
+  "tracking_since": "2026-12-28"
 }
