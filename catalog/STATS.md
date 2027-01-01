@@ -1,10 +1,10 @@
 # VØIDRIDE — Listen Stats & Leaderboard
 
-Snapshot date: `2027-01-01` (`2027-01-01T17:19:10Z`)
+Snapshot date: `2027-01-01` (`2027-01-01T23:19:11Z`)
 
 ## Totals (SoundCloud Live)
 
-- **Plays**: **32,226**
+- **Plays**: **32,235**
 - **Likes**: **415**
 - **Reposts**: **14**
 - **Comments**: **16**
@@ -23,7 +23,7 @@ Snapshot date: `2027-01-01` (`2027-01-01T17:19:10Z`)
 | 5 | **STATIC BOND** | GRAPHITE SPINE | 260 | 3 | 0 | 74 | [Listen](https://soundcloud.com/ridethevoid/static-bond) |
 | 6 | **NEON CEMETERY** | ORIGINS | 255 | 7 | 1 | 136 | [Listen](https://soundcloud.com/ridethevoid/v-idride-neon-cemetery-3) |
 | 7 | **UNDERCROFT** | INTERIORRENCE | 250 | 4 | 0 | 69 | [Listen](https://soundcloud.com/ridethevoid/undercroft) |
-| 8 | **CRESTFALL** | PACIFIC CYCLONE DRIFT | 239 | 7 | 0 | 118 | [Listen](https://soundcloud.com/ridethevoid/crestfall) |
+| 8 | **CRESTFALL** | PACIFIC CYCLONE DRIFT | 240 | 7 | 0 | 118 | [Listen](https://soundcloud.com/ridethevoid/crestfall) |
 | 9 | **APOGEE DRIFT** | MARS DESCENT | 238 | 5 | 0 | 126 | [Listen](https://soundcloud.com/ridethevoid/apogee-drift) |
 | 10 | **NIGHTCRAWL** | UNDERPASS | 234 | 2 | 0 | 150 | [Listen](https://soundcloud.com/ridethevoid/v-idride-d-2) |
 | 11 | **AFTERGLOW** | POSITRON BLEED | 231 | 2 | 0 | 125 | [Listen](https://soundcloud.com/ridethevoid/afterglow) |
