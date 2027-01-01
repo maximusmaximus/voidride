@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0.0",
-  "recorded_at": "2027-01-01T11:19:10Z",
+  "recorded_at": "2027-01-01T17:19:10Z",
   "snapshot_date": "2027-01-01",
   "totals": {
-    "plays": 32214,
+    "plays": 32226,
     "likes": 415,
     "reposts": 14,
     "comments": 16,
@@ -27,7 +27,7 @@
       "title": "DATA DARK",
       "album_title": "FIBER VOID",
       "album_slug": "fiber-void",
-      "plays": 633,
+      "plays": 635,
       "likes": 8,
       "reposts": 2,
       "comments": 0,
@@ -432,7 +432,7 @@
       "title": "BLUE PLASMA",
       "album_title": "VOLTAGE ARC",
       "album_slug": "voltage-arc",
-      "plays": 188,
+      "plays": 189,
       "likes": 2,
       "reposts": 0,
       "comments": 0,
@@ -486,7 +486,7 @@
     {
       "slug": "fiber-void",
       "title": "FIBER VOID",
-      "plays": 1258,
+      "plays": 1260,
       "likes": 13,
       "track_count": 5,
       "cover_url": "https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/fiber-void/artwork/album_cover.jpg",
@@ -639,7 +639,7 @@
     {
       "slug": "voltage-arc",
       "title": "VOLTAGE ARC",
-      "plays": 809,
+      "plays": 810,
       "likes": 8,
       "track_count": 5,
       "cover_url": "https://pub-b7d1315e3af64b9e8550e9c331253ea5.r2.dev/artists/voidride/albums/voltage-arc/artwork/album_cover.jpg",
