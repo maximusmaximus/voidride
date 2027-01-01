@@ -1,0 +1,56 @@
+name: Preserve store links after catalog sync
+
+# The six-hourly "Sync VØIDRIDE catalog & stats" commits are pushed from the private
+# sp2 host, which writes data/catalog.json without the saved Spotify links, the
+# ENTRYWOUND Apple split link, or store_profiles, and does not regenerate
+# data/distribution-ledger.json. This workflow runs the repository builder's
+# --restore-links mode after every push to main so those saved links are put back
+# from data/spotify-links.json, data/distribution-ledger.json and data/platforms.json,
+# and the ledger is regenerated (including newly published albums such as SAKURA STRIP).
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: preserve-store-links
+  cancel-in-progress: false
+
+jobs:
+  restore:
+    name: Restore saved store links and ledger
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    # A push made with the workflow token does not start workflows, so the commit
+    # below cannot loop. This guard also skips it if that ever changes.
+    if: ${{ github.event_name == 'workflow_dispatch' || !startsWith(github.event.head_commit.message, 'Restore saved store links after catalog sync') }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Restore saved store links and regenerate the ledger
+        run: python3 scripts/build_catalog.py --restore-links
+      - name: Commit restored links when the sync removed them
+        run: |
+          if [ -z "$(git status --porcelain -- data catalog)" ]; then
+            echo "Catalog, stats, ledger and Markdown pages already carry the saved store links."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- data catalog
+          git commit -m "Restore saved store links after catalog sync"
+          for attempt in 1 2 3; do
+            git pull --rebase origin main
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+            sleep 5
+          done
+          echo "Could not push the restored store links."
+          exit 1

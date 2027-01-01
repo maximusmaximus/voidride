@@ -444,6 +444,7 @@ function openAlbumModal(slug) {
             ${t.links?.soundcloud ? `<a class="btn btn-sm" href="${esc(t.links.soundcloud)}" target="_blank" rel="noopener">SC</a>` : ""}
             ${t.links?.apple_music ? `<a class="btn btn-sm" href="${esc(t.links.apple_music)}" target="_blank" rel="noopener">Apple</a>` : ""}
             ${t.links?.deezer ? `<a class="btn btn-sm" href="${esc(t.links.deezer)}" target="_blank" rel="noopener">Deezer</a>` : ""}
+            ${t.links?.spotify ? `<a class="btn btn-sm" href="${esc(t.links.spotify)}" target="_blank" rel="noopener">Spotify</a>` : ""}
             ${t.links?.r2_flac ? `<a class="btn btn-sm" href="${esc(t.links.r2_flac)}" target="_blank" rel="noopener">FLAC</a>` : ""}
           </div>
         </div>`

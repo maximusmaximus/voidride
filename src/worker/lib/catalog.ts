@@ -1,3 +1,8 @@
+import platformsCfg from "../../../data/platforms.json";
+import distributionLedger from "../../../data/distribution-ledger.json";
+import spotifyLinks from "../../../data/spotify-links.json";
+import { mergeSavedStoreLinks } from "./store-links.mjs";
+
 export interface CatalogTrack {
   id: string;
   soundcloud_id: string | null;
@@ -121,6 +126,9 @@ export async function loadCatalog(env: Env, requestUrl: string): Promise<Catalog
     catalog = await readAssetJson<CatalogPayload>(env, "/data/catalog.json", requestUrl);
   }
   if (!catalog) return null;
+
+  // D1 snapshots can be written by the external sync without saved store links.
+  mergeSavedStoreLinks(catalog, platformsCfg, distributionLedger, spotifyLinks);
 
   // Merge live approved/completed sponsor credits from D1 onto album cards.
   try {
