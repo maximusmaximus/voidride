@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-31T23:19:11Z",
+  "generated_at": "2027-01-01T05:19:12Z",
   "artist": {
     "name": "VØIDRIDE",
     "slug": "voidride",
@@ -198,7 +198,7 @@
       "track_count": 5,
       "duration_ms": 1120213,
       "stats": {
-        "plays": 635,
+        "plays": 639,
         "likes": 3,
         "reposts": 0,
         "comments": 0,
@@ -303,7 +303,7 @@
           "stream_source": null,
           "stream_is_full": false,
           "stats": {
-            "plays": 125,
+            "plays": 126,
             "likes": 0,
             "reposts": 0,
             "comments": 0,
@@ -339,7 +339,7 @@
           "stream_source": null,
           "stream_is_full": false,
           "stats": {
-            "plays": 131,
+            "plays": 132,
             "likes": 0,
             "reposts": 0,
             "comments": 0,
@@ -375,7 +375,7 @@
           "stream_source": null,
           "stream_is_full": false,
           "stats": {
-            "plays": 125,
+            "plays": 127,
             "likes": 1,
             "reposts": 0,
             "comments": 0,
@@ -407,7 +407,7 @@
       "track_count": 5,
       "duration_ms": 1114203,
       "stats": {
-        "plays": 649,
+        "plays": 654,
         "likes": 2,
         "reposts": 0,
         "comments": 0,
@@ -440,7 +440,7 @@
           "stream_source": null,
           "stream_is_full": false,
           "stats": {
-            "plays": 87,
+            "plays": 90,
             "likes": 0,
             "reposts": 0,
             "comments": 0,
@@ -584,7 +584,7 @@
           "stream_source": null,
           "stream_is_full": false,
           "stats": {
-            "plays": 162,
+            "plays": 164,
             "likes": 2,
             "reposts": 0,
             "comments": 0,
@@ -3542,7 +3542,7 @@
       "track_count": 5,
       "duration_ms": 1300038,
       "stats": {
-        "plays": 403,
+        "plays": 404,
         "likes": 7,
         "reposts": 0,
         "comments": 0,
@@ -3719,7 +3719,7 @@
           "stream_source": "r2_flac",
           "stream_is_full": true,
           "stats": {
-            "plays": 30,
+            "plays": 31,
             "likes": 1,
             "reposts": 0,
             "comments": 0,
