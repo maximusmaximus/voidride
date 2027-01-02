@@ -14,12 +14,13 @@
   },
   "platform_coverage": {
     "soundcloud": 208,
-    "apple_music": 53,
+    "apple_music": 54,
     "deezer": 49,
     "r2_mp3": 62,
     "r2_flac": 161,
     "playable_full": 161,
-    "playable_any": 172
+    "playable_any": 172,
+    "spotify": 39
   },
   "top_tracks": [
     {

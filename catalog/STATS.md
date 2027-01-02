@@ -1,11 +1,11 @@
 # VØIDRIDE — Listen Stats & Leaderboard
 
-Snapshot date: `2027-01-01` (`2027-01-01T23:19:11Z`)
+Snapshot date: `2027-01-02` (`2027-01-02T05:19:11Z`)
 
 ## Totals (SoundCloud Live)
 
-- **Plays**: **32,235**
-- **Likes**: **415**
+- **Plays**: **32,239**
+- **Likes**: **414**
 - **Reposts**: **14**
 - **Comments**: **16**
 - **Downloads**: **13**
