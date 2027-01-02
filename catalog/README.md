@@ -1,7 +1,7 @@
 # VØIDRIDE — Complete Public Song Catalog
 
-> Last synced: `2027-01-02T05:19:11Z`  
-> Total Plays: **32,239** · Likes: **414** · Reposts: **14** · Followers: **35** · Tracks: **208** · Playlists: **40**
+> Last synced: `2027-01-02T11:19:10Z`  
+> Total Plays: **32,246** · Likes: **414** · Reposts: **14** · Followers: **35** · Tracks: **208** · Playlists: **40**
 
 ## Verified Streaming Platforms
 
@@ -26,13 +26,13 @@
 
 | Album | Status | Tracks | Plays | Likes | Released | Links |
 | --- | --- | ---: | ---: | ---: | --- | --- |
-| **SAKURA STRIP** | `published` | 5 | 641 | 3 | 2026-12-29 | [Tracklist](albums/sakura-strip/README.md) · [SoundCloud](https://soundcloud.com/ridethevoid/sets/sakura-strip) |
-| **BLACK TIDE CASINO** | `published` | 5 | 676 | 2 | 2026-12-27 | [Tracklist](albums/black-tide-casino/README.md) · [SoundCloud](https://soundcloud.com/ridethevoid/sets/black-tide-casino) |
+| **SAKURA STRIP** | `published` | 5 | 643 | 3 | 2026-12-29 | [Tracklist](albums/sakura-strip/README.md) · [SoundCloud](https://soundcloud.com/ridethevoid/sets/sakura-strip) |
+| **BLACK TIDE CASINO** | `published` | 5 | 678 | 2 | 2026-12-27 | [Tracklist](albums/black-tide-casino/README.md) · [SoundCloud](https://soundcloud.com/ridethevoid/sets/black-tide-casino) |
 | **ARCADE MAUSOLEUM** | `published` | 5 | 650 | 12 | 2026-12-25 | [Tracklist](albums/arcade-mausoleum/README.md) · [SoundCloud](https://soundcloud.com/ridethevoid/sets/arcade-mausoleum) |
 | **NEON VOLTAGE** | `published` | 5 | 805 | 8 | 2026-12-19 | [Tracklist](albums/neon-voltage/README.md) · [SoundCloud](https://soundcloud.com/ridethevoid/sets/neon-voltage) |
-| **VOID DRIFTER** | `published` | 5 | 731 | 8 | 2026-12-13 | [Tracklist](albums/void-drifter/README.md) · [SoundCloud](https://soundcloud.com/ridethevoid/sets/void-drifter) |
-| **GRAPHITE SPINE** | `published` | 5 | 897 | 8 | 2026-12-06 | [Tracklist](albums/graphite-spine/README.md) · [SoundCloud](https://soundcloud.com/ridethevoid/sets/graphite-spine) |
-| **FIBER VOID** | `published` | 5 | 1,261 | 13 | 2026-12-04 | [Tracklist](albums/fiber-void/README.md) · [SoundCloud](https://soundcloud.com/ridethevoid/sets/fiber-void) |
+| **VOID DRIFTER** | `published` | 5 | 732 | 8 | 2026-12-13 | [Tracklist](albums/void-drifter/README.md) · [SoundCloud](https://soundcloud.com/ridethevoid/sets/void-drifter) |
+| **GRAPHITE SPINE** | `published` | 5 | 898 | 8 | 2026-12-06 | [Tracklist](albums/graphite-spine/README.md) · [SoundCloud](https://soundcloud.com/ridethevoid/sets/graphite-spine) |
+| **FIBER VOID** | `published` | 5 | 1,262 | 13 | 2026-12-04 | [Tracklist](albums/fiber-void/README.md) · [SoundCloud](https://soundcloud.com/ridethevoid/sets/fiber-void) |
 | **VOLTAGE ARC** | `published` | 5 | 810 | 8 | 2026-12-03 | [Tracklist](albums/voltage-arc/README.md) · [SoundCloud](https://soundcloud.com/ridethevoid/sets/voltage-arc) |
 | **NEON QUARRY** | `published` | 5 | 778 | 8 | 2026-12-01 | [Tracklist](albums/neon-quarry/README.md) · [SoundCloud](https://soundcloud.com/ridethevoid/sets/neon-quarry) |
 | **ACID REFLEX** | `published` | 5 | 848 | 1 | 2026-11-15 | [Tracklist](albums/acid-reflex/README.md) · [SoundCloud](https://soundcloud.com/ridethevoid/sets/acid-reflex) |

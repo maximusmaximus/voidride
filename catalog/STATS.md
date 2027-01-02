@@ -1,10 +1,10 @@
 # VØIDRIDE — Listen Stats & Leaderboard
 
-Snapshot date: `2027-01-02` (`2027-01-02T05:19:11Z`)
+Snapshot date: `2027-01-02` (`2027-01-02T11:19:10Z`)
 
 ## Totals (SoundCloud Live)
 
-- **Plays**: **32,239**
+- **Plays**: **32,246**
 - **Likes**: **414**
 - **Reposts**: **14**
 - **Comments**: **16**
@@ -16,7 +16,7 @@ Snapshot date: `2027-01-02` (`2027-01-02T05:19:11Z`)
 
 | Rank | Track | Album | Plays | Likes | Reposts | BPM | Link |
 | ---: | --- | --- | ---: | ---: | ---: | ---: | --- |
-| 1 | **DATA DARK** | FIBER VOID | 635 | 8 | 2 | 70 | [Listen](https://soundcloud.com/ridethevoid/data-dark) |
+| 1 | **DATA DARK** | FIBER VOID | 636 | 8 | 2 | 70 | [Listen](https://soundcloud.com/ridethevoid/data-dark) |
 | 2 | **VOICE IN THE BASS** | NEON SUB SINGLES | 349 | 5 | 0 | 150 | [Listen](https://soundcloud.com/ridethevoid/v-idride-v-ce-n-thx-d) |
 | 3 | **FIBER OPTIC** | SERVER FARM RAIN | 284 | 2 | 0 | 72 | [Listen](https://soundcloud.com/ridethevoid/fiber-optic) |
 | 4 | **NEON SUB WITH** | NEON SUB SINGLES | 264 | 1 | 0 | 148 | [Listen](https://soundcloud.com/ridethevoid/v-idride-nx-n-u-th) |
